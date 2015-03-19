@@ -1,4 +1,4 @@
-MonTransit will not exist without these amazing free and [open-source](http://en.wikipedia.org/wiki/Open-source_software) projects.
+MonTransit will not exist without these amazing [free](http://en.wikipedia.org/wiki/Free_software) and [open-source](http://en.wikipedia.org/wiki/Open-source_software) projects.
 
 - [Android AOSP](http://www.android.com/) ([source code](https://android.googlesource.com/) - [GitHub mirror](https://github.com/android))
 - [Android Maps Extensions](http://androidmapsextensions.com/) ([source code](https://github.com/mg6maciej/android-maps-extensions))
