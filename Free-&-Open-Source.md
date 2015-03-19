@@ -10,6 +10,8 @@ MonTransit will not exist without these amazing free and [open-source](http://en
 - [Eclipse](http://www.eclipse.org/) ([source code](https://git.eclipse.org/))
 - [Gimp](http://www.gimp.org/) ([source code](https://git.gnome.org/browse/gimp/))
 - [Git](http://git-scm.com/) ([source code](https://github.com/git/))
+- [gitg](https://wiki.gnome.org/Apps/Gitg) ([source code](https://git.gnome.org/browse/gitg/) - [GitHub mirror](https://github.com/GNOME/gitg))
+- [GNOME](https://www.gnome.org/) ([source code](https://git.gnome.org/) - [GitHub mirror](https://github.com/GNOME))
 - [Google Play Services](https://developer.android.com/google/play-services/) (closed source)
 - [Gradle](http://gradle.org/) ([source code](https://github.com/gradle))
 - [Inkscape](https://inkscape.org/) ([source code](https://code.launchpad.net/inkscape))
