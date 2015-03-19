@@ -1,6 +1,8 @@
 MonTransit will not exist without these amazing [free](http://en.wikipedia.org/wiki/Free_software) and [open-source](http://en.wikipedia.org/wiki/Open-source_software) projects.
 
 - [Android AOSP](http://www.android.com/) ([source code](https://android.googlesource.com/) - [GitHub mirror](https://github.com/android))
+- [Android Asset Studio (Original)](http://romannurik.github.io/AndroidAssetStudio/) ([source code](https://github.com/romannurik/AndroidAssetStudio))
+- [Android Asset Studio (Material)](http://jgilfelt.github.io/AndroidAssetStudio/) ([source code](https://github.com/jgilfelt/AndroidAssetStudio))
 - [Android Maps Extensions](http://androidmapsextensions.com/) ([source code](https://github.com/mg6maciej/android-maps-extensions))
 - [Android Support Library](http://developer.android.com/tools/support-library/) ([source code](https://android.googlesource.com/platform/frameworks/support.git) - [GitHub mirror](https://github.com/android/platform_frameworks_support/))
 - [Apache Ant](http://ant.apache.org/) ([source code](http://git.apache.org/ant.git) - [GitHub mirror](https://github.com/apache/ant))
@@ -16,6 +18,7 @@ MonTransit will not exist without these amazing [free](http://en.wikipedia.org/w
 - [Gradle](http://gradle.org/) ([source code](https://github.com/gradle))
 - [Inkscape](https://inkscape.org/) ([source code](https://code.launchpad.net/inkscape))
 - [Linux](https://www.linux.com/) ([source code](https://git.kernel.org/) - [GitHub mirror](https://github.com/torvalds/linux))
+- [Material Design icons](http://google.github.io/material-design-icons/) ([source code](https://github.com/google/material-design-icons))
 - [Protocol Buffers](https://developers.google.com/protocol-buffers/) ([source code](https://github.com/google/protobuf))
 - [Travis CI](https://travis-ci.org/) ([source code](https://github.com/travis-ci))
 - [Ubuntu](http://www.ubuntu.com/) ([source code](https://launchpad.net/ubuntu/))
