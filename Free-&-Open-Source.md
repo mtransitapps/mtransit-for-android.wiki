@@ -19,6 +19,7 @@ MonTransit will not exist without these amazing [free](http://en.wikipedia.org/w
 - [Inkscape](https://inkscape.org/) ([source code](https://code.launchpad.net/inkscape))
 - [Linux](https://www.linux.com/) ([source code](https://git.kernel.org/) - [GitHub mirror](https://github.com/torvalds/linux))
 - [Material Design icons](http://google.github.io/material-design-icons/) ([source code](https://github.com/google/material-design-icons))
+- [PID Cat](https://github.com/JakeWharton/pidcat/blob/master/pidcat.py) ([source code](https://github.com/JakeWharton/pidcat))
 - [Protocol Buffers](https://developers.google.com/protocol-buffers/) ([source code](https://github.com/google/protobuf))
 - [Travis CI](https://travis-ci.org/) ([source code](https://github.com/travis-ci))
 - [Ubuntu](http://www.ubuntu.com/) ([source code](https://launchpad.net/ubuntu/))
