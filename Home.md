@@ -1,4 +1,4 @@
-# MonTransit BETA
+# MonTransit
 
 ## [Apps](Apps)
 
