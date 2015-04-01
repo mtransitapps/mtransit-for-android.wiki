@@ -1,6 +1,6 @@
 MonTransit let you make your own transit app with only the information about the agencies you use.
 
-### Available in Google Play
+### Available on [Google Play](https://play.google.com/store)
 * Bikes
   * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-bixi-bike-android/master/pub/hi-res-app-icon.png"/> BIXI Montréal [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_bixi_bike)
 * Buses
