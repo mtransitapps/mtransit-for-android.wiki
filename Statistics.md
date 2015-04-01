@@ -4,8 +4,8 @@ The statistics anonymously tracked and reported by the application.
 
 | Year  | Month    | Current Install | Total Installs | Average Rating | Total Ratings |
 | ----- |:-------- | ---------------:| --------------:| --------------:| -------------:|
-| 2015  | February | 467             | 629            | 4.65           | 20            |
-| 2015  | March    | ...             | ...            | ....           | ..            |
+| 2015  | February |   467           |   629          | 4.65           | 20            |
+| 2015  | March    | 1,044           | 1,447          | 4.45           | 22            |
 
 ## Google Analytics
 
