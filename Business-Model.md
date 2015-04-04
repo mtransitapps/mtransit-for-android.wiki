@@ -2,8 +2,8 @@
 
 # Key Partners
 * Local transit agencies users (in exchange for rewards) to fact check the app, make sure it's stays relevant, up-to-date and provide as much information as possible in an non-overwhelming way to this transit agency users.
-* Transit agencies.
-* Transit data providers.
+* Transit agencies (?)
+* Transit data providers (??)
 
 # Keys Activities
 Developing a mobile app extracting transit agencies information and showing it in a non-overwhelming user interface.
