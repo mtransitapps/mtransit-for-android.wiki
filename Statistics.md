@@ -15,6 +15,7 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | February |   686 |  2,875   |  42,012      |
 | 2015  | March    | 1,170 |  6,737   |  85,633      |
 | 2015  | April    | 3,777 | 22,261   | 276,993      |
+| 2015  | May      | 4,279 | 30,340   | 359,994      |
 
 ## Google Mobile Ads (AdMob)
 
@@ -23,4 +24,5 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | February |  3,720   |  3,711      | 121    |
 | 2015  | March    |  7,523   |  7,513      | 189    |
 | 2015  | April    | 21,790   | 21,774      | 281    |
+| 2015  | May      | 28,366   | 28,340      | 380    |
  
