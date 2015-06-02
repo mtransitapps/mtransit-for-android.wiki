@@ -7,6 +7,7 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | February |   467           |   629          | 4.65           | 20            |
 | 2015  | March    | 1,044           | 1,447          | 4.45           | 22            |
 | 2015  | April    | 3,293           | 4,443          | 4.51           | 42            |
+| 2015  | May      | 4,745           | 6,506          | 4.53           | 58            |
 
 ## Google Analytics
 
