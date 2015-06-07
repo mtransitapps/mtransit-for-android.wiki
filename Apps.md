@@ -68,7 +68,10 @@ MonTransit let you make your own transit app with only the information about the
     * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-amt-train-android/master/pub/hi-res-app-icon.png"/> AMT (Montréal) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_amt_train)
  * Subways
     * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-stm-subway-android/master/pub/hi-res-app-icon.png"/> STM (Montréal) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_stm_subway)
-
+* **Saskatchewan**
+ * Buses
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-regina-transit-bus-android/master/pub/hi-res-app-icon.png"/> Regina Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_regina_transit_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-saskatoon-transit-bus-android/master/pub/hi-res-app-icon.png"/> Saskatoon Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_saskatoon_transit_bus)
 
 ### BETA program
 
