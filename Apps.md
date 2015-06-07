@@ -1,4 +1,4 @@
-MonTransit let you make your own transit app with only the information about the agencies you use.
+MonTransit lets you make your own transit app with only the information about the agencies you use.
 
 ### Available on [Google Play](https://play.google.com/store)
 * **Alberta**
