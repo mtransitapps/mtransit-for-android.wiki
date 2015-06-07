@@ -1,6 +1,9 @@
 MonTransit let you make your own transit app with only the information about the agencies you use.
 
 ### Available on [Google Play](https://play.google.com/store)
+* **Newfoundland and Labrador**
+ * Buses
+   * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-st-john-s-metrobus-transit-bus-android/master/pub/hi-res-app-icon.png"/> Metrobus Transit (St John's) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_st_john_s_metrobus_transit_bus)  
 * **Nova Scotia**
  * Buses
    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-halifax-transit-bus-android/master/pub/hi-res-app-icon.png"/> Halifax Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_halifax_transit_bus)
