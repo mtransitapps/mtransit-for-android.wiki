@@ -1,19 +1,45 @@
 MonTransit let you make your own transit app with only the information about the agencies you use.
 
 ### Available on [Google Play](https://play.google.com/store)
+* **Ontario**
+ * Bikes
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-toronto-share-bike-android/master/pub/hi-res-app-icon.png"/> Bike Share Toronto [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_toronto_share_bike)
+ * Buses
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-brampton-transit-bus-android/master/pub/hi-res-app-icon.png"/> Brampton Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_brampton_transit_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-burlington-transit-bus-android/master/pub/hi-res-app-icon.png"/> Burlington Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_burlington_transit_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-guelph-transit-bus-android/master/pub/hi-res-app-icon.png"/> Guelph Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_guelph_transit_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-gtha-go-transit-bus-android/master/pub/hi-res-app-icon.png"/> GO Transit (GTHA) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_gtha_go_transit_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-grand-river-transit-bus-android/master/pub/hi-res-app-icon.png"/> GRT (Grand River Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_grand_river_transit_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-hamilton-hsr-bus-android/master/pub/hi-res-app-icon.png"/> HSR (Hamilton) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_hamilton_hsr_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-kingston-transit-bus-android/master/pub/hi-res-app-icon.png"/> Kingston Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_kingston_transit_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-mississauga-miway-bus-android/master/pub/hi-res-app-icon.png"/> MiWay (Mississauga) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_mississauga_miway_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-oakville-transit-bus-android/master/pub/hi-res-app-icon.png"/> Oakville Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_oakville_transit_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-ottawa-oc-transpo-bus-android/master/pub/hi-res-app-icon.png"/> OC Transpo (Ottawa) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_ottawa_oc_transpo_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-thunder-bay-transit-bus-android/master/pub/hi-res-app-icon.png"/> Thunder Bay Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_thunder_bay_transit_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-windsor-transit-bus-android/master/pub/hi-res-app-icon.png"/> Transit Windsor [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_windsor_transit_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-toronto-ttc-bus-android/master/pub/hi-res-app-icon.png"/> TTC (Toronto) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_toronto_ttc_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-york-region-yrt-viva-bus-android/master/pub/hi-res-app-icon.png"/> YRT Viva (York Region) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_york_region_yrt_viva_bus)
+ * Streetcars
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-toronto-ttc-light-rail-android/master/pub/hi-res-app-icon.png"/> TTC (Toronto) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_toronto_ttc_light_rail)
+ * Subways
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-toronto-ttc-subway-android/master/pub/hi-res-app-icon.png"/> TTC (Toronto) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_toronto_ttc_subway)
+ * Trains
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-gtha-go-transit-train-android/master/pub/hi-res-app-icon.png"/> GO Transit (GTHA) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_gtha_go_transit_train)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-ottawa-oc-transpo-train-android/master/pub/hi-res-app-icon.png"/> OC Transpo O-Train (Ottawa) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_ottawa_oc_transpo_train)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-gta-up-express-train-android/master/pub/hi-res-app-icon.png"/> Union Pearson Express [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_gta_up_express_train)
 * **Newfoundland and Labrador**
  * Buses
-   * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-st-john-s-metrobus-transit-bus-android/master/pub/hi-res-app-icon.png"/> Metrobus Transit (St John's) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_st_john_s_metrobus_transit_bus)  
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-st-john-s-metrobus-transit-bus-android/master/pub/hi-res-app-icon.png"/> Metrobus Transit (St John's) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_st_john_s_metrobus_transit_bus)  
 * **Nova Scotia**
  * Buses
-   * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-halifax-transit-bus-android/master/pub/hi-res-app-icon.png"/> Halifax Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_halifax_transit_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-halifax-transit-bus-android/master/pub/hi-res-app-icon.png"/> Halifax Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_halifax_transit_bus)
  * Ferries
-   * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-halifax-transit-ferry-android/master/pub/hi-res-app-icon.png"/> Halifax Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_halifax_transit_ferry)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-halifax-transit-ferry-android/master/pub/hi-res-app-icon.png"/> Halifax Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_halifax_transit_ferry)
 * **Quebec**
  * Bikes
-   * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-bixi-bike-android/master/pub/hi-res-app-icon.png"/> BIXI Montréal [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_bixi_bike)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-bixi-bike-android/master/pub/hi-res-app-icon.png"/> BIXI Montréal [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_bixi_bike)
  * Buses
-   * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-amt-bus-android/master/pub/hi-res-app-icon.png"/> AMT Express (Montréal) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_amt_bus)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-amt-bus-android/master/pub/hi-res-app-icon.png"/> AMT Express (Montréal) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_amt_bus)
     * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-chambly-richelieu-carignan-citcrc-bus-android/master/pub/hi-res-app-icon.png"/> CIT Chambly-Richelieu-Carignan (Blus) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_chambly_richelieu_carignan_citcrc_bus)
     * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-haut-st-laurent-cithsl-bus-android/master/pub/hi-res-app-icon.png"/> CIT Haut-Saint-Laurent [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_haut_st_laurent_cithsl_bus)
     * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-laurentides-citla-bus-android/master/pub/hi-res-app-icon.png"/> CIT Laurentides [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_laurentides_citla_bus)
@@ -36,9 +62,9 @@ MonTransit let you make your own transit app with only the information about the
     * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-stm-bus-android/master/pub/hi-res-app-icon.png"/> STM (Montréal) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_stm_bus)
     * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-sherbrooke-sts-bus-android/master/pub/hi-res-app-icon.png"/> STS (Sherbrooke) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_sherbrooke_sts_bus)
  * Trains
-   * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-amt-train-android/master/pub/hi-res-app-icon.png"/> AMT (Montréal) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_amt_train)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-amt-train-android/master/pub/hi-res-app-icon.png"/> AMT (Montréal) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_amt_train)
  * Subways
-   * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-stm-subway-android/master/pub/hi-res-app-icon.png"/> STM (Montréal) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_stm_subway)
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-stm-subway-android/master/pub/hi-res-app-icon.png"/> STM (Montréal) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_stm_subway)
 
 
 ### BETA program
