@@ -3,7 +3,7 @@ MonTransit let you make your own transit app with only the information about the
 ### Available on [Google Play](https://play.google.com/store)
 * **Ontario**
  * Bikes
-    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-toronto-share-bike-android/master/pub/hi-res-app-icon.png"/> Bike Share Toronto [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_toronto_share_bike)
+    * <img width="3%" height="3%" src="https://raw.githubusercontent.com/mtransitapps/ca-toronto-share-bike-android/master/pub/hi-res-app-icon.png"/> Bike Share Toronto [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_toronto_share_bike)
  * Buses
     * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-brampton-transit-bus-android/master/pub/hi-res-app-icon.png"/> Brampton Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_brampton_transit_bus)
     * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-burlington-transit-bus-android/master/pub/hi-res-app-icon.png"/> Burlington Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_burlington_transit_bus)
