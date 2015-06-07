@@ -1,6 +1,11 @@
 MonTransit let you make your own transit app with only the information about the agencies you use.
 
 ### Available on [Google Play](https://play.google.com/store)
+* **Alberta**
+ * Buses
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-calgary-transit-bus-android/master/pub/hi-res-app-icon.png"/> Calgary Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_calgary_transit_bus)
+ * Trains
+    * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-calgary-transit-train-android/master/pub/hi-res-app-icon.png"/> Calgary Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_calgary_transit_train)
 * **Manitoba**
  * Buses
     * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-winnipeg-transit-bus-android/master/pub/hi-res-app-icon.png"/> Winnipeg Transit [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_winnipeg_transit_bus)  
