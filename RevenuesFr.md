@@ -21,4 +21,4 @@ _Les revenus de Google Play n'incluent pas les 30% de Google._
 
 Les revenus de l'ancien MonTransit sont disponibles [ici](https://github.com/mmathieum/montrealtransit-for-android/wiki/RevenuesFr).
 
-This page is also available [in English](Revenues).
+_This page is also available [in English](Revenues)._
