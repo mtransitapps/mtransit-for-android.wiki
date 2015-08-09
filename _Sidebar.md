@@ -6,6 +6,6 @@
 
 * [Free & Open Source](Free-&-Open-Source)
 
-* [Revenues](Revenues)
+* [Revenues](Revenues) ([FR](RevenuesFr))
 
 * [Statistics](Statistics)
