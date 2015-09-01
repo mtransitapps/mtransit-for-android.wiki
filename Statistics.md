@@ -13,14 +13,15 @@ The statistics anonymously tracked and reported by the application.
 
 ## Google Analytics
 
-| Year  | Month    | Users | Sessions | Screen Views |
-| ----- |:-------- | -----:| --------:| ------------:|
-| 2015  | February |   686 |  2,875   |  42,012      |
-| 2015  | March    | 1,170 |  6,737   |  85,633      |
-| 2015  | April    | 3,777 | 22,261   | 276,993      |
-| 2015  | May      | 4,279 | 30,340   | 359,994      |
-| 2015  | June     | 6,548 | 43,879   | 525,628      |
-| 2015  | July     | 8,963 | 65,676   | 794,483      |
+| Year  | Month    |  Users | Sessions | Screen Views |
+| ----- |:-------- | ------:| --------:| ------------:|
+| 2015  | February |    686 |  2,875   |    42,012    |
+| 2015  | March    |  1,170 |  6,737   |    85,633    |
+| 2015  | April    |  3,777 | 22,261   |   276,993    |
+| 2015  | May      |  4,279 | 30,340   |   359,994    |
+| 2015  | June     |  6,548 | 43,879   |   525,628    |
+| 2015  | July     |  8,963 | 65,676   |   794,483    |
+| 2015  | August   | 12,091 | 88,063   | 1,092,483    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -32,3 +33,4 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | May      | 28,366   | 28,340      |   380  |
 | 2015  | June     | 43,158   | 43,133      |   714  |
 | 2015  | July     | 67,980   | 67,828      | 1,167  |
+| 2015  | August   | 91,370   | 90,487      | 1,444  |
