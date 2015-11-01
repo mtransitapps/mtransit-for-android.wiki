@@ -25,6 +25,7 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | July      |  8,963 |  65,676  |   794,483    |
 | 2015  | August    | 12,091 |  88,063  | 1,092,483    |
 | 2015  | September | 16,182 | 147,418  | 1,789,606    |
+| 2015  | October   | 15,959 | 162,991  | 1,879,082    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -38,3 +39,4 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | July      |  67,980  |  67,828     | 1,167  |
 | 2015  | August    |  91,370  |  90,487     | 1,444  |
 | 2015  | September | 148,160  | 147,220     | 1,949  |
+| 2015  | October   | 160,037  | 158,657     | 2,005  |
