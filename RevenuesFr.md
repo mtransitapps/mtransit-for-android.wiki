@@ -17,9 +17,10 @@ Ce tableau montre **tous** les revenus générés par l'application.
 | 2015  | Juillet   |    CA$9.80   |     CA$238.94   |   **CA$248.74** |
 | 2015  | Août      |   CA$12.60   |     CA$239.80   |   **CA$252.40** |
 | 2015  | Septembre |   CA$16.80   |     CA$395.95   |   **CA$412.75** |
-|       | **TOTAL** | **CA$58.10** | **CA$1,197.24** | **CA$1,255.34** |
+| 2015  | Octobre   |   CA$22.52   |     CA$447.39   |   **CA$469.91** |
+|       | **TOTAL** | **CA$80.62** | **CA$1,644.63** | **CA$1,725.25** |
 
-![Graphique](https://chart.googleapis.com/chart?&cht=ls&chs=750x250&chds=0,500&chdlp=b|l&chxt=x&chxl=0:|Sep-14|Oct-14|Nov-14|Dec-14|Jan-15|Feb-15|Mar-15|Apr-15|May-15|Jun-15|Jul-15|Aug-15|Sep-15&chco=00ff00,ff0000,000000&chdl=GooglePlay|GoogleAdMob|TOTAL&chd=t:0.00,0.00,0.00,0.00,0.00,0.00,0.70,2.80,7.00,8.40,9.80,12.60,16.80|0.00,0.00,0.00,0.00,0.00,12.67,22.83,42.85,74.77,169.43,238.94,239.80,395.95|0.00,0.00,0.00,0.00,0.00,12.67,23.53,45.65,81.77,177.83,248.74,252.40,412.75)
+![Graphique](https://chart.googleapis.com/chart?&cht=ls&chs=750x250&chds=0,500&chdlp=b|l&chxt=x&chxl=0:|Sep-14|Oct-14|Nov-14|Déc-14|Jan-15|Fev-15|Mar-15|Avr-15|Mai-15|Jui-15|Jui-15|Aoû-15|Sep-15|Oct-15&chco=00ff00,ff0000,000000&chdl=GooglePlay|GoogleAdMob|TOTAL&chd=t:0.00,0.00,0.00,0.00,0.00,0.00,0.70,2.80,7.00,8.40,9.80,12.60,16.80,22.52|0.00,0.00,0.00,0.00,0.00,12.67,22.83,42.85,74.77,169.43,238.94,239.80,395.95,447.39|0.00,0.00,0.00,0.00,0.00,12.67,23.53,45.65,81.77,177.83,248.74,252.40,412.75,469.25)
 
 _Les revenus de Google Play n'incluent pas les 30% de Google._
 
