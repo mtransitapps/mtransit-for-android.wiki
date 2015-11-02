@@ -12,6 +12,7 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | July      | 10,124          | 14,607         | 4.37           | 113           |
 | 2015  | August    | 13,930          | 20,851         | 4.32           | 154           |
 | 2015  | September | 18,693          | 28,785         | 4.25           | 182           |
+| 2015  | October   | 21,300          | 34,136         | 4.28           | 214           |
 
 ## Google Analytics
 
