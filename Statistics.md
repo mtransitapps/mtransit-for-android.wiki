@@ -13,6 +13,7 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | August    | 13,930          | 20,851         | 4.32           | 154           |
 | 2015  | September | 18,693          | 28,785         | 4.25           | 182           |
 | 2015  | October   | 21,300          | 34,136         | 4.28           | 214           |
+| 2015  | November  | 23,851          | 39,264         | 4.29           | 247           |
 
 ## Google Analytics
 
@@ -27,6 +28,7 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | August    |     7,067 | 12,091 |  88,063  | 1,092,483    |
 | 2015  | September |     9,129 | 16,182 | 147,418  | 1,789,606    |
 | 2015  | October   |     6,641 | 15,959 | 162,991  | 1,879,082    |
+| 2015  | November  |     6,590 | 16,989 | 176,698  | 2,016,706    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -41,3 +43,4 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | August    |  91,370  |  90,487     | 1,444  |
 | 2015  | September | 148,160  | 147,220     | 1,949  |
 | 2015  | October   | 160,037  | 158,657     | 2,005  |
+| 2015  | November  | 172,308  | 170,039     | 2,013  |
