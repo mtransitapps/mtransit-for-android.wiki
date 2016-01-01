@@ -14,6 +14,7 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | September | 18,693          | 28,785         | 4.25           | 182           |
 | 2015  | October   | 21,300          | 34,136         | 4.28           | 214           |
 | 2015  | November  | 23,851          | 39,264         | 4.29           | 247           |
+| 2015  | December  | 26,625          | 44,910         | 4.29           | 259           |
 
 ## Google Analytics
 
