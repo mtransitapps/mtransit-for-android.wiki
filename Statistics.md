@@ -29,6 +29,7 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | September |     9,129 | 16,182 | 147,418  | 1,789,606    |
 | 2015  | October   |     6,641 | 15,959 | 162,991  | 1,879,082    |
 | 2015  | November  |     6,590 | 16,989 | 176,698  | 2,016,706    |
+| 2015  | December  |     7,138 | 18,437 | 175,321  | 1,978,646    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -44,3 +45,10 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | September | 148,160  | 147,220     | 1,949  |
 | 2015  | October   | 160,037  | 158,657     | 2,005  |
 | 2015  | November  | 172,308  | 170,039     | 2,013  |
+| 2015  | December  | 167,559  | 137,216     | 2,069  |
+
+## Facebook Audience Network
+
+| Year  | Month     | Requests | Impressions | Clicks |
+| ----- |:--------- | --------:| -----------:| ------:|
+| 2015  | December  |  99,699  |  25,563     |   438  |
