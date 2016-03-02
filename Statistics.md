@@ -33,6 +33,7 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | November  |     6,590 | 16,989 | 176,698  | 2,016,706    |
 | 2015  | December  |     7,138 | 18,437 | 175,321  | 1,978,646    |
 | 2016  | January   |    15,286 | 27,783 | 245,088  | 2,880,387    |
+| 2016  | February  |    10,181 | 26,664 | 253,496  | 2,841,116    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -49,7 +50,8 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | October   | 160,037  | 158,657     | 2,005  |
 | 2015  | November  | 172,308  | 170,039     | 2,013  |
 | 2015  | December  | 167,559  | 137,216     | 2,069  |
-| 2015  | January   | 294,774  | 251,846     | 3,602  |
+| 2016  | January   | 294,774  | 251,846     | 3,602  |
+| 2016  | February  | 464,865  | 400,632     | 3,284  |
 
 ## Facebook Audience Network
 
@@ -57,3 +59,4 @@ The statistics anonymously tracked and reported by the application.
 | ----- |:--------- | --------:| -----------:| ------:|
 | 2015  | December  |  99,699  |  25,563     |   438  |
 | 2016  | January   | 228,169  |  35,915     |   737  |
+| 2016  | February  | 361,256  |  55,175     |   742  |
