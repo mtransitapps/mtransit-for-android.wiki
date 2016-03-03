@@ -16,6 +16,7 @@ The statistics anonymously tracked and reported by the application.
 | 2015  | November  | 23,851          | 39,264         | 4.29           | 247           |
 | 2015  | December  | 26,625          | 44,910         | 4.29           | 259           |
 | 2016  | January   | 34,735          | 58,048         | 4.19           | 299           |
+| 2016  | February  | 38,766          | 66,372         | 4.12           | 331           |
 
 ## Google Analytics
 
