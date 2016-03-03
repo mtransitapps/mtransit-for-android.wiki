@@ -1,6 +1,7 @@
 The time spent working on this project.
 
 | Year  | Month     | Hours       |
+|:----- |:--------- | -----------:|
 | 2014  | September |    176:30   |
 | 2014  | October   |    222:00   |
 | 2014  | November  |    184:30   |
