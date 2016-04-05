@@ -20,4 +20,5 @@ The time spent working on this project.
 | 2015  | December  |    124:30   |
 | 2016  | January   |    100:30   |
 | 2016  | February  |     50:00   |
-|       | **TOTAL** | **2977:30** |
+| 2016  | March     |     72:30   |
+|       | **TOTAL** | **3050:00** |
