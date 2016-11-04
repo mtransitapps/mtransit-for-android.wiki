@@ -24,6 +24,7 @@ The statistics anonymously tracked and reported by the application.
 | 2016  | July      | 50,248          | 100,362        | 4.04           | 419           |
 | 2016  | August    | 55,121          | 110,335        | 4.03           | 429           |
 | 2016  | September | 61,013          | 122,084        | 4.02           | 450           |
+| 2016  | October   | 64,422          | 131,124        | 4.03           | 474           |
 
 ## Google Analytics
 
@@ -49,6 +50,7 @@ The statistics anonymously tracked and reported by the application.
 | 2016  | July      |    10,702 | 29,029 | 263,484  | 3,088,016    |
 | 2016  | August    |    13,516 | 32,452 | 290,899  | 3,467,289    |
 | 2016  | September |    15,693 | 37,325 | 405,165  | 4,811,708    |
+| 2016  | October   |    11,742 | 35,855 | 401,894  | 4,575,568    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -74,6 +76,7 @@ The statistics anonymously tracked and reported by the application.
 | 2016  | July      | 386,635  | 323,939     | 4,808  |
 | 2016  | August    | 436,017  | 356,166     | 4,634  |
 | 2016  | September | 920,423  | 478,653     | 5,627  |
+| 2016  | October   | 889,753  | 459,708     | 5,499  |
 
 ## Facebook Audience Network
 
@@ -89,3 +92,4 @@ The statistics anonymously tracked and reported by the application.
 | 2016  | July      | 276,632  |  53,437     |   772  |
 | 2016  | August    | 332,352  |  68,281     | 1,008  |
 | 2016  | September | 427,038  |  99,567     | 1,119  |
+| 2016  | October   | 413,027  |  95,094     | 1,273  |
