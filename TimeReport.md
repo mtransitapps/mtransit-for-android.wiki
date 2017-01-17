@@ -23,4 +23,11 @@ The time spent working on this project.
 | 2016  | March     |     72:30   |
 | 2016  | April     |     46:30   |
 | 2016  | May       |     29:30   |
-|       | **TOTAL** | **3126:00** |
+| 2016  | June      |     36:00   |
+| 2016  | July      |     23:00   |
+| 2016  | August    |     27:30   |
+| 2016  | September |     29:30   |
+| 2016  | October   |     20:30   |
+| 2016  | November  |     37:30   |
+| 2016  | December  |     52:30   |
+|       | **TOTAL** | **3352:30** |
