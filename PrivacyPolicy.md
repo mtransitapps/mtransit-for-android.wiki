@@ -1,6 +1,6 @@
 # Privacy Policy #
 
-MTransit Apps ("I", "my", "me", "developer") develops this new version of the mobile application "MonTransit" ("this app").
+MTransit Apps ("we", "us", "our”, "developers") has developed this version of the mobile application "MonTransit" ("this app").
 
 _The old version of the mobile application "MonTransit" was developed by "Mathieu Méa"._
 
