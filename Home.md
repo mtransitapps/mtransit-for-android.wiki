@@ -13,3 +13,7 @@
 ## Years In Review
 - [2015](2015) ([FR](2015Fr))
 - [2016](2016) ([FR](2016Fr))
+
+## [Privacy Policy](PrivacyPolicy) ([FR](PrivacyPolicyFr))
+
+## [Security](Security) ([FR](Securityfr))
