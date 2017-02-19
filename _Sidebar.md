@@ -15,3 +15,5 @@
   * [2016](2016) ([FR](2016Fr))
 
 * [Privacy Policy](PrivacyPolicy) ([FR](PrivacyPolicyFr))
+
+* [Security](Security) ([FR](Securityfr))
