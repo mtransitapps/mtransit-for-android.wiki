@@ -18,5 +18,10 @@ You can read about Android devices built-in security on these websites:
 
 ## Antivirus apps on Android are mostly useless
 If you only download Android apps from the Google Play Store, you don't need an antivirus app.  
-Especially since anti-virus apps on Android have no power to block potential harmful apps since they are not installed with Administrative "root" rights (unlike on Windows PC for example).  
-Anti-virus apps can just warm you after it's too late (the potential harmful app is already installed and potentially running in the background).
+
+Especially because Antivirus apps on Android have no power to block potential harmful apps since Antivirus apps are not installed with Administrative "root" rights (unlike on Windows PC for example).  
+
+Antivirus apps can just warm you after it's too late:  
+the potential harmful app is already installed and potentially running in the background.
+
+_Cette page est également disponible [en français](SecurityFr)._
