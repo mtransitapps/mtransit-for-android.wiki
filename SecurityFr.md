@@ -15,6 +15,7 @@ Vous pouvez lire au sujet la sécurité intégrée à tous les appareils Android
 * (Anglais) https://source.android.com/security/
 * (Anglais) https://qz.com/131436/contrary-to-what-youve-heard-android-is-almost-impenetrable-to-malware/
 * (Anglais) https://docs.google.com/presentation/d/1YDYUrD22Xq12nKkhBfwoJBfw2Q-OReMr0BrDfHyfyPw/pub?start=false&loop=false&delayms=3000&slide=id.g1202bd8e5_05
+* (Anglais) https://www.blog.google/topics/safety-security/shielding-you-potentially-harmful-applications/
 
 ## Les applications Antivirus sur Android sont la plupart du temps inutile
 Si vous téléchargez seulement des apps Android depuis le Google Play Store, vous n'avez pas besoin d'une application antivirus.  
