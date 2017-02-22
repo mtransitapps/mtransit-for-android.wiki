@@ -2,7 +2,7 @@
 Plusieurs applications antivirus prétendent que certaines apps MonTransit seraient des "malware", "trojan", "virus"...
 
 ## Pourquoi
-Ces applications antivirus pensent que les apps MonTransit pourraient être dangereuses parce qu'elles n'ont pas d'icônes d'application.
+Ces applications antivirus pensent que les apps MonTransit pourraient être dangereuses parce qu'elles n'ont pas d'icônes d'application.  
 Seulement l'app MonTransit principale a une icône d'application.
 
 ## La sécurité du Google Play Store
