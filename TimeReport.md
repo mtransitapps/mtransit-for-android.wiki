@@ -30,4 +30,6 @@ The time spent working on this project.
 | 2016  | October   |     20:30   |
 | 2016  | November  |     37:30   |
 | 2016  | December  |     52:30   |
-|       | **TOTAL** | **3352:30** |
+| 2017  | January   |     42:00   |
+| 2017  | February  |     37:30   |
+|       | **TOTAL** | **3432:00** |
