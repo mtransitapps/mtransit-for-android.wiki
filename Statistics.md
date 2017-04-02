@@ -29,6 +29,7 @@ The statistics anonymously tracked and reported by the application.
 | 2016  | December  | N/A             |  54,436        | 144,818        | 4.03           | 511           |
 | 2017  | January   | N/A             |  56,145        | 153,651        | 4.03           | 539           |
 | 2017  | February  | N/A             |  56,251        | 159,194        | 4.03           | 552           |
+| 2017  | March     | N/A             |  55,446        | 163,944        | 4.03           | 567           |
 
 ## Google Analytics
 
@@ -59,6 +60,7 @@ The statistics anonymously tracked and reported by the application.
 | 2016  | December  |    10,610 | 36,479 | 396,292  | 4,523,187    |
 | 2017  | January   |    13,391 | 39,372 | 449,073  | 5,156,636    |
 | 2017  | February  |     8,990 | 35,894 | 423,874  | 4,763,141    |
+| 2017  | March     |     8,737 | 36,144 | 468,106  | 5,198,559    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -89,6 +91,7 @@ The statistics anonymously tracked and reported by the application.
 | 2016  | December  |   860,425  | 487,867     | 6,122  |
 | 2017  | January   | 1,020,385  | 505,808     | 6,351  |
 | 2017  | February  |   899,850  | 427,888     | 5,199  |
+| 2017  | March     |   998,452  | 475,218     | 5,265  |
 
 ## Facebook Audience Network
 
@@ -109,3 +112,4 @@ The statistics anonymously tracked and reported by the application.
 | 2016  | December  | 357,934  |  86,728     |   980  |
 | 2017  | January   | 463,398  | 177,703     | 1,348  |
 | 2017  | February  | 459,420  | 129,996     | 1,329  |
+| 2017  | March     | 484,077  | 132,414     | 1,306  |
