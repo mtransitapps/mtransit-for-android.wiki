@@ -1,6 +1,6 @@
 # Build Status
 
-## Gradle project
+## [TBD] Shared Gradle project
 
 | Branch  | CircleCI | Travis CI |
 |:------- |:-------- |:--------- |
