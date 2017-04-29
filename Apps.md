@@ -1,6 +1,6 @@
 MonTransit lets you make your own transit app with only the information about the agencies you use.
 
-### Available on [Google Play](https://play.google.com/store)
+### Available on [Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android)
 
 # Canada
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-maritime-bus-android/master/pub/hi-res-app-icon.png"/> Maritime Buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_maritime_bus)
