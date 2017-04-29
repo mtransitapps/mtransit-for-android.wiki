@@ -135,5 +135,15 @@ Once you've join the test, you'll be able to download the apps and receive the u
 
 ## Alaska
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-anchorage-people-mover-bus-android/master/pub/hi-res-app-icon.png"/> People Mover buses 🚌 (Anchorage) [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_anchorage_people_mover_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-juneau-capital-transit-bus-android/master/pub/hi-res-app-icon.png"/> Capital Transit buses 🚌 (Juneau) [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_juneau_capital_transit_bus)
+
+## Washington
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-snohomish-county-community-transit-bus-android/master/pub/hi-res-app-icon.png"/> Community Transit buses 🚌 (Snohomish) [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_snohomish_county_community_transit_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-clark-county-c-tran-bus-android/master/pub/hi-res-app-icon.png"/> C-TRAN buses 🚌 (Clark County) [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_clark_county_c_tran_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-everett-transit-bus-android/master/pub/hi-res-app-icon.png"/> Everett Transit buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_everett_transit_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-longview-rivercities-transit-bus-android/master/pub/hi-res-app-icon.png"/> RiverCities Transit buses 🚌 (Longview) [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_longview_rivercities_transit_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-washington-state-ferry-android/master/pub/hi-res-app-icon.png"/> VWashington State Ferries ⛵ [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_washington_state_ferry)
+
+
 ***
 4. Download the app on Google Play by following the link in the Google Play testing page
