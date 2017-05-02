@@ -62,7 +62,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | January   |    13,391 | 39,372 | 449,073  | 5,156,636    |
 | 2017  | February  |     8,990 | 35,894 | 423,874  | 4,763,141    |
 | 2017  | March     |     8,737 | 36,144 | 468,106  | 5,198,559    |
-| 2017  | April     |     8,737 | 34,975 | 419,624  | 4,697,398    |
+| 2017  | April     |     8,219 | 34,975 | 419,624  | 4,697,398    |
 
 ## Google Mobile Ads (AdMob)
 
