@@ -121,7 +121,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | February  | 459,420  | 129,996     | 1,329  | US$1.02 |
 | 2017  | March     | 484,077  | 132,414     | 1,306  | US$1.20 |
 | 2017  | April     | 424,731  | 105,560     | 1,172  | US$1.27 |
-| 2017  | May       | 329,255  |  65,653     |   631  | US$1.27 |
+| 2017  | May       | 329,255  |  65,653     |   631  | US$0.86 |
 
 ## Smaato 
 
