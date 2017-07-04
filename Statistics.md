@@ -32,6 +32,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | March     | N/A             |  55,446        | 163,944        | 4.03           | 567           |
 | 2017  | April     | N/A             |  55,021        | 168,493        | 4.04           | 587           |
 | 2017  | May       | N/A             |  55,194        | 173,496        | 4.05           | 596           |
+| 2017  | June      | N/A             |  55,804        | 179,191        | 3.98           | 636           |
 
 ## Google Analytics
 
@@ -65,6 +66,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | March     |     8,737 | 36,144 | 468,106  | 5,198,559    |
 | 2017  | April     |     8,219 | 34,975 | 419,624  | 4,697,398    |
 | 2017  | May       |     9,033 | 34,626 | 412,660  | 4,659,848    |
+| 2017  | June      |    10,021 | 35,404 | 393,639  | 4,531,582    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -98,6 +100,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | March     |   998,452  | 475,218     | 5,265  | CA$2.40 |
 | 2017  | April     |   886,933  | 543,877     | 5,993  | CA$2.26 |
 | 2017  | May       |   863,149  | 355,901     | 4,451  | CA$2.94 |
+| 2017  | June      |   832,038  | 382,696     | 4,634  | CA$3.10 |
 
 
 ## Facebook Audience Network
@@ -122,9 +125,11 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | March     | 484,077  | 132,414     | 1,306  | US$1.20 |
 | 2017  | April     | 424,731  | 105,560     | 1,172  | US$1.27 |
 | 2017  | May       | 329,255  |  65,653     |   631  | US$0.86 |
+| 2017  | June      | 376,682  |  93,558     |   939  | US$1.83 |
 
 ## Smaato 
 
 | Year  | Month     | Requests | Impressions | Clicks | RPM     | 
 | ----- |:--------- | --------:| -----------:| ------:| -------:|
-| 2017  | April     | 130,382  |  105,237    | 1,015  |  $0.20  |
+| 2017  | May       | 130,382  |  105,237    | 1,015  |  $0.20  |
+| 2017  | June      |  54,658  |   37,690    |   201  |  $0.15  |
