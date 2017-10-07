@@ -35,6 +35,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | June      | N/A             |  55,804        | 179,191        | 3.98           | 636           |
 | 2017  | July      | N/A             |  57,031        | 186,410        | 3.98           | 656           |
 | 2017  | August    | N/A             |  59,378        | 195,124        | 3.98           | 676           |
+| 2017  | September | N/A             |  62,819        | 205,727        | 3.98           | 692           |
 
 ## Google Analytics
 
@@ -71,6 +72,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | June      |    10,021 | 35,404 | 393,639  | 4,531,582    |
 | 2017  | July      |    11,382 | 36,504 | 391,178  | 4,528,081    |
 | 2017  | August    |    13,492 | 39,363 | 412,860  | 4,817,612    |
+| 2017  | September |    15,797 | 44,008 | 520,811  | 6,093,543    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -107,6 +109,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | June      |   832,038  | 382,696     | 4,634  | CA$3.10 |
 | 2017  | July      |   847,563  | 375,222     | 4,733  | CA$2.84 |
 | 2017  | August    |   621,248  | 308,168     | 5,538  | CA$3.52 |
+| 2017  | September |   480,208  | 364,545     | 7,029  | CA$4.27 |
 
 ## Facebook Audience Network
 
@@ -133,6 +136,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | June      | 376,682  |  93,558     |   939  | US$1.83 |
 | 2017  | July      | 386,582  | 104,153     |   985  | US$1.60 |
 | 2017  | August    | 250,777  |  29,939     |   335  | US$1.62 |
+| 2017  | September |  98,286  |  42,469     |   285  | US$0.76 |
 
 ## Smaato 
 
@@ -142,3 +146,4 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | June      |  54,658  |   37,690    |   201  |  $0.15  |
 | 2017  | July      |  65,724  |   39,574    |   185  |  $0.15  |
 | 2017  | August    |  54,646  |   30,263    |   225  |  $0.11  |
+| 2017  | September |  16,243  |   10,606    |    89  |  $0.29  |
