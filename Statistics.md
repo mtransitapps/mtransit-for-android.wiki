@@ -37,6 +37,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | August    | N/A             |  59,378        | 195,124        | 3.98           | 676           |
 | 2017  | September | N/A             |  62,819        | 205,727        | 3.98           | 692           |
 | 2017  | October   | N/A             |  63,128        | 212,729        | 3.94           | 713           |
+| 2017  | November  | N/A             |  63,950        | 219,215        | 3.91           | 727           |
 
 ## Google Analytics
 
@@ -75,6 +76,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | August    |    13,492 | 39,363 | 412,860  | 4,817,612    |
 | 2017  | September |    15,797 | 44,008 | 520,811  | 6,093,543    |
 | 2017  | October   |    11,342 | 41,190 | 504,364  | 5,683,482    |
+| 2017  | December  |    11,359 | 41,506 | 505,079  | 5,632,817    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -113,6 +115,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | August    |   621,248  | 308,168     | 5,538  | CA$3.52 |
 | 2017  | September |   480,208  | 364,545     | 7,029  | CA$4.27 |
 | 2017  | October   |   463,347  | 340,593     | 6,470  | CA$4.81 |
+| 2017  | November  |   409,759  | 375,044     | 6,956  | CA$5.46 |
 
 ## Facebook Audience Network
 
@@ -141,6 +144,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | August    | 250,777  |  29,939     |   335  | US$1.62 |
 | 2017  | September |  98,286  |  42,469     |   285  | US$0.76 |
 | 2017  | October   | 103,036  |  63,797     |   414  | US$0.78 |
+| 2017  | November  |  60,100  |  42,594     |   238  | US$0.51 |
 
 ## Smaato 
 
@@ -152,3 +156,4 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | August    |  54,646  |   30,263    |   225  |  $0.11  |
 | 2017  | September |  16,243  |   10,606    |    89  |  $0.29  |
 | 2017  | October   |   5,216  |    2,399    |    24  |  $0.52  |
+| 2017  | November  |   3,132  |    1,224    |    11  |  $0.22  |
