@@ -32,4 +32,14 @@ The time spent working on this project.
 | 2016  | December  |     52:30   |
 | 2017  | January   |     42:00   |
 | 2017  | February  |     37:30   |
-|       | **TOTAL** | **3432:00** |
+| 2017  | March     |     48:30   |
+| 2017  | April     |     72:30   |
+| 2017  | May       |     58:00   |
+| 2017  | June      |     30:30   |
+| 2017  | July      |     32:30   |
+| 2017  | August    |     41:00   |
+| 2017  | September |     23:30   |
+| 2017  | October   |     40:45   |
+| 2017  | November  |     26:00   |
+| 2017  | December  |     72:15   |
+|       | **TOTAL** | **3877:50** |
