@@ -1,14 +1,14 @@
 ### _1st draft of what a business model will look like_
 
 # Key Partners
-* Local transit agencies users (in exchange for rewards) to fact check the app, make sure it stays relevant, up-to-date and provide as much information as possible in an non-overwhelming way to this transit agency users.
+* Local transit agencies users (in exchange for rewards) to fact check the app, make sure it stays relevant, up-to-date and provide as much information as possible in an non-overwhelming way to these transit agency users.
 * Transit agencies (?)
 * Transit data providers (??)
 
 # Keys Activities
 * Developing a mobile app extracting transit agencies information and showing it in a non-overwhelming user interface.
 * We don't have a back-end because we have no added-value to give users: we find useful information from various sources and try to make sense of them to best inform public transit users.
-* App is on Android only for now (1 Billion users worldwide, especially popular among public transit users). We'll develop for other mobile platforms once we can pay people to do it.
+* App is on Android only for now (2 Billions users worldwide, especially popular among public transit users). We'll develop for other mobile platforms once we can pay people to do it.
 
 # Keys Resources
 * Software developer(s)
@@ -32,14 +32,14 @@
 # Channels
 * Mobile app stores (Google Play now, Amazon and/or Apple later).
 * Mobile ads on Google and Facebook targeting frequent transit users on their mobile devices (Android phones for now).
-* Transit agencies apps listing on app stores with screen shots and video showing how MonTransit will help them when they use this transit agency services.
+* Transit agencies apps listing on app stores with screenshots and video showing how MonTransit will help them when they use this transit agency services.
 
 # Customer Segments
 * The first customers segments are frequent transit agencies users ("every day" or "multiple times a week").
 * After better integrating transit directions in the app, target non-frequent transit agencies users who mostly use transit directions because they don't know the transit agency services.
 
 # Revenue Streams
-* Most transit users will not pay to use a transit app because official transit agencies app as well as Google Maps & Google Now are free.
-* Revenues will mostly come from ads with few users paying monthly/yearly subscriptions to support their favorite transit app and remove ads from the user interface.
-* Banner ads are not taking too much space on current mobile devices because the have big screens.
+* Most transit users will not pay to use a transit app because official transit agencies app as well as Google Maps & Google Now/Assistant are free.
+* Revenues will mostly come from ads with few users paying weekly/monthly/yearly subscriptions to support their favorite transit app and remove ads from the user interface.
+* Banner ads are not taking too much space on current mobile devices because they have big screens.
 * The app heavily relies on location (distance, compass, map) to show information so native advertising might be interesting (example: local stores in the list and maps).
