@@ -38,6 +38,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | September | N/A             |  62,819        | 205,727        | 3.98           | 692           |
 | 2017  | October   | N/A             |  63,128        | 212,729        | 3.94           | 713           |
 | 2017  | November  | N/A             |  63,950        | 219,215        | 3.91           | 727           |
+| 2017  | December  | N/A             |  65,459        | 226,557        | 3.92           | 747           |
 
 ## Google Analytics
 
@@ -76,7 +77,8 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | August    |    13,492 | 39,363 | 412,860  | 4,817,612    |
 | 2017  | September |    15,797 | 44,008 | 520,811  | 6,093,543    |
 | 2017  | October   |    11,342 | 41,190 | 504,364  | 5,683,482    |
-| 2017  | December  |    11,359 | 41,506 | 505,079  | 5,632,817    |
+| 2017  | November  |    11,359 | 41,506 | 505,079  | 5,632,817    |
+| 2017  | December  |    12,962 | 43,174 | 470,401  | 5,267,033    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -116,6 +118,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | September |   480,208  | 364,545     | 7,029  | CA$4.27 |
 | 2017  | October   |   463,347  | 340,593     | 6,470  | CA$4.81 |
 | 2017  | November  |   409,759  | 375,044     | 6,956  | CA$5.46 |
+| 2017  | December  |   346,726  | 321,861     | 5,949  | CA$5.41 |
 
 ## Facebook Audience Network
 
@@ -145,6 +148,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | September |  98,286  |  42,469     |   285  | US$0.76 |
 | 2017  | October   | 103,036  |  63,797     |   414  | US$0.78 |
 | 2017  | November  |  60,100  |  42,594     |   238  | US$0.51 |
+| 2017  | December  | 182,203  | 114,035     |   727  | US$0.75 |
 
 ## Smaato 
 
@@ -157,3 +161,4 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | September |  16,243  |   10,606    |    89  |  $0.29  |
 | 2017  | October   |   5,216  |    2,399    |    24  |  $0.52  |
 | 2017  | November  |   3,132  |    1,224    |    11  |  $0.22  |
+| 2017  | December  |   4,964  |    1,823    |    10  |  $0.18  |
