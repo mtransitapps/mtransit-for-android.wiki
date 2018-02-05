@@ -39,6 +39,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | October   | N/A             |  63,128        | 212,729        | 3.94           | 713           |
 | 2017  | November  | N/A             |  63,950        | 219,215        | 3.91           | 727           |
 | 2017  | December  | N/A             |  65,459        | 226,557        | 3.92           | 747           |
+| 2018  | January   | N/A             |  67,771        | 235,951        | 3.91           | 775           |
 
 ## Google Analytics
 
@@ -79,6 +80,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | October   |    11,342 | 41,190 | 504,364  | 5,683,482    |
 | 2017  | November  |    11,359 | 41,506 | 505,079  | 5,632,817    |
 | 2017  | December  |    12,962 | 43,174 | 470,401  | 5,267,033    |
+| 2018  | January   |    12,962 | 47,060 | 540,668  | 6,105,106    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -119,6 +121,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | October   |   463,347  | 340,593     | 6,470  | CA$4.81 |
 | 2017  | November  |   409,759  | 375,044     | 6,956  | CA$5.46 |
 | 2017  | December  |   346,726  | 321,861     | 5,949  | CA$5.41 |
+| 2017  | January   |   618,129  | 576,294     | 7,822  | CA$2.99 |
 
 ## Facebook Audience Network
 
@@ -149,6 +152,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | October   | 103,036  |  63,797     |   414  | US$0.78 |
 | 2017  | November  |  60,100  |  42,594     |   238  | US$0.51 |
 | 2017  | December  | 182,203  | 114,035     |   727  | US$0.75 |
+| 2018  | January   |  52,633  |  37,228     |   203  | US$0.35 |
 
 ## Smaato 
 
@@ -162,3 +166,4 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | October   |   5,216  |    2,399    |    24  |  $0.52  |
 | 2017  | November  |   3,132  |    1,224    |    11  |  $0.22  |
 | 2017  | December  |   4,964  |    1,823    |    10  |  $0.18  |
+| 2018  | January   |   4,639  |    2,536    |    18  |  $0.07  |
