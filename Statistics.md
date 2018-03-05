@@ -40,6 +40,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | November  | N/A             |  63,950        | 219,215        | 3.91           | 727           |
 | 2017  | December  | N/A             |  65,459        | 226,557        | 3.92           | 747           |
 | 2018  | January   | N/A             |  67,771        | 235,951        | 3.91           | 775           |
+| 2018  | February  | N/A             |  69,286        | 243,347        | 3.90           | 789           |
 
 ## Google Analytics
 
@@ -81,6 +82,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | November  |    11,359 | 41,506 | 505,079  | 5,632,817    |
 | 2017  | December  |    12,962 | 43,174 | 470,401  | 5,267,033    |
 | 2018  | January   |    12,962 | 47,060 | 540,668  | 6,105,106    |
+| 2018  | February  |    12,386 | 44,731 | 516,826  | 5,750,650    |
 
 ## Google Mobile Ads (AdMob)
 
