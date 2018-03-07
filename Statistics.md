@@ -123,7 +123,8 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | October   |   463,347  | 340,593     | 6,470  | CA$4.81 |
 | 2017  | November  |   409,759  | 375,044     | 6,956  | CA$5.46 |
 | 2017  | December  |   346,726  | 321,861     | 5,949  | CA$5.41 |
-| 2017  | January   |   618,129  | 576,294     | 7,822  | CA$2.99 |
+| 2018  | January   |   618,129  | 576,294     | 7,822  | CA$2.99 |
+| 2018  | February  |   621,330  | 569,084     | 7,204  | CA$3.12 |
 
 ## Facebook Audience Network
 
@@ -155,6 +156,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | November  |  60,100  |  42,594     |   238  | US$0.51 |
 | 2017  | December  | 182,203  | 114,035     |   727  | US$0.75 |
 | 2018  | January   |  52,633  |  37,228     |   203  | US$0.35 |
+| 2018  | February  |  33,807  |  26,590     |    82  | US$0.28 |
 
 ## Smaato 
 
@@ -169,3 +171,4 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | November  |   3,132  |    1,224    |    11  |  $0.22  |
 | 2017  | December  |   4,964  |    1,823    |    10  |  $0.18  |
 | 2018  | January   |   4,639  |    2,536    |    18  |  $0.07  |
+| 2018  | February  |   2,984  |    1,109    |     6  |  $0.11  |
