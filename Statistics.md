@@ -160,7 +160,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | December  | 182,203  | 114,035     |   727  | US$0.75 |
 | 2018  | January   |  52,633  |  37,228     |   203  | US$0.35 |
 | 2018  | February  |  33,807  |  26,590     |    82  | US$0.28 |
-| 2018  | March     |   5,736  |   3,216     |    19  | US$0.16 |
+| 2018  | March     |  54,780  |  29,601     |   120  | US$0.55 |
 
 ## Smaato 
 
@@ -176,3 +176,4 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | December  |   4,964  |    1,823    |    10  |  $0.18  |
 | 2018  | January   |   4,639  |    2,536    |    18  |  $0.07  |
 | 2018  | February  |   2,984  |    1,109    |     6  |  $0.11  |
+| 2018  | March     |   5,736  |    3,216    |    19  | US$0.16 |
