@@ -41,6 +41,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | December  | N/A             |  65,459        | 226,557        | 3.92           | 747           |
 | 2018  | January   | N/A             |  67,771        | 235,951        | 3.91           | 775           |
 | 2018  | February  | N/A             |  69,286        | 243,347        | 3.90           | 789           |
+| 2018  | March     | N/A             |  75,457        | 255,253        | 3.89           | 826           |
 
 ## Google Analytics
 
@@ -83,6 +84,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | December  |    12,962 | 43,174 | 470,401  | 5,267,033    |
 | 2018  | January   |    12,962 | 47,060 | 540,668  | 6,105,106    |
 | 2018  | February  |    12,386 | 44,731 | 516,826  | 5,750,650    |
+| 2018  | March     |    18,493 | 51,852 | 627,888  | 7,030,723    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -125,6 +127,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | December  |   346,726  | 321,861     | 5,949  | CA$5.41 |
 | 2018  | January   |   618,129  | 576,294     | 7,822  | CA$2.99 |
 | 2018  | February  |   621,330  | 569,084     | 7,204  | CA$3.12 |
+| 2018  | March     |   726,792  | 672,320     | 9,473  | CA$3.74 |
 
 ## Facebook Audience Network
 
@@ -157,6 +160,7 @@ The statistics anonymously tracked and reported by the application.
 | 2017  | December  | 182,203  | 114,035     |   727  | US$0.75 |
 | 2018  | January   |  52,633  |  37,228     |   203  | US$0.35 |
 | 2018  | February  |  33,807  |  26,590     |    82  | US$0.28 |
+| 2018  | March     |   5,736  |   3,216     |    19  | US$0.16 |
 
 ## Smaato 
 
