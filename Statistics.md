@@ -42,6 +42,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | January   | N/A             |  67,771        | 235,951        | 3.91           | 775           |
 | 2018  | February  | N/A             |  69,286        | 243,347        | 3.90           | 789           |
 | 2018  | March     | N/A             |  75,457        | 255,253        | 3.89           | 826           |
+| 2018  | April     | N/A             |  80,234        | 266,262        | 3.86           | 855           |
 
 ## Google Analytics
 
@@ -85,6 +86,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | January   |    12,962 | 47,060 | 540,668  | 6,105,106    |
 | 2018  | February  |    12,386 | 44,731 | 516,826  | 5,750,650    |
 | 2018  | March     |    18,493 | 51,852 | 627,888  | 7,030,723    |
+| 2018  | April     |    17,507 | 55,138 | 703,904  | 7,838,671    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -128,6 +130,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | January   |   618,129  | 576,294     | 7,822  | CA$2.99 |
 | 2018  | February  |   621,330  | 569,084     | 7,204  | CA$3.12 |
 | 2018  | March     |   726,792  | 672,320     | 9,473  | CA$3.74 |
+| 2018  | April     |   730,227  | 679,792     | 9,557  | CA$3.83 |
 
 ## Facebook Audience Network
 
