@@ -148,7 +148,7 @@ Once you've join the test, you'll be able to download the apps and receive the u
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-clark-county-c-tran-bus-android/master/pub/hi-res-app-icon.png"/> C-TRAN buses 🚌 (Clark County) [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_clark_county_c_tran_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-everett-transit-bus-android/master/pub/hi-res-app-icon.png"/> Everett Transit buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_everett_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-longview-rivercities-transit-bus-android/master/pub/hi-res-app-icon.png"/> RiverCities Transit buses 🚌 (Longview) [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_longview_rivercities_transit_bus)
- * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-washington-state-ferry-android/master/pub/hi-res-app-icon.png"/> VWashington State Ferries ⛵ [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_washington_state_ferry)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-washington-state-ferry-android/master/pub/hi-res-app-icon.png"/> Washington State Ferries ⛵ [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.us_washington_state_ferry)
 
 
 ***
