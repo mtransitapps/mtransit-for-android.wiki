@@ -90,7 +90,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | March     |    18,493 | 51,852 | 627,888  | 7,030,723    |
 | 2018  | April     |    17,507 | 55,138 | 703,904  | 7,838,671    |
 | 2018  | May       |    16,005 | 56,591 | 729,283  | 8,213,901    |
-| 2018  | June      |    16,005 | 57,874 | 707,313  | 8,046,045    |
+| 2018  | June      |    16,608 | 57,874 | 707,313  | 8,046,045    |
 
 ## Google Mobile Ads (AdMob)
 
