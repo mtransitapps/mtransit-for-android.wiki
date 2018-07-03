@@ -44,6 +44,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | March     | N/A             |  75,457        | 255,253        | 3.89           | 826           |
 | 2018  | April     | N/A             |  80,234        | 266,262        | 3.86           | 855           |
 | 2018  | May       | N/A             |  82,149        | 272,497        | 3.84           | 875           |
+| 2018  | June      | N/A             |  85,123        | 281,702        | 3.83           | 902           |
 
 ## Google Analytics
 
@@ -89,6 +90,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | March     |    18,493 | 51,852 | 627,888  | 7,030,723    |
 | 2018  | April     |    17,507 | 55,138 | 703,904  | 7,838,671    |
 | 2018  | May       |    16,005 | 56,591 | 729,283  | 8,213,901    |
+| 2018  | June      |    16,005 | 57,874 | 707,313  | 8,046,045    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -134,6 +136,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | March     |   726,792  | 672,320     |  9,473  | CA$3.74 |
 | 2018  | April     |   730,227  | 679,792     |  9,557  | CA$3.83 |
 | 2018  | May       |   709,866  | 659,843     | 10,392  | CA$3.87 |
+| 2018  | June      |   752,225  | 701,424     | 11,701  | CA$4.22 |
 
 ## Facebook Audience Network
 
@@ -169,6 +172,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | March     |  54,780  |  29,601     |   120  | US$0.55 |
 | 2018  | April     | 127,552  |  86,725     |   393  | US$0.76 |
 | 2018  | May       | 175,162  | 135,724     |   550  | US$0.62 |
+| 2018  | June      | 108,245  |  79,275     |   344  | US$0.74 |
 
 ## Smaato 
 
@@ -187,3 +191,4 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | March     |   5,736  |    3,216    |    19  |  $0.16  |
 | 2018  | April     |   7,502  |    3,630    |    23  |  $0.14  |
 | 2018  | May       |   8,241  |    4,055    |    43  |  $0.14  |
+| 2018  | June      |       0  |        0    |     0  |  $0.00  |
