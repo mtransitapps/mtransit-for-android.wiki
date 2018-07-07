@@ -42,4 +42,10 @@ The time spent working on this project.
 | 2017  | October   |     40:45   |
 | 2017  | November  |     26:00   |
 | 2017  | December  |     72:15   |
-|       | **TOTAL** | **3877:50** |
+| 2018  | January   |     37:00   |
+| 2018  | February  |     20:30   |
+| 2018  | March     |     36:15   |
+| 2018  | April     |     28:30   |
+| 2018  | May       |     71:00   |
+| 2018  | June      |     92:30   |
+|       | **TOTAL** | **4162:45** |
