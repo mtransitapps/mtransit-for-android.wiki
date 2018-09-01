@@ -45,7 +45,8 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | April     | N/A             |  80,234        | 266,262        | 3.86           | 855           |
 | 2018  | May       | N/A             |  82,149        | 272,497        | 3.84           | 875           |
 | 2018  | June      | N/A             |  85,123        | 281,702        | 3.83           | 902           |
-| 2018  | July      | N/A             |  89,021        | N/A            | 3.84           | 918           |
+| 2018  | July      | N/A             |  89,021        | 298,614        | 3.84           | 918           |
+| 2018  | August    | N/A             |  95,094        | 312,542        | 3.83           | 936           |
 
 ## Google Analytics
 
@@ -93,6 +94,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | May       |    16,005 | 56,591 | 729,283  | 8,213,901    |
 | 2018  | June      |    16,608 | 57,874 | 707,313  | 8,046,045    |
 | 2018  | July      |    17,913 | 60,181 | 730,296  | 8,323,160    |
+| 2018  | August    |    23,138 | 67,394 | 784,933  | 9,082,097    |
 
 ## Google Mobile Ads (AdMob)
 
@@ -140,6 +142,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | May       |   709,866  | 659,843     | 10,392  | CA$3.87 |
 | 2018  | June      |   752,225  | 701,424     | 11,701  | CA$4.22 |
 | 2018  | July      |   785,967  | 731,144     | 12,190  | CA$4.44 |
+| 2018  | August    |   699,047  | 649,310     | 10,654  | CA$5.21 |
 
 ## Facebook Audience Network
 
@@ -177,6 +180,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | May       | 175,162  | 135,724     |   550  | US$0.62 |
 | 2018  | June      | 108,245  |  79,275     |   344  | US$0.74 |
 | 2018  | July      | 113,306  |  78,162     |   409  | US$1.37 |
+| 2018  | August    | 324,815  | 228,956     | 1,443  | US$1.51 |
 
 ## Smaato (disabled)
 
