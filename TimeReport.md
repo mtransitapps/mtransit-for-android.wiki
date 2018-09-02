@@ -49,4 +49,5 @@ The time spent working on this project.
 | 2018  | May       |     71:00   |
 | 2018  | June      |     92:30   |
 | 2018  | July      |     62:15   |
-|       | **TOTAL** | **4225:00** |
+| 2018  | August    |    107:30   |
+|       | **TOTAL** | **4332:30** |
