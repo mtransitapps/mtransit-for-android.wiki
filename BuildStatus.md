@@ -11,7 +11,16 @@
 
 ## [NEW] Gradle projects (work in progress)
 
+* **mtransit-for-android**
+
 | Project | Branch | CircleCI | Travis CI  | Bitrise |
 |:------- |:------ |:-------- |:---------- |:------- |
 | mtransit-for-android-gradle | master  | [![CircleCI](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/master.svg?style=svg)](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/master) | [![Travis CI](https://api.travis-ci.org/mtransitapps/mtransit-for-android-gradle.svg?branch=master)](https://travis-ci.org/mtransitapps/mtransit-for-android-gradle/) | [![Bitrise](https://app.bitrise.io/app/16352774a3da9a41/status.svg?token=Ue0WAJU3awNJm80pty5K_g&branch=master)](https://app.bitrise.io/app/16352774a3da9a41) |
 | mtransit-for-android-gradle| mmathieum  | [![CircleCI](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/mmathieum.svg?style=svg)](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/mmathieum) | [![Travis CI](https://api.travis-ci.org/mtransitapps/mtransit-for-android-gradle.svg?branch=mmathieum)](https://travis-ci.org/mtransitapps/mtransit-for-android-gradle/) | [![Bitrise](https://app.bitrise.io/app/16352774a3da9a41/status.svg?token=Ue0WAJU3awNJm80pty5K_g&branch=mmathieum)](https://app.bitrise.io/app/16352774a3da9a41) |
+
+* **us-washington-state-ferry**
+
+| Project | Branch | CircleCI | Travis CI  |
+|:------- |:------ |:-------- |:---------- |
+| us-washington-state-ferry-gradle | master  | [![CircleCI](https://circleci.com/gh/mtransitapps/us-washington-state-ferry-gradle/tree/master.svg?style=svg)](https://circleci.com/gh/mtransitapps/us-washington-state-ferry-gradle/tree/master) | [![Travis CI](https://api.travis-ci.org/mtransitapps/us-washington-state-ferry-gradle.svg?branch=master)](https://travis-ci.org/mtransitapps/us-washington-state-ferry-gradle/) |
+| us-washington-state-ferry-gradle| mmathieum  | [![CircleCI](https://circleci.com/gh/mtransitapps/us-washington-state-ferry-gradle/tree/mmathieum.svg?style=svg)](https://circleci.com/gh/mtransitapps/us-washington-state-ferry-gradle/tree/mmathieum) | [![Travis CI](https://api.travis-ci.org/mtransitapps/us-washington-state-ferry-gradle.svg?branch=mmathieum)](https://travis-ci.org/mtransitapps/us-washington-state-ferry-gradle/) |
