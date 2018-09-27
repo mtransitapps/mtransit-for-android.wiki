@@ -18,6 +18,13 @@
 | mtransit-for-android-gradle | master  | [![CircleCI](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/master.svg?style=svg)](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/master) | [![Travis CI](https://api.travis-ci.org/mtransitapps/mtransit-for-android-gradle.svg?branch=master)](https://travis-ci.org/mtransitapps/mtransit-for-android-gradle/) | [![Bitrise](https://app.bitrise.io/app/16352774a3da9a41/status.svg?token=Ue0WAJU3awNJm80pty5K_g&branch=master)](https://app.bitrise.io/app/16352774a3da9a41) |
 | mtransit-for-android-gradle| mmathieum  | [![CircleCI](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/mmathieum.svg?style=svg)](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/mmathieum) | [![Travis CI](https://api.travis-ci.org/mtransitapps/mtransit-for-android-gradle.svg?branch=mmathieum)](https://travis-ci.org/mtransitapps/mtransit-for-android-gradle/) | [![Bitrise](https://app.bitrise.io/app/16352774a3da9a41/status.svg?token=Ue0WAJU3awNJm80pty5K_g&branch=mmathieum)](https://app.bitrise.io/app/16352774a3da9a41) |
 
+* **ca-vancouver-mobi-bike**
+
+| Project | Branch | CircleCI | Travis CI  |
+|:------- |:------ |:-------- |:---------- |
+| ca-vancouver-mobi-bike-gradle | master  | [![CircleCI](https://circleci.com/gh/mtransitapps/ca-vancouver-mobi-bike-gradle/tree/master.svg?style=svg)](https://circleci.com/gh/mtransitapps/ca-vancouver-mobi-bike-gradle/tree/master) | [![Travis CI](https://api.travis-ci.org/mtransitapps/ca-vancouver-mobi-bike-gradle.svg?branch=master)](https://travis-ci.org/mtransitapps/ca-vancouver-mobi-bike-gradle/) |
+| ca-vancouver-mobi-bike-gradle| mmathieum  | [![CircleCI](https://circleci.com/gh/mtransitapps/ca-vancouver-mobi-bike-gradle/tree/mmathieum.svg?style=svg)](https://circleci.com/gh/mtransitapps/ca-vancouver-mobi-bike-gradle/tree/mmathieum) | [![Travis CI](https://api.travis-ci.org/mtransitapps/ca-vancouver-mobi-bike-gradle.svg?branch=mmathieum)](https://travis-ci.org/mtransitapps/ca-vancouver-mobi-bike-gradle/) |
+
 * **us-snohomish-county-community-transit-bus**
 
 | Project | Branch | CircleCI | Travis CI  |
