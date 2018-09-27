@@ -18,6 +18,13 @@
 | mtransit-for-android-gradle | master  | [![CircleCI](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/master.svg?style=svg)](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/master) | [![Travis CI](https://api.travis-ci.org/mtransitapps/mtransit-for-android-gradle.svg?branch=master)](https://travis-ci.org/mtransitapps/mtransit-for-android-gradle/) | [![Bitrise](https://app.bitrise.io/app/16352774a3da9a41/status.svg?token=Ue0WAJU3awNJm80pty5K_g&branch=master)](https://app.bitrise.io/app/16352774a3da9a41) |
 | mtransit-for-android-gradle| mmathieum  | [![CircleCI](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/mmathieum.svg?style=svg)](https://circleci.com/gh/mtransitapps/mtransit-for-android-gradle/tree/mmathieum) | [![Travis CI](https://api.travis-ci.org/mtransitapps/mtransit-for-android-gradle.svg?branch=mmathieum)](https://travis-ci.org/mtransitapps/mtransit-for-android-gradle/) | [![Bitrise](https://app.bitrise.io/app/16352774a3da9a41/status.svg?token=Ue0WAJU3awNJm80pty5K_g&branch=mmathieum)](https://app.bitrise.io/app/16352774a3da9a41) |
 
+* **us-snohomish-county-community-transit-bus**
+
+| Project | Branch | CircleCI | Travis CI  |
+|:------- |:------ |:-------- |:---------- |
+| us-snohomish-county-community-transit-bus-gradle | master  | [![CircleCI](https://circleci.com/gh/mtransitapps/us-snohomish-county-community-transit-bus-gradle/tree/master.svg?style=svg)](https://circleci.com/gh/mtransitapps/us-snohomish-county-community-transit-bus-gradle/tree/master) | [![Travis CI](https://api.travis-ci.org/mtransitapps/us-snohomish-county-community-transit-bus-gradle.svg?branch=master)](https://travis-ci.org/mtransitapps/us-snohomish-county-community-transit-bus-gradle/) |
+| us-snohomish-county-community-transit-bus-gradle| mmathieum  | [![CircleCI](https://circleci.com/gh/mtransitapps/us-snohomish-county-community-transit-bus-gradle/tree/mmathieum.svg?style=svg)](https://circleci.com/gh/mtransitapps/us-snohomish-county-community-transit-bus-gradle/tree/mmathieum) | [![Travis CI](https://api.travis-ci.org/mtransitapps/us-snohomish-county-community-transit-bus-gradle.svg?branch=mmathieum)](https://travis-ci.org/mtransitapps/us-snohomish-county-community-transit-bus-gradle/) |
+
 * **us-washington-state-ferry**
 
 | Project | Branch | CircleCI | Travis CI  |
