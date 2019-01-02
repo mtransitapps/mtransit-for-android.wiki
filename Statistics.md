@@ -50,6 +50,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | September | N/A             | 102,046        | 327,863        | 3.80           |  969          |
 | 2018  | October   | N/A             | 103,251        | 338,329        | 3.78           |  997          |
 | 2018  | November  | N/A             | 107,303        | 347,912        | 3.74           | 1022          |
+| 2018  | December  | N/A             | 109,830        | 356,058        | 3.73           | 1046          |
 
 ## Google Analytics
 
@@ -101,6 +102,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | September |    25,056 | 74,152 | 933,988  | 10,871,065   |
 | 2018  | October   |    18,085 | 70,649 | 958,181  | 10,708,244   |
 | 2018  | November  |    17,412 | 71,635 | 968,019  | 10,754,699   |
+| 2018  | December  |    15,563 | 69,494 | 877,525  |  9,811,988   |
 
 ## Google Mobile Ads (AdMob)
 
@@ -151,7 +153,8 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | August    |   699,047  |   649,310   | 10,654  | CA$5.21 |
 | 2018  | September |   854,735  |   796,091   | 11,409  | CA$4.83 |
 | 2018  | October   |   867,935  |   807,836   | 11,166  | CA$4.29 |
-| 2018  | November  | 1,120,367  | 1,054,963   | 13,663  | CA$5.00 |
+| 2018  | November  | 1,120,367  |   988,225   | 13,663  | CA$5.00 |
+| 2018  | December  | 1,059,014  | 1,054,963   | 13,497  | CA$5.75 |
 
 ## Facebook Audience Network
 
@@ -193,6 +196,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | September | 273,654  | 194,710     | 1,084  | US$1.23 |
 | 2018  | October   | 267,120  | 173,615     |   823  | US$0.88 |
 | 2018  | November  | 138,749  |  83,332     |   388  | US$0.57 |
+| 2018  | December  |  88,892  |  69,217     |   388  | US$0.94 |
 
 ## Smaato (disabled)
 
