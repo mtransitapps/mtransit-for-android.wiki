@@ -4,7 +4,8 @@ If you choose to join the BETA program, **you have to join the Google Play test 
 
 Once you've join the test, you'll be able to download the apps and receive the updates the same way as with any other app.
 
-1. Join the [Google+ BETA community](https://plus.google.com/communities/111796337224469270605)
+1. (OLD) Join the [Google+ BETA community](https://plus.google.com/communities/111796337224469270605)
+1. (NEW) Join the [Google group](https://groups.google.com/forum/#!forum/montransit-beta)
 
 2. Join the [Google Play test for the main app](https://play.google.com/apps/testing/org.mtransit.android)
 
@@ -88,6 +89,7 @@ Once you've join the test, you'll be able to download the apps and receive the u
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-london-transit-bus-android/master/pub/hi-res-app-icon.png"/> London Transit buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.ca_london_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-milton-transit-bus-android/master/pub/hi-res-app-icon.png"/> Milton Transit buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.ca_milton_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-mississauga-miway-bus-android/master/pub/hi-res-app-icon.png"/> MiWay buses 🚌 (Mississauga) [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.ca_mississauga_miway_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-niagara-falls-transit-bus-android/master/pub/hi-res-app-icon.png"/> Niagara Falls Transit buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.ca_niagara_falls_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-niagara-falls-wego-bus-android/master/pub/hi-res-app-icon.png"/> Niagara Falls WEGO buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.ca_niagara_falls_wego_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-niagara-region-transit-bus-android/master/pub/hi-res-app-icon.png"/> Niagara Region Transit buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.ca_niagara_region_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-oakville-transit-bus-android/master/pub/hi-res-app-icon.png"/> Oakville Transit buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.ca_oakville_transit_bus)
