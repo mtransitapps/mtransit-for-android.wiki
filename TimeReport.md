@@ -55,4 +55,5 @@ The time spent working on this project.
 | 2018  | November  |     64:00   |
 | 2018  | December  |     51:15   |
 | 2019  | January   |     45:45   |
-|       | **TOTAL** | **4678:30** |
+| 2019  | February  |     38:45   |
+|       | **TOTAL** | **4117:15** |
