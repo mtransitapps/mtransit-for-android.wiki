@@ -4,8 +4,7 @@ If you choose to join the BETA program, **you have to join the Google Play test 
 
 Once you've join the test, you'll be able to download the apps and receive the updates the same way as with any other app.
 
-1. (OLD) Join the [Google+ BETA community](https://plus.google.com/communities/111796337224469270605)
-1. (NEW) Join the [Google group](https://groups.google.com/forum/#!forum/montransit-beta)
+1. Join the [Google group](https://groups.google.com/forum/#!forum/montransit-beta)
 
 2. Join the [Google Play test for the main app](https://play.google.com/apps/testing/org.mtransit.android)
 
