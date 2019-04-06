@@ -53,6 +53,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | December  | N/A             | 109,830        | 356,058        | 3.73           | 1046          |
 | 2019  | January   | N/A             | 112,943        | 367,674        | 3.72           | 1078          |
 | 2019  | February  | N/A             | 116,076        | 377,066        | 3.72           | 1096          |
+| 2019  | March     | N/A             | 118,202        | 385,351        | 3.71           | 1130          |
 
 ## Google Analytics
 
@@ -107,6 +108,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | December  |    15,563 | 69,494 |   877,525 |  9,811,988   |
 | 2019  | January   |    20,092 | 75,219 | 1,003,651 | 11,396,736   |
 | 2019  | February  |    16,331 | 72,759 |   950,357 | 10,741,198   |
+| 2019  | March     |    15,812 | 73,985 | 1,025,309 | 11,453,111   |
 
 ## Google Mobile Ads (AdMob)
 
@@ -161,6 +163,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | December  | 1,059,014  |   988,225   | 13,497  | CA$5.75 |
 | 2019  | January   | 1,137,085  | 1,066,573   | 14,529  | CA$3.52 |
 | 2019  | February  | 1,169,201  | 1,098,160   | 14,339  | CA$3.46 |
+| 2019  | March     | 1,312,943  | 1,145,566   | 16,450  | CA$4.10 |
 
 ## Facebook Audience Network
 
@@ -205,6 +208,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | December  |  88,892  |  69,217     |   388  | US$0.94 |
 | 2019  | January   | 247,957  | 155,522     |   807  | US$0.60 |
 | 2019  | February  | 123,297  |  80,114     |   399  | US$0.48 |
+| 2019  | March     | 187,199  | 127,164     |   534  | US$0.81 |
 
 ## InMobi
 
@@ -214,6 +218,7 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | December  |  191,073 |      36,044 |    337 | US$1.07 |
 | 2019  | January   |  465,968 |      57,974 |    626 | US$0.77 |
 | 2019  | February  |  274,449 |      22,288 |    258 | US$0.62 |
+| 2019  | March     |  167,581 |      10,758 |    201 | US$0.65 |
 
 ## Smaato (disabled)
 
