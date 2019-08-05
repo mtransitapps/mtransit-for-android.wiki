@@ -57,6 +57,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | April     | N/A             | 122,383        | 393,110        | 3.69           | 1158          |
 | 2019  | May       | N/A             | 121,099        | 401,560        | 3.69           | 1185          |
 | 2019  | June      | N/A             | 122,879        | 409,948        | 3.69           | 1220          |
+| 2019  | July      | N/A             | 123,716        | 419,454        | 3.69           | 1239          |
 
 ## Google Analytics
 
@@ -115,6 +116,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | April     |    14,923 | 73,816 |   990,114 | 11,145,483   |
 | 2019  | May       |    16,481 | 73,610 |   982,334 | 11,016,043   |
 | 2019  | June      |    16,418 | 72,424 |   904,628 | 10,380,594   |
+| 2019  | July      |    17,497 | 72,714 |   910,547 | 10,461,550   |
 
 ## Google Mobile Ads (AdMob)
 
@@ -173,6 +175,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | April     | 1,144,643  |   967,425   | 13,654  | CA$4.24 |
 | 2019  | May       | 1,258,794  | 1,102,151   | 13,422  | CA$3.32 |
 | 2019  | June      | 1,251,997  | 1,108,315   | 14,055  | CA$3.65 |
+| 2019  | July      | 1,208,142  | 1,116,863   | 13,864  | CA$3.28 |
 
 ## Facebook Audience Network
 
@@ -221,6 +224,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | April     | 309,451  | 195,660     | 1,076  | US$1.27 |
 | 2019  | May       | 150,613  |  98,026     |   574  | US$0.99 |
 | 2019  | June      |  37,371  |  21,643     |   163  | US$1.76 |
+| 2019  | July      |  28,020  |  14,957     |   168  | US$2.94 |
 
 ## InMobi (disabled)
 
