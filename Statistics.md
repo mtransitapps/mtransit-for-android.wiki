@@ -58,9 +58,10 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | May       | N/A             | 121,099        | 401,560        | 3.69           | 1185          |
 | 2019  | June      | N/A             | 122,879        | 409,948        | 3.69           | 1220          |
 | 2019  | July      | N/A             | 123,716        | 419,454        | 3.69           | 1239          |
-| 2019  | August      | N/A           | 122,891        | 427,427        | 3.69           | 1260          |
+| 2019  | August    | N/A             | 122,891        | 427,427        | 3.69           | 1260          |
+| 2019  | September | N/A             | 128,885        | 441,856        | 3.68           | 1294          |
 
-## Google Analytics
+## Google Analytics for Firebase
 
 | Year  | Month     | New Users | Users  | Sessions  | Screen Views |
 | ----- |:--------- | ---------:| ------:| ---------:| ------------:|
@@ -119,6 +120,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | June      |    16,418 | 72,424 |   904,628 | 10,380,594   |
 | 2019  | July      |    17,497 | 72,714 |   910,547 | 10,461,550   |
 | 2019  | August    |    15,387 | 72,200 |   897,018 | 10,324,217   |
+| 2019  | September |    23,086 | 80,074 | 1,014,674 | 11,660,797   |
 
 ## Google Mobile Ads (AdMob)
 
@@ -179,6 +181,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | June      | 1,251,997  | 1,108,315   | 14,055  | CA$3.65 |
 | 2019  | July      | 1,208,142  | 1,116,863   | 13,864  | CA$3.28 |
 | 2019  | August    | 1,039,839  |   920,381   | 11,008  | CA$2.91 |
+| 2019  | September | 1,220,912  | 1,132,254   | 14,335  | CA$3.71 |
 
 ## Facebook Audience Network
 
@@ -229,6 +232,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | June      |  37,371  |  21,643     |   163  | US$1.76 |
 | 2019  | July      |  28,020  |  14,957     |   168  | US$2.94 |
 | 2019  | August    |  20,306  |  10,874     |   116  | US$2.20 |
+| 2019  | September | 170,498  | 134,562     |   803  | US$1.57 |
 
 ## InMobi (disabled)
 
