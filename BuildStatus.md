@@ -16,12 +16,12 @@
 | ca-vancouver-mobi-bike-gradle | master  | [![CircleCI](https://circleci.com/gh/mtransitapps/ca-vancouver-mobi-bike-gradle/tree/master.svg?style=svg)](https://circleci.com/gh/mtransitapps/ca-vancouver-mobi-bike-gradle/tree/master) | [![Travis CI](https://api.travis-ci.org/mtransitapps/ca-vancouver-mobi-bike-gradle.svg?branch=master)](https://travis-ci.org/mtransitapps/ca-vancouver-mobi-bike-gradle/) |
 | ca-vancouver-mobi-bike-gradle| mmathieum  | [![CircleCI](https://circleci.com/gh/mtransitapps/ca-vancouver-mobi-bike-gradle/tree/mmathieum.svg?style=svg)](https://circleci.com/gh/mtransitapps/ca-vancouver-mobi-bike-gradle/tree/mmathieum) | [![Travis CI](https://api.travis-ci.org/mtransitapps/ca-vancouver-mobi-bike-gradle.svg?branch=mmathieum)](https://travis-ci.org/mtransitapps/ca-vancouver-mobi-bike-gradle/) |
 
-* **    us-everett-transit-bus**
+* **us-everett-transit-bus**
 
 | Project | Branch | CircleCI | Travis CI  |
 |:------- |:------ |:-------- |:---------- |
-|     us-everett-transit-bus-gradle | master  | [![CircleCI](https://circleci.com/gh/mtransitapps/    us-everett-transit-bus-gradle/tree/master.svg?style=svg)](https://circleci.com/gh/mtransitapps/    us-everett-transit-bus-gradle/tree/master) | [![Travis CI](https://api.travis-ci.org/mtransitapps/    us-everett-transit-bus-gradle.svg?branch=master)](https://travis-ci.org/mtransitapps/    us-everett-transit-bus-gradle/) |
-|     us-everett-transit-bus-gradle| mmathieum  | [![CircleCI](https://circleci.com/gh/mtransitapps/    us-everett-transit-bus-gradle/tree/mmathieum.svg?style=svg)](https://circleci.com/gh/mtransitapps/    us-everett-transit-bus-gradle/tree/mmathieum) | [![Travis CI](https://api.travis-ci.org/mtransitapps/    us-everett-transit-bus-gradle.svg?branch=mmathieum)](https://travis-ci.org/mtransitapps/    us-everett-transit-bus-gradle/) |
+| us-everett-transit-bus-gradle | master  | [![CircleCI](https://circleci.com/gh/mtransitapps/us-everett-transit-bus-gradle/tree/master.svg?style=svg)](https://circleci.com/gh/mtransitapps/us-everett-transit-bus-gradle/tree/master) | [![Travis CI](https://api.travis-ci.org/mtransitapps/us-everett-transit-bus-gradle.svg?branch=master)](https://travis-ci.org/mtransitapps/us-everett-transit-bus-gradle/) |
+| us-everett-transit-bus-gradle| mmathieum  | [![CircleCI](https://circleci.com/gh/mtransitapps/us-everett-transit-bus-gradle/tree/mmathieum.svg?style=svg)](https://circleci.com/gh/mtransitapps/us-everett-transit-bus-gradle/tree/mmathieum) | [![Travis CI](https://api.travis-ci.org/mtransitapps/us-everett-transit-bus-gradle.svg?branch=mmathieum)](https://travis-ci.org/mtransitapps/us-everett-transit-bus-gradle/) |
 
 * **us-juneau-capital-transit-bus**
 
