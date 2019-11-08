@@ -122,7 +122,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | July      |    17,497 | 72,714 |   910,547 | 10,461,550   |
 | 2019  | August    |    15,387 | 72,200 |   897,018 | 10,324,217   |
 | 2019  | September |    23,086 | 80,074 | 1,014,674 | 11,660,797   |
-| 2019  | October   |    18,170 | 84,437 | _,___,___ | __,___,___   |
+| 2019  | October   |    18,170 | 84,437 | 1,144,094 | 11,795,852   |
 
 ## Google Mobile Ads (AdMob)
 
