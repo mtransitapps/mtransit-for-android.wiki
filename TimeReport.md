@@ -64,4 +64,5 @@ The time spent working on this project.
 | 2019  | August    |     88:30   |
 | 2019  | September |     70:30   |
 | 2019  | October   |     74:00   |
-|       | **TOTAL** | **5146:15** |
+| 2019  | November  |    101:15   |
+|       | **TOTAL** | **5247:30** |
