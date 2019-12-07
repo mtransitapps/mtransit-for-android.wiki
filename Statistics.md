@@ -61,6 +61,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | August    | N/A             | 122,891        | 427,427        | 3.69           | 1260          |
 | 2019  | September | N/A             | 128,885        | 441,856        | 3.68           | 1294          |
 | 2019  | October   | N/A             | 130,708        | 453,069        | 3.68           | 1315          |
+| 2019  | November  | N/A             | 132,219        | 463,825        | 3.68           | 1353          |
 
 ## Google Analytics for Firebase
 
@@ -123,6 +124,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | August    |    15,387 | 72,200 |   897,018 | 10,324,217   |
 | 2019  | September |    23,086 | 80,074 | 1,014,674 | 11,660,797   |
 | 2019  | October   |    18,170 | 84,437 | 1,144,094 | 11,795,852   |
+| 2019  | November  |    18,329 | 86,140 | 1,152,998 | 11,788,356   |
 
 ## Google Mobile Ads (AdMob)
 
@@ -185,6 +187,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | August    | 1,039,839  |   920,381   | 11,008  | CA$2.91 |
 | 2019  | September | 1,220,912  | 1,132,254   | 14,335  | CA$3.71 |
 | 2019  | October   | 1,170,875  | 1,086,987   | 14,937  | CA$4.06 |
+| 2019  | November  | 1,211,452  | 1,126,004   | 14,918  | CA$4.16 |
 
 ## Facebook Audience Network
 
@@ -237,6 +240,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | August    |  20,306  |  10,874     |   116  | US$2.20 |
 | 2019  | September | 170,498  | 134,562     |   803  | US$1.57 |
 | 2019  | October   | 215,396  | 168,747     |   780  | US$0.84 |
+| 2019  | December  | 207,500  | 159,385     |   700  | US$1.27 |
 
 ## InMobi (disabled)
 
