@@ -65,7 +65,7 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | December  | N/A             | 134,740        | 473,924        | 3.69           | 1374          |
 | 2020  | January   | N/A             | 136,560        | 486,700        | 3.69           | 1413          |
 | 2020  | February  | N/A             | 139,935        | 496,545        | 3.69           | 1434          |
-| 2020  | March     | N/A             | 138,890        | 502,687        | 3.69           | 1434          |
+| 2020  | March     | N/A             | 138,890        | 502,687        | 3.71           | 1456          |
 
 ## Google Analytics for Firebase
 
