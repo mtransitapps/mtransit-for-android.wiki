@@ -34,10 +34,12 @@ Users can disable entirely the collection of information by:
 ## 6. Information sent to third parties
 No user information is disclosed directly to third parties.
 
-The app request information from 3rd party data providers such as YouTube (Google).
+The app requests information from 3rd party data providers such as YouTube (Google).
 
- - YouTube's Terms of Service (ToS): https://www.youtube.com/t/terms
- - Google's Privacy Policy: https://policies.google.com/privacy
+By using the app, users are agreeing to be bound by the YouTube Terms of Service and Google Privacy Policy.
+
+ - YouTube Terms of Service (ToS): https://www.youtube.com/t/terms
+ - Google Privacy Policy: https://policies.google.com/privacy
 
 ## 7. Security
 The collected information is stored in third parties services (such as Google Analytics).
