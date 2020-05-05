@@ -20,3 +20,5 @@
 * [Privacy Policy](PrivacyPolicy) ([FR](PrivacyPolicyFr))
 
 * [Security](Security) ([FR](Securityfr))
+
+* [Terms of Use](TermsOfUse) ([FR](TermsOfUseFr))
