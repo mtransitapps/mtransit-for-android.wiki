@@ -13,7 +13,7 @@ The app is an information organizer and aggregator.
 The app shows the best information available, however the information cannot reasonably be verified which means that the information is provided without any guaranty or legal responsibility.
 
 ## 3. Termination
-The user may terminate these terms without cause at any time by uninstalling the app and stopping to use it.
+The user may terminate these terms without cause at any time by uninstalling the app.
 
 ## 4. Third parties
 The app reads information from 3rd party data providers such as YouTube (Google).
