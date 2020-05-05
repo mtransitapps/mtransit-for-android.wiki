@@ -10,10 +10,10 @@ The app provides access to transit information content but does not produce the 
 
 The app is an information organizer and aggregator.
 
-The app shows the best information available, however it cannot reasonably be verified which means that the information is provided without any guaranty and or legal responsibility.
+The app shows the best information available, however the information cannot reasonably be verified which means that the information is provided without any guaranty or legal responsibility.
 
 ## 3. Termination
-The use may terminate these terms without cause at any time by uninstalling the app and stopping to use it.
+The user may terminate these terms without cause at any time by uninstalling the app and stopping to use it.
 
 ## 4. Third parties
 The app reads information from 3rd party data providers such as YouTube (Google).
