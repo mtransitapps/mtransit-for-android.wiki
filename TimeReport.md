@@ -69,4 +69,5 @@ The time spent working on this project.
 | 2020  | January   |     51:45   |
 | 2020  | February  |     86:45   |
 | 2020  | March     |     84:15   |
-|       | **TOTAL** | **5551:45** |
+| 2020  | Aoril     |     77:45   |
+|       | **TOTAL** | **5629:30** |
