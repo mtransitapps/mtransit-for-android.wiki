@@ -66,6 +66,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | January   | N/A             | 136,560        | 486,700        | 3.69           | 1413          |
 | 2020  | February  | N/A             | 139,935        | 496,545        | 3.69           | 1434          |
 | 2020  | March     | N/A             | 138,890        | 502,687        | 3.71           | 1456          |
+| 2020  | April     | N/A             | 131,999        | 505,287        | 3.71           | 1476          |
 
 ## Google Analytics for Firebase
 
@@ -133,6 +134,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | January   |    21,325 | 91,653 | 1,140,773 | 11,669,610   |
 | 2020  | February  |    16,565 | 78,374 | 1,064,085 | 10,852,363   |
 | 2020  | March     |    11,459 | 68,221 |   779,396 |  7,408,731   |
+| 2020  | April     |     6,041 | 48,523 |   392,961 |  3,212,218   |
 
 ## Google Mobile Ads (AdMob)
 
@@ -200,6 +202,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | January   |   962,833  |   899,573   | 13,556  | CA$3.06 |
 | 2020  | February  |   961,053  |   898,574   | 13,034  | CA$3.16 |
 | 2020  | March     |   736,071  |   685,270   |  9,403  | CA$3.15 |
+| 2020  | April     |   350,585  |   318,695   |  5,028  | CA$3.05 |
 
 ## Facebook Audience Network
 
@@ -257,6 +260,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | January   | 550,791  | 400,774     | 1,877  | US$0.91 |
 | 2020  | February  | 506,125  | 312,611     | 1,282  | US$1.05 |
 | 2020  | March     | 358,879  | 178,297     |   817  | US$1.14 |
+| 2020  | April     | 117,727  |  84,893     |   414  | US$0.92 |
 
 ## InMobi (disabled)
 
