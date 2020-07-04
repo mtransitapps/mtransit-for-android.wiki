@@ -138,7 +138,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | March     |    11,459 | 68,221 |   779,396 |  7,408,731   |
 | 2020  | April     |     6,041 | 48,523 |   392,961 |  3,212,218   |
 | 2020  | May       |     6,797 | 50,838 |   435,774 |  3,839,436   |
-| 2020  | June      |      TODO |   TODO |      TODO |       TODO   |
+| 2020  | June      |     9,015 | 54,385 |   519,159 |  5,125,904   |
 
 ## Google Mobile Ads (AdMob)
 
