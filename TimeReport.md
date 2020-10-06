@@ -73,3 +73,5 @@ The time spent working on this project.
 | 2020  | May       |     90:45   |
 | 2020  | June      |     52:15   |
 | 2020  | July      |     55:00   |
+| 2020  | August    |     60:00   |
+| 2020  | September |     40:00   |
