@@ -219,6 +219,14 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | August    |   684,385  |   590,915   |  9,202  | CA$4.12 |
 | 2020  | September |   767,644  |   652,367   |  9,138  | CA$4.01 |
 
+## Google Mobile Ads (AdMob) - Rewarded
+
+| Year  | Month     | Requests   | Impressions | Clicks  | RPM      |
+| ----- |:--------- | ----------:| -----------:| -------:| --------:|
+| 2020  | July      |         0  |         0   |      0  |  CA$0.00 |
+| 2020  | August    |     1,990  |         8   |      1  | CA$58.49 |
+| 2020  | September |   978,842  |       937   |     76  | CA$26.72 |
+
 ## Facebook Audience Network
 
 | Year  | Month     | Requests | Impressions | Clicks | RPM     | 
