@@ -71,6 +71,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | June      | N/A             | 125,697        | 512,473        | 3.72           | 1,529         |
 | 2020  | July      | N/A             | 122,354        | 517,166        | 3.73           | 1,553         |
 | 2020  | August    | N/A             | 122,652        | 522,837        | 3.73           | 1,583         |
+| 2020  | September | N/A             | 125,431        | 529,446        | 3.74           | 1,619         |
 
 ## Google Analytics for Firebase
 
@@ -143,6 +144,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | June      |     9,015 | 54,385 |   519,159 |  5,125,904   |
 | 2020  | July      |     9,758 | 56,496 |   576,195 |  5,876,457   |
 | 2020  | August    |    11,619 | 57,431 |   569,310 |  5,826,444   |
+| 2020  | September |    12,470 | 61,128 |   689,963 |  6,279,414   |
 
 ## Google Mobile Ads (AdMob)
 
@@ -214,7 +216,8 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | May       |   370,510  |   329,898   |  5,446  | CA$3.60 |
 | 2020  | June      |   471,881  |   420,882   |  7,151  | CA$3.66 |
 | 2020  | July      |   659,112  |   584,676   |  9,335  | CA$3.76 |
-| 2020  | August    |   686,375  |   590,923   |  9,203  | CA$4.12 |
+| 2020  | August    |   684,385  |   590,915   |  9,202  | CA$4.12 |
+| 2020  | September |   767,644  |   652,367   |  9,138  | CA$4.01 |
 
 ## Facebook Audience Network
 
@@ -277,6 +280,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | June      | 313,616  | 196,092     | 1,141  | US$1.62 |
 | 2020  | July      | 144,050  | 108,236     |   569  | US$0.86 |
 | 2020  | August    | 132,106  |  99,142     |   442  | US$1.32 |
+| 2020  | September | 133,860  |  83,729     |   330  | US$1.11 |
 
 ## InMobi (disabled)
 
