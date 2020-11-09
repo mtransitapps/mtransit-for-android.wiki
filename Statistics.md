@@ -72,7 +72,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | July      | N/A             | 122,354        | 517,166        | 3.73           | 1,553         |
 | 2020  | August    | N/A             | 122,652        | 522,837        | 3.73           | 1,583         |
 | 2020  | September | N/A             | 125,431        | 529,446        | 3.74           | 1,619         |
-| 2020  | December  | N/A             | 124,168        | 535,051        | 3.74           | 1,637         |
+| 2020  | October   | N/A             | 124,168        | 535,051        | 3.74           | 1,637         |
 
 ## Google Analytics for Firebase
 
