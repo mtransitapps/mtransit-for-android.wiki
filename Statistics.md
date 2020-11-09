@@ -72,6 +72,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | July      | N/A             | 122,354        | 517,166        | 3.73           | 1,553         |
 | 2020  | August    | N/A             | 122,652        | 522,837        | 3.73           | 1,583         |
 | 2020  | September | N/A             | 125,431        | 529,446        | 3.74           | 1,619         |
+| 2020  | December  | N/A             | 124,168        | 535,051        | 3.74           | 1,637         |
 
 ## Google Analytics for Firebase
 
@@ -145,6 +146,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | July      |     9,758 | 56,496 |   576,195 |  5,876,457   |
 | 2020  | August    |    11,619 | 57,431 |   569,310 |  5,826,444   |
 | 2020  | September |    12,470 | 61,128 |   689,963 |  6,279,414   |
+| 2020  | October   |    10,777 | 56,211 |   664,621 |  3,557,063   |
 
 ## Google Mobile Ads (AdMob)
 
@@ -218,6 +220,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | July      |   659,112  |   584,676   |  9,335  | CA$3.76 |
 | 2020  | August    |   684,385  |   590,915   |  9,202  | CA$4.12 |
 | 2020  | September |   767,644  |   652,367   |  9,138  | CA$4.01 |
+| 2020  | October   |   683,912  |   557,525   |  8,172  | CA$4.70 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -226,6 +229,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | July      |         0  |         0   |      0  |  CA$0.00 |
 | 2020  | August    |     1,990  |         8   |      1  | CA$58.49 |
 | 2020  | September |   978,842  |       937   |     76  | CA$26.72 |
+| 2020  | October   | 1,200,939  |     1,382   |    152  | CA$35.56 |
 
 ## Facebook Audience Network
 
@@ -289,6 +293,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | July      | 144,050  | 108,236     |   569  | US$0.86 |
 | 2020  | August    | 132,106  |  99,142     |   442  | US$1.32 |
 | 2020  | September | 133,860  |  83,729     |   330  | US$1.11 |
+| 2020  | October   | 194,411  | 132,411     |   655  | US$1.57 |
 
 ## InMobi (disabled)
 
