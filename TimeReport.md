@@ -78,3 +78,4 @@ The time spent working on this project.
 | 2020  | October   |     51:00   |
 | 2020  | November  |     34:00   |
 | 2020  | December  |     93:15   |
+| 2021  | January   |    100:45   |
