@@ -76,6 +76,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | November  | N/A             | 122,925        | 540,109        | 3.75           | 1,660         |
 | 2020  | December  | N/A             | 116,346        | 544,242        | 3.75           | 1,681         |
 | 2021  | January   | N/A             | 113,432        | 548,417        | 3.75           | 1,699         |
+| 2021  | February  | N/A             | 112,829        | 552,467        | 3.75           | 1,699         |
 
 ## Google Analytics for Firebase
 
@@ -153,6 +154,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | November  |    10,340 | 53,872 |   633,337 |  3,288,731   |
 | 2020  | December  |     8,885 | 51,391 |   595,292 |  3,218,438   |
 | 2021  | January   |     8,084 | 49,219 |   543,976 |  2,957,578   |
+| 2021  | February  |     7,859 | 53,168 |   521,819 |  2,845,345   |
 
 ## Google Mobile Ads (AdMob)
 
@@ -230,6 +232,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | November  |   688,209  |   578,622   |  7,805  | CA$4.62 |
 | 2020  | December  |   632,406  |   549,857   |  7,128  | CA$4.70 |
 | 2021  | January   |   533,294  |   488,510   |  6,045  | CA$3.39 |
+| 2021  | February  |   546,889  |   507,334   |  6,252  | CA$4.00 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -242,6 +245,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | November  |   870,264  |       757   |    111  | CA$53.34 |
 | 2020  | December  |   798,094  |       953   |     94  | CA$38.28 |
 | 2021  | January   |   736,450  |       817   |     49  | CA$37.42 |
+| 2021  | February  |   705,902  |       806   |     44  | CA$40.83 |
 
 ## Facebook Audience Network
 
@@ -309,6 +313,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | November  | 111,799  |  71,791     |   300  | US$1.14 |
 | 2020  | December  | 108,782  |  63,941     |   291  | US$1.19 |
 | 2021  | January   | 109,804  |  70,081     |   316  | US$0.84 |
+| 2021  | February  |  69,171  |  41,039     |   179  | US$0.80 |
 
 ## InMobi (disabled)
 
