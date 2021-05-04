@@ -77,7 +77,8 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | December  | N/A             | 116,346        | 544,242        | 3.75           | 1,681         |
 | 2021  | January   | N/A             | 113,432        | 548,417        | 3.75           | 1,699         |
 | 2021  | February  | N/A             | 112,829        | 552,467        | 3.75           | 1,699         |
-| 2021  | Mars      | N/A             | 118,523        | 556,901        | 3.75           | 1,744         |
+| 2021  | March     | N/A             | 118,523        | 556,901        | 3.75           | 1,744         |
+| 2021  | April     | N/A             | 116,252        | 560,755        | 3.75           | 1,749         |
 
 ## Google Analytics for Firebase
 
@@ -156,7 +157,8 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | December  |     8,885 | 51,391 |   595,292 |  3,218,438   |
 | 2021  | January   |     8,084 | 49,219 |   543,976 |  2,957,578   |
 | 2021  | February  |     7,859 | 53,168 |   521,819 |  2,845,345   |
-| 2021  | Mars      |     9,176 | 52,472 |   550,912 |  3,025,939   |
+| 2021  | March     |     9,176 | 52,472 |   550,912 |  3,025,939   |
+| 2021  | April     |     7,484 | 49,855 |   487,946 |  3,107,320   |
 
 ## Google Mobile Ads (AdMob)
 
@@ -235,7 +237,8 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | December  |   632,406  |   549,857   |  7,128  | CA$4.70 |
 | 2021  | January   |   533,294  |   488,510   |  6,045  | CA$3.39 |
 | 2021  | February  |   546,889  |   507,334   |  6,252  | CA$4.00 |
-| 2021  | Mars      |   625,659  |   577,649   |  7,306  | CA$4.28 |
+| 2021  | March     |   625,659  |   577,649   |  7,306  | CA$4.28 |
+| 2021  | April     |   616,558  |   481,296   |  5,782  | CA$4.14 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -249,7 +252,8 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | December  |   798,094  |       953   |     94  | CA$38.28 |
 | 2021  | January   |   736,450  |       817   |     49  | CA$37.42 |
 | 2021  | February  |   705,902  |       806   |     44  | CA$40.83 |
-| 2021  | Mars      |   741,047  |     1,030   |     32  | CA$60.63 |
+| 2021  | March     |   741,047  |     1,030   |     32  | CA$60.63 |
+| 2021  | April     |   551,933  |     1,205   |     46  | CA$69.17 |
 
 ## Facebook Audience Network
 
@@ -318,7 +322,8 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | December  | 108,782  |  63,941     |   291  | US$1.19 |
 | 2021  | January   | 109,804  |  70,081     |   316  | US$0.84 |
 | 2021  | February  |  69,171  |  41,039     |   179  | US$0.80 |
-| 2021  | Mars      |  81,390  |  55,843     |   230  | US$0.81 |
+| 2021  | March     |  81,390  |  55,843     |   230  | US$0.81 |
+| 2021  | April     | 101,067  |  98,804     |   700  | US$2.36 |
 
 ## InMobi (disabled)
 
