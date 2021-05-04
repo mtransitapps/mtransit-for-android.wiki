@@ -80,4 +80,5 @@ The time spent working on this project.
 | 2020  | December  |     93:15   |
 | 2021  | January   |    100:45   |
 | 2021  | February  |    103:45   |
-| 2021  | Mars      |    114:45   |
+| 2021  | March     |    114:45   |
+| 2021  | April     |    114:45   |
