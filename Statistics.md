@@ -80,6 +80,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | March     | N/A             | 118,523        | 556,901        | 3.75           | 1,744         |
 | 2021  | April     | N/A             | 116,252        | 560,755        | 3.75           | 1,749         |
 | 2021  | May       | N/A             | 113,292        | 565,284        | 3.76           | 1,766         |
+| 2021  | June      | N/A             | 113,781        | 570,762        | 3.76           | 1,780         |
 
 ## Google Analytics for Firebase
 
@@ -161,6 +162,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | March     |     9,176 | 52,472 |   550,912 |  3,025,939   |
 | 2021  | April     |     7,484 | 49,855 |   487,946 |  3,107,320   |
 | 2021  | May       |     8,505 | 49,536 |   478,466 |  3,196,052   |
+| 2021  | June      |    10,175 | 50,837 |   513,800 |  3,593,195   |
 
 ## Google Mobile Ads (AdMob)
 
@@ -242,6 +244,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | March     |   625,659  |   577,649   |  7,306  | CA$4.28 |
 | 2021  | April     |   616,558  |   481,296   |  5,782  | CA$4.14 |
 | 2021  | May       |   628,821  |   491,508   |  5,943  | CA$4.81 |
+| 2021  | June      |   697,854  |   543,775   |  6,365  | CA$5.83 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -258,6 +261,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | March     |   741,047  |     1,030   |     32  | CA$60.63 |
 | 2021  | April     |   551,933  |     1,205   |     46  | CA$69.17 |
 | 2021  | May       |   565,778  |     1,264   |     64  | CA$74.14 |
+| 2021  | June      |   635,661  |     1,351   |    111  | CA$79.04 |
 
 ## Facebook Audience Network
 
@@ -329,6 +333,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | March     |  81,390  |  55,843     |   230  | US$0.81 |
 | 2021  | April     | 118,672  |  98,804     |   700  | US$2.36 |
 | 2021  | May       | 117,422  |  88,591     |   652  | US$3.07 |
+| 2021  | June      | 115,523  |  93,001     |   810  | US$3.52 |
 
 ## InMobi (disabled)
 
