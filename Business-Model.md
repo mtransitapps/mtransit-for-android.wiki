@@ -8,7 +8,7 @@
 # Keys Activities
 * Developing a mobile app extracting transit agencies information and showing it in a non-overwhelming user interface.
 * We don't have a back-end because we have no added-value to give users: we find useful information from various sources and try to make sense of them to best inform public transit users.
-* App is on Android only for now (2 Billions users worldwide, especially popular among public transit users). We'll develop for other mobile platforms once we can pay people to do it.
+* App is on Android only for now (3 Billions users worldwide, especially popular among public transit users). We'll develop for other mobile platforms once we can pay people to do it.
 
 # Keys Resources
 * Software developer(s)
