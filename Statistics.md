@@ -247,7 +247,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | April     |   616,558  |   481,296   |  5,782  | CA$4.14 |
 | 2021  | May       |   628,821  |   491,508   |  5,943  | CA$4.81 |
 | 2021  | June      |   697,854  |   543,775   |  6,365  | CA$5.83 |
-| 2021  | July      |   772,227  |   544,446   |  67,062 | CA$5.47 |
+| 2021  | July      |   772,227  |   544,446   |  7,062 | CA$5.47 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
