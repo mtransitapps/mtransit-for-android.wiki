@@ -84,3 +84,4 @@ The time spent working on this project.
 | 2021  | April     |    114:45   |
 | 2021  | May       |     96:45   |
 | 2021  | June      |    104:15   |
+| 2021  | July      |     98:00   |
