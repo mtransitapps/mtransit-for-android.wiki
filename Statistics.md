@@ -338,7 +338,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | April     | 118,672  |  98,804     |   700  | US$2.36 |
 | 2021  | May       | 117,422  |  88,591     |   652  | US$3.07 |
 | 2021  | June      | 115,523  |  93,001     |   810  | US$3.52 |
-| 2021  | July      | ???,???  |  ??,???     |   ???  | US$?.?? |
+| 2021  | July      | 193,859  | 164,356     | 1,174  | US$2.90 |
 
 ## InMobi (disabled)
 
