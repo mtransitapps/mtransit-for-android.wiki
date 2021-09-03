@@ -82,6 +82,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | May       | N/A             | 113,292        | 565,284        | 3.76           | 1,766         |
 | 2021  | June      | N/A             | 113,781        | 570,762        | 3.76           | 1,780         |
 | 2021  | July      | N/A             | 116,860        | 578,034        | 3.74           | 1,814         |
+| 2021  | August    | N/A             | 117,120        | 588,077        | 3.74           | 1,834         |
 
 ## Google Analytics for Firebase
 
@@ -165,6 +166,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | May       |     8,505 | 49,536 |   478,466 |  3,196,052   |
 | 2021  | June      |    10,175 | 50,837 |   513,800 |  3,593,195   |
 | 2021  | July      |    12,073 | 53,920 |   553,278 |  3,983,632   |
+| 2021  | August    |    15,741 | 60,218 |   581,072 |  4,279,086   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -247,25 +249,27 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | April     |   616,558  |   481,296   |  5,782  | CA$4.14 |
 | 2021  | May       |   628,821  |   491,508   |  5,943  | CA$4.81 |
 | 2021  | June      |   697,854  |   543,775   |  6,365  | CA$5.83 |
-| 2021  | July      |   772,227  |   544,446   |  7,062 | CA$5.47 |
+| 2021  | July      |   772,227  |   544,446   |  7,062  | CA$5.47 |
+| 2021  | August    |   778,124  |   645,047   |  9,148  | CA$4.66 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
-| Year  | Month     | Requests   | Impressions | Clicks  | RPM      |
-| ----- |:--------- | ----------:| -----------:| -------:| --------:|
-| 2020  | July      |         0  |         0   |      0  |  CA$0.00 |
-| 2020  | August    |     1,990  |         8   |      1  | CA$58.49 |
-| 2020  | September |   978,842  |       937   |     76  | CA$26.72 |
-| 2020  | October   | 1,200,939  |     1,382   |    152  | CA$35.56 |
-| 2020  | November  |   870,264  |       757   |    111  | CA$53.34 |
-| 2020  | December  |   798,094  |       953   |     94  | CA$38.28 |
-| 2021  | January   |   736,450  |       817   |     49  | CA$37.42 |
-| 2021  | February  |   705,902  |       806   |     44  | CA$40.83 |
-| 2021  | March     |   741,047  |     1,030   |     32  | CA$60.63 |
-| 2021  | April     |   551,933  |     1,205   |     46  | CA$69.17 |
-| 2021  | May       |   565,778  |     1,264   |     64  | CA$74.14 |
-| 2021  | June      |   635,661  |     1,351   |    111  | CA$79.04 |
-| 2021  | July      |   670,906  |     1,592   |    123  | CA$95.17 |
+| Year  | Month     | Requests   | Impressions | Clicks  | RPM       |
+| ----- |:--------- | ----------:| -----------:| -------:| ---------:|
+| 2020  | July      |         0  |         0   |      0  |   CA$0.00 |
+| 2020  | August    |     1,990  |         8   |      1  |  CA$58.49 |
+| 2020  | September |   978,842  |       937   |     76  |  CA$26.72 |
+| 2020  | October   | 1,200,939  |     1,382   |    152  |  CA$35.56 |
+| 2020  | November  |   870,264  |       757   |    111  |  CA$53.34 |
+| 2020  | December  |   798,094  |       953   |     94  |  CA$38.28 |
+| 2021  | January   |   736,450  |       817   |     49  |  CA$37.42 |
+| 2021  | February  |   705,902  |       806   |     44  |  CA$40.83 |
+| 2021  | March     |   741,047  |     1,030   |     32  |  CA$60.63 |
+| 2021  | April     |   551,933  |     1,205   |     46  |  CA$69.17 |
+| 2021  | May       |   565,778  |     1,264   |     64  |  CA$74.14 |
+| 2021  | June      |   635,661  |     1,351   |    111  |  CA$79.04 |
+| 2021  | July      |   670,906  |     1,592   |    123  |  CA$95.17 |
+| 2021  | August    |   346,895  |       651   |     61  | CA$192.87 |
 
 ## Facebook Audience Network
 
@@ -339,6 +343,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | May       | 117,422  |  88,591     |   652  | US$3.07 |
 | 2021  | June      | 115,523  |  93,001     |   810  | US$3.52 |
 | 2021  | July      | 193,859  | 164,356     | 1,174  | US$2.90 |
+| 2021  | August    | 287,427  |  76,688     |   540  | US$2.85 |
 
 ## InMobi (disabled)
 
