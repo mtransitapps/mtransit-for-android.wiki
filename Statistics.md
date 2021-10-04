@@ -82,7 +82,8 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | May       | N/A             | 113,292        | 565,284        | 3.76           | 1,766         |
 | 2021  | June      | N/A             | 113,781        | 570,762        | 3.76           | 1,780         |
 | 2021  | July      | N/A             | 116,860        | 578,034        | 3.74           | 1,814         |
-| 2021  | August    | N/A             | 117,120        | 588,077        | 3.74           | 1,834         |
+| 2021  | August    | N/A             | 117,120        | 588,077        | 3.74           | 1,823         |
+| 2021  | September | N/A             | 123,853        | 599,266        | 3.74           | 1,838         |
 
 ## Google Analytics for Firebase
 
@@ -167,6 +168,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | June      |    10,175 | 50,837 |   513,800 |  3,593,195   |
 | 2021  | July      |    12,073 | 53,920 |   553,278 |  3,983,632   |
 | 2021  | August    |    15,741 | 60,218 |   581,072 |  4,279,086   |
+| 2021  | September |    17,040 | 63,814 |   656,562 |  4,098,327   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -251,6 +253,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | June      |   697,854  |   543,775   |  6,365  | CA$5.83 |
 | 2021  | July      |   772,227  |   544,446   |  7,062  | CA$5.47 |
 | 2021  | August    |   778,124  |   645,047   |  9,148  | CA$4.66 |
+| 2021  | September |   941,724  |   761,609   |  9,183  | CA$4.72 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -270,6 +273,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | June      |   635,661  |     1,351   |    111  |  CA$79.04 |
 | 2021  | July      |   670,906  |     1,592   |    123  |  CA$95.17 |
 | 2021  | August    |   346,895  |       651   |     61  | CA$192.87 |
+| 2021  | September |   458,335  |       837   |     91  | CA$176.16 |
 
 ## Facebook Audience Network
 
@@ -344,6 +348,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | June      | 115,523  |  93,001     |   810  | US$3.52 |
 | 2021  | July      | 193,859  | 164,356     | 1,174  | US$2.90 |
 | 2021  | August    | 287,427  |  76,688     |   540  | US$2.85 |
+| 2021  | September | 285,373  | 128,534     |   725  | US$2.68 |
 
 ## InMobi (disabled)
 
