@@ -84,6 +84,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | July      | N/A             | 116,860        | 578,034        | 3.74           | 1,814         |
 | 2021  | August    | N/A             | 117,120        | 588,077        | 3.74           | 1,823         |
 | 2021  | September | N/A             | 123,853        | 599,266        | 3.74           | 1,838         |
+| 2021  | October   | N/A             | 124,699        | 607,425        | 3.74           | 1,864         |
 
 ## Google Analytics for Firebase
 
@@ -169,6 +170,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | July      |    12,073 | 53,920 |   553,278 |  3,983,632   |
 | 2021  | August    |    15,741 | 60,218 |   581,072 |  4,279,086   |
 | 2021  | September |    17,040 | 63,814 |   656,562 |  4,098,327   |
+| 2021  | October   |    12,919 | 63,182 |   645,649 |  3,898,502   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -254,6 +256,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | July      |   772,227  |   544,446   |  7,062  | CA$5.47 |
 | 2021  | August    |   778,124  |   645,047   |  9,148  | CA$4.66 |
 | 2021  | September |   941,724  |   761,609   |  9,183  | CA$4.72 |
+| 2021  | October   |   906,462  |   701,506   |  8,726  | CA$4.96 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -274,6 +277,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | July      |   670,906  |     1,592   |    123  |  CA$95.17 |
 | 2021  | August    |   346,895  |       651   |     61  | CA$192.87 |
 | 2021  | September |   458,335  |       837   |     91  | CA$176.16 |
+| 2021  | October   |   388,566  |       655   |     74  | CA$179.96 |
 
 ## Facebook Audience Network
 
@@ -349,6 +353,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | July      | 193,859  | 164,356     | 1,174  | US$2.90 |
 | 2021  | August    | 287,427  |  76,688     |   540  | US$2.85 |
 | 2021  | September | 285,373  | 128,534     |   725  | US$2.68 |
+| 2021  | October   | 244,341  | 174,537     |   928  | US$2.46 |
 
 ## InMobi (disabled)
 
