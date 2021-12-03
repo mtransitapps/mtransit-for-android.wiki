@@ -88,3 +88,4 @@ The time spent working on this project.
 | 2021  | August    |     56:45   |
 | 2021  | September |     86:15   |
 | 2021  | October   |     51:45   |
+| 2021  | November  |     21:00   |
