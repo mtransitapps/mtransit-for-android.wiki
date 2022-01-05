@@ -86,6 +86,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | September | N/A             | 123,853        | 599,266        | 3.74           | 1,838         |
 | 2021  | October   | N/A             | 124,699        | 607,425        | 3.74           | 1,864         |
 | 2021  | November  | N/A             | 127,033        | 615,358        | 3.73           | 1,880         |
+| 2021  | December  | N/A             | 123,709        | 622,778        | 3.73           | 1,880         |
 
 ## Google Analytics for Firebase
 
@@ -158,7 +159,7 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | June      |     9,015 | 54,385 |   519,159 |  5,125,904   |
 | 2020  | July      |     9,758 | 56,496 |   576,195 |  5,876,457   |
 | 2020  | August    |    11,619 | 57,431 |   569,310 |  5,826,444   |
-| 2020  | September |    12,470 | 61,128 |   689,963 |  6,279,414   |
+| 2020  | September |    12,470 | 61,128 |   689,963 |  6,279,414÷2 |
 | 2020  | October   |    10,777 | 56,211 |   664,621 |  3,557,063   |
 | 2020  | November  |    10,340 | 53,872 |   633,337 |  3,288,731   |
 | 2020  | December  |     8,885 | 51,391 |   595,292 |  3,218,438   |
@@ -173,6 +174,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | September |    17,040 | 63,814 |   656,562 |  4,098,327   |
 | 2021  | October   |    12,919 | 63,182 |   645,649 |  3,898,502   |
 | 2021  | November  |    13,356 | 63,198 |   652,590 |  3,928,729   |
+| 2021  | December  |    12,618 | 62,990 |   605,374 |  3,630,060   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -260,6 +262,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | September |   941,724  |   761,609   |  9,183  | CA$4.72 |
 | 2021  | October   |   906,462  |   701,506   |  8,726  | CA$4.96 |
 | 2021  | November  |   935,876  |   718,817   |  8,324  | CA$5.62 |
+| 2021  | December  |   898,232  |   656,565   |  7,296  | CA$5.62 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -282,6 +285,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | September |   458,335  |       837   |     91  | CA$176.16 |
 | 2021  | October   |   388,566  |       655   |     74  | CA$179.96 |
 | 2021  | November  |   437,976  |       673   |     64  | CA$157.43 |
+| 2021  | December  |   388,234  |       632   |     74  | CA$207.92 |
 
 ## Facebook Audience Network
 
@@ -359,6 +363,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | September | 285,373  | 128,534     |   725  | US$2.68 |
 | 2021  | October   | 244,341  | 174,537     |   928  | US$2.46 |
 | 2021  | November  | 182,110  | 150,411     |   955  | US$2.92 |
+| 2021  | December  | 217,612  | 180,476     | 1,186  | US$2.88 |
 
 ## InMobi (disabled)
 
