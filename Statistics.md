@@ -176,6 +176,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | October   |    12,919 | 63,182 |   645,649 |  3,898,502   |
 | 2021  | November  |    13,356 | 63,198 |   652,590 |  3,928,729   |
 | 2021  | December  |    12,618 | 62,990 |   605,374 |  3,630,060   |
+| 2022  | January   |    11,546 | 58,909 |   524,549 |  3,168,998   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -264,6 +265,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | October   |   906,462  |   701,506   |  8,726  | CA$4.96 |
 | 2021  | November  |   935,876  |   718,817   |  8,324  | CA$5.62 |
 | 2021  | December  |   898,232  |   656,565   |  7,296  | CA$5.62 |
+| 2022  | January   |   805,189  |   581,632   |  6,452  | CA$3.77 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -287,6 +289,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | October   |   388,566  |       655   |     74  | CA$179.96 |
 | 2021  | November  |   437,976  |       673   |     64  | CA$157.43 |
 | 2021  | December  |   388,234  |       632   |     74  | CA$207.92 |
+| 2022  | January   |   316,028  |       487   |     35  | CA$147.83 |
 
 ## Facebook Audience Network
 
@@ -365,6 +368,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | October   | 244,341  | 174,537     |   928  | US$2.46 |
 | 2021  | November  | 182,110  | 150,411     |   955  | US$2.92 |
 | 2021  | December  | 217,612  | 180,476     | 1,186  | US$2.88 |
+| 2022  | January   | 237,807  | 175,683     | 1,068  | US$2.25 |
 
 ## InMobi (disabled)
 
