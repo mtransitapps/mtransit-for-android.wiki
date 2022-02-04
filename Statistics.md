@@ -87,6 +87,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | October   | N/A             | 124,699        | 607,425        | 3.74           | 1,864         |
 | 2021  | November  | N/A             | 127,033        | 615,358        | 3.73           | 1,880         |
 | 2021  | December  | N/A             | 123,709        | 622,778        | 3.73           | 1,886         |
+| 2022  | January   | N/A             | 126,603        | 629,814        | 3.73           | 1,913         |
 
 ## Google Analytics for Firebase
 
