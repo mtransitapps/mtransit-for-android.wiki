@@ -91,3 +91,4 @@ The time spent working on this project.
 | 2021  | November  |     21:00   |
 | 2021  | December  |     33:30   |
 | 2022  | January   |     32:30   |
+| 2022  | February  |     29:15   |
