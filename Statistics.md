@@ -89,6 +89,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | December  | N/A             | 123,709        | 622,778        | 3.73           | 1,886         |
 | 2022  | January   | N/A             | 126,603        | 629,814        | 3.73           | 1,913         |
 | 2022  | February  | N/A             | 127,184        | 498,110?       | 3.64?          | 1,459?        |
+| 2022  | March     | N/A             | 127,233        | 506,274        | 3.73           | 1,950         |
 
 ## Google Analytics for Firebase
 
@@ -179,6 +180,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | December  |    12,618 | 62,990 |   605,374 |  3,630,060   |
 | 2022  | January   |    11,546 | 58,909 |   524,549 |  3,168,998   |
 | 2022  | February  |    10,970 | 63,511 |   564,142 |  3,355,373   |
+| 2022  | March     |    13,044 | 66,499 |   677,970 |  3,970,058   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -269,6 +271,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | December  |   898,232  |   656,565   |  7,296  | CA$5.62 |
 | 2022  | January   |   805,189  |   581,632   |  6,452  | CA$3.77 |
 | 2022  | February  |   849,811  |   653,125   |  6,397  | CA$3.98 |
+| 2022  | March     | 1,017,525  |   761,140   |  6,708  | CA$5.14 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -294,6 +297,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | December  |   388,234  |       632   |     74  | CA$207.97 |
 | 2022  | January   |   316,028  |       487   |     35  | CA$147.80 |
 | 2022  | February  |   326,058  |       401   |     40  | CA$131.53 |
+| 2022  | March     |   305,941  |       703   |     74  | CA$120.70 |
 
 ## Facebook Audience Network
 
@@ -374,6 +378,7 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | December  | 217,612  | 180,476     | 1,186  | US$2.88 |
 | 2022  | January   | 237,807  | 175,683     | 1,068  | US$2.25 |
 | 2022  | February  | 189,848  | 135,626     |   850  | US$2.45 |
+| 2022  | March     | 242,134  | 174,921     | 1,413  | US$4.06 |
 
 ## InMobi (disabled)
 
