@@ -88,8 +88,9 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | November  | N/A             | 127,033        | 615,358        | 3.73           | 1,880         |
 | 2021  | December  | N/A             | 123,709        | 622,778        | 3.73           | 1,886         |
 | 2022  | January   | N/A             | 126,603        | 629,814        | 3.73           | 1,913         |
-| 2022  | February  | N/A             | 127,184        | 498,110?       | 3.64?          | 1,459?        |
+| 2022  | February  | N/A             | 127,184        | 498,110?       | 3.73           | 1,457?        |
 | 2022  | March     | N/A             | 127,233        | 506,274        | 3.73           | 1,950         |
+| 2022  | April     | N/A             | 129,602        | 514,121        | 3.73           | 1,498?        |
 
 ## Google Analytics for Firebase
 
@@ -181,6 +182,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | January   |    11,546 | 58,909 |   524,549 |  3,168,998   |
 | 2022  | February  |    10,970 | 63,511 |   564,142 |  3,355,373   |
 | 2022  | March     |    13,044 | 66,499 |   677,970 |  3,970,058   |
+| 2022  | April     |    12,636 | 66,963 |   643,000 |  3,896,662   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -272,6 +274,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | January   |   805,189  |   581,632   |  6,452  | CA$3.77 |
 | 2022  | February  |   849,811  |   653,125   |  6,397  | CA$3.98 |
 | 2022  | March     | 1,017,525  |   761,140   |  6,708  | CA$5.14 |
+| 2022  | April     | 1,003,272  |   821,420   |  7,457  | CA$5.45 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -298,6 +301,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | January   |   316,028  |       487   |     35  | CA$147.80 |
 | 2022  | February  |   326,058  |       401   |     40  | CA$131.53 |
 | 2022  | March     |   305,941  |       703   |     74  | CA$120.70 |
+| 2022  | April     |   682,431  |       648   |     90  | CA$116.08 |
 
 ## Facebook Audience Network
 
@@ -379,6 +383,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | January   | 237,807  | 175,683     | 1,068  | US$2.25 |
 | 2022  | February  | 189,848  | 135,626     |   850  | US$2.45 |
 | 2022  | March     | 242,134  | 174,921     | 1,413  | US$4.06 |
+| 2022  | April     | 287,014  | 106,397     |   877  | US$4.79 |
 
 ## InMobi (disabled)
 
