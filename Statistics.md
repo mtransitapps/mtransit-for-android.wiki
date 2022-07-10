@@ -88,9 +88,9 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | November  | N/A             | 127,033        | 615,358        | 3.73           | 1,880         |
 | 2021  | December  | N/A             | 123,709        | 622,778        | 3.73           | 1,886         |
 | 2022  | January   | N/A             | 126,603        | 629,814        | 3.73           | 1,913         |
-| 2022  | February  | N/A             | 127,184        | 636,642        | 3.73           | 1,457?        |
+| 2022  | February  | N/A             | 127,184        | 636,642        | 3.73           | 1,933         |
 | 2022  | March     | N/A             | 127,233        | 644,805        | 3.73           | 1,950         |
-| 2022  | April     | N/A             | 129,602        | 652,654        | 3.73           | 1,498?        |
+| 2022  | April     | N/A             | 129,602        | 652,654        | 3.73           | 1,972         |
 | 2022  | May       | N/A             | 131,118        | 661,970        | 3.72           | 1,979         |
 | 2022  | June      | N/A             | 115,130        | 671,858        | 3.72           | 2,001         |
 
@@ -186,6 +186,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | March     |    13,044 | 66,499 |   677,970 |  3,970,058   |
 | 2022  | April     |    12,636 | 66,963 |   643,000 |  3,896,662   |
 | 2022  | May       |    14,460 | 71,617 |   689,252 |  4,139,981   |
+| 2022  | June      |    24,682 | 74,830 |   700,129 |  4,288,173   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -279,6 +280,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | March     | 1,017,525  |   761,140   |  6,708  | CA$5.14 |
 | 2022  | April     | 1,003,272  |   821,420   |  7,457  | CA$5.46 |
 | 2022  | May       | 1,049,273  |   864,254   |  7,854  | CA$5.88 |
+| 2022  | June      | 1,089,735  |   899,278   |  9,833  | CA$7.17 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -307,6 +309,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | March     |   305,941  |       703   |     74  | CA$120.70 |
 | 2022  | April     |   682,431  |       648   |     90  | CA$116.08 |
 | 2022  | May       |   701,152  |       846   |    116  | CA$119.61 |
+| 2022  | June      |   772,397  |       775   |    132  | CA$114.87 |
 
 ## Facebook Audience Network
 
@@ -390,6 +393,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | March     | 242,134  | 174,921     | 1,413  | US$4.06 |
 | 2022  | April     | 287,014  | 106,397     |   877  | US$4.79 |
 | 2022  | May       | 256,152  | 111,071     | 1,022  | US$4.81 |
+| 2022  | June      | 217,959  | 108,248     | 1,027  | US$6.07 |
 
 ## InMobi (disabled)
 
