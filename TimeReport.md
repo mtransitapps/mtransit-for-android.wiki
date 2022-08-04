@@ -96,3 +96,4 @@ The time spent working on this project.
 | 2022  | April     |     18:30   |
 | 2022  | May       |     21:00   |
 | 2022  | June      |     18:15   |
+| 2022  | July      |     17:45   |
