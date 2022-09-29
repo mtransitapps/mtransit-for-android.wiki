@@ -52,6 +52,7 @@
 ## New Brunswick
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-moncton-codiac-transpo-bus-android/master/src/main/play/listings/en-US/graphics/icon/1.png"/> Codiac Transpo buses 🚌 (Moncton) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_moncton_codiac_transpo_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-fredericton-transit-bus-android/master/src/main/play/listings/en-US/graphics/icon/1.png"/> Fredericton Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_fredericton_transit_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-saint-john-transit-bus-android/master/src/main/play/listings/en-US/graphics/icon/1.png"/> Saint John Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_saint_john_transit_bus)
 
 ## Newfoundland and Labrador
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-st-john-s-metrobus-transit-bus-android/master/src/main/play/listings/en-US/graphics/icon/1.png"/> Metrobus Transit buses 🚌 (St John's) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_st_john_s_metrobus_transit_bus)
