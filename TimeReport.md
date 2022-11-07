@@ -1,102 +1,170 @@
 The time spent working on this project.
 
-| Year  | Month     | Hours       |
-|:----- |:--------- | -----------:|
-| 2014  | September |    176:30   |
-| 2014  | October   |    222:00   |
-| 2014  | November  |    184:30   |
-| 2014  | December  |    144:00   |
-| 2015  | January   |    136:00   |
-| 2015  | February  |    217:30   |
-| 2015  | March     |    216:00   |
-| 2015  | April     |    148:30   |
-| 2015  | May       |    233:30   |
-| 2015  | June      |    225:30   |
-| 2015  | July      |    176:00   |
-| 2015  | August    |    157:00   |
-| 2015  | September |    166:45   |
-| 2015  | October   |    165:00   |
-| 2015  | November  |    133:15   |
-| 2015  | December  |    124:30   |
-| 2016  | January   |    100:30   |
-| 2016  | February  |     50:00   |
-| 2016  | March     |     72:30   |
-| 2016  | April     |     46:30   |
-| 2016  | May       |     29:30   |
-| 2016  | June      |     36:00   |
-| 2016  | July      |     23:00   |
-| 2016  | August    |     27:30   |
-| 2016  | September |     29:30   |
-| 2016  | October   |     20:30   |
-| 2016  | November  |     37:30   |
-| 2016  | December  |     52:30   |
-| 2017  | January   |     42:00   |
-| 2017  | February  |     37:30   |
-| 2017  | March     |     48:30   |
-| 2017  | April     |     72:30   |
-| 2017  | May       |     58:00   |
-| 2017  | June      |     30:30   |
-| 2017  | July      |     32:30   |
-| 2017  | August    |     41:00   |
-| 2017  | September |     23:30   |
-| 2017  | October   |     40:45   |
-| 2017  | November  |     26:00   |
-| 2017  | December  |     72:15   |
-| 2018  | January   |     37:00   |
-| 2018  | February  |     20:30   |
-| 2018  | March     |     36:15   |
-| 2018  | April     |     28:30   |
-| 2018  | May       |     71:00   |
-| 2018  | June      |     92:30   |
-| 2018  | July      |     62:15   |
-| 2018  | August    |    107:30   |
-| 2018  | September |     92:00   |
-| 2018  | October   |     93:00   |
-| 2018  | November  |     64:00   |
-| 2018  | December  |     51:15   |
-| 2019  | January   |     45:45   |
-| 2019  | February  |     38:45   |
-| 2019  | March     |     44:30   |
-| 2019  | April     |     46:00   |
-| 2019  | May       |     37:30   |
-| 2019  | June      |     35:30   |
-| 2019  | July      |     32:30   |
-| 2019  | August    |     88:30   |
-| 2019  | September |     70:30   |
-| 2019  | October   |     74:00   |
-| 2019  | November  |    101:15   |
-| 2019  | December  |     81:30   |
-| 2020  | January   |     51:45   |
-| 2020  | February  |     86:45   |
-| 2020  | March     |     84:15   |
-| 2020  | April     |     77:45   |
-| 2020  | May       |     90:45   |
-| 2020  | June      |     52:15   |
-| 2020  | July      |     55:00   |
-| 2020  | August    |     60:00   |
-| 2020  | September |     40:00   |
-| 2020  | October   |     51:00   |
-| 2020  | November  |     34:00   |
-| 2020  | December  |     93:15   |
-| 2021  | January   |    100:45   |
-| 2021  | February  |    103:45   |
-| 2021  | March     |    114:45   |
-| 2021  | April     |    114:45   |
-| 2021  | May       |     96:45   |
-| 2021  | June      |    104:15   |
-| 2021  | July      |     98:00   |
-| 2021  | August    |     56:45   |
-| 2021  | September |     86:15   |
-| 2021  | October   |     51:45   |
-| 2021  | November  |     21:00   |
-| 2021  | December  |     33:30   |
-| 2022  | January   |     32:30   |
-| 2022  | February  |     29:15   |
-| 2022  | March     |     25:45   |
-| 2022  | April     |     18:30   |
-| 2022  | May       |     21:00   |
-| 2022  | June      |     18:15   |
-| 2022  | July      |     17:45   |
-| 2022  | August    |     21:15   |
-| 2022  | September |     40:30   |
-| 2022  | October   |     50:15   |
+<details>
+  <summary>2014</summary>
+
+| Month     | Hours       |
+|:--------- | -----------:|
+| Month     | Hours       |
+|:--------- | -----------:|
+| September |    176:30   |
+| October   |    222:00   |
+| November  |    184:30   |
+| December  |    144:00   |
+
+</details>
+
+<details>
+  <summary>2015</summary>
+
+| Month     | Hours       |
+|:--------- | -----------:|
+| January   |    136:00   |
+| February  |    217:30   |
+| March     |    216:00   |
+| April     |    148:30   |
+| May       |    233:30   |
+| June      |    225:30   |
+| July      |    176:00   |
+| August    |    157:00   |
+| September |    166:45   |
+| October   |    165:00   |
+| November  |    133:15   |
+| December  |    124:30   |
+
+</details>
+
+<details>
+  <summary>2016</summary>
+
+| Month     | Hours       |
+|:--------- | -----------:|
+| January   |    100:30   |
+| February  |     50:00   |
+| March     |     72:30   |
+| April     |     46:30   |
+| May       |     29:30   |
+| June      |     36:00   |
+| July      |     23:00   |
+| August    |     27:30   |
+| September |     29:30   |
+| October   |     20:30   |
+| November  |     37:30   |
+| December  |     52:30   |
+
+</details>
+
+<details>
+  <summary>2017</summary>
+
+| Month     | Hours       |
+|:--------- | -----------:|
+| January   |     42:00   |
+| February  |     37:30   |
+| March     |     48:30   |
+| April     |     72:30   |
+| May       |     58:00   |
+| June      |     30:30   |
+| July      |     32:30   |
+| August    |     41:00   |
+| September |     23:30   |
+| October   |     40:45   |
+| November  |     26:00   |
+| December  |     72:15   |
+
+</details>
+
+<details>
+  <summary>2018</summary>
+
+| Month     | Hours       |
+|:--------- | -----------:|
+| January   |     37:00   |
+| February  |     20:30   |
+| March     |     36:15   |
+| April     |     28:30   |
+| May       |     71:00   |
+| June      |     92:30   |
+| July      |     62:15   |
+| August    |    107:30   |
+| September |     92:00   |
+| October   |     93:00   |
+| November  |     64:00   |
+| December  |     51:15   |
+
+</details>
+
+<details>
+  <summary>2019</summary>
+
+| Month     | Hours       |
+|:--------- | -----------:|
+| January   |     45:45   |
+| February  |     38:45   |
+| March     |     44:30   |
+| April     |     46:00   |
+| May       |     37:30   |
+| June      |     35:30   |
+| July      |     32:30   |
+| August    |     88:30   |
+| September |     70:30   |
+| October   |     74:00   |
+| November  |    101:15   |
+| December  |     81:30   |
+
+</details>
+
+<details>
+  <summary>2020</summary>
+
+| Month     | Hours       |
+|:--------- | -----------:|
+| January   |     51:45   |
+| February  |     86:45   |
+| March     |     84:15   |
+| April     |     77:45   |
+| May       |     90:45   |
+| June      |     52:15   |
+| July      |     55:00   |
+| August    |     60:00   |
+| September |     40:00   |
+| October   |     51:00   |
+| November  |     34:00   |
+| December  |     93:15   |
+
+</details>
+
+<details>
+  <summary>2021</summary>
+
+| Month     | Hours       |
+|:--------- | -----------:|
+| January   |    100:45   |
+| February  |    103:45   |
+| March     |    114:45   |
+| April     |    114:45   |
+| May       |     96:45   |
+| June      |    104:15   |
+| July      |     98:00   |
+| August    |     56:45   |
+| September |     86:15   |
+| October   |     51:45   |
+| November  |     21:00   |
+| December  |     33:30   |
+
+</details>
+
+`▶ 2022`
+
+| Month     | Hours       |
+|:--------- | -----------:|
+| January   |     32:30   |
+| February  |     29:15   |
+| March     |     25:45   |
+| April     |     18:30   |
+| May       |     21:00   |
+| June      |     18:15   |
+| July      |     17:45   |
+| August    |     21:15   |
+| September |     40:30   |
+| October   |     50:15   |
