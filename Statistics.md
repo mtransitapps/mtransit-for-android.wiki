@@ -2,9 +2,6 @@ The statistics anonymously tracked and reported by the application.
 
 ## Google Play Store
 
-
-</details>
-
 <details>
   <summary>2015</summary>
 
