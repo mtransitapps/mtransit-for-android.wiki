@@ -296,6 +296,9 @@ The statistics anonymously tracked and reported by the application.
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
+<details>
+  <summary>2020</summary>
+
 | Year  | Month     | Requests   | Impressions | Clicks  | RPM       |
 | ----- |:--------- | ----------:| -----------:| -------:| ---------:|
 | 2020  | July      |         0  |         0   |      0  |   CA$0.00 |
@@ -304,6 +307,14 @@ The statistics anonymously tracked and reported by the application.
 | 2020  | October   | 1,200,939  |     1,382   |    152  |  CA$35.56 |
 | 2020  | November  |   870,264  |       757   |    111  |  CA$53.34 |
 | 2020  | December  |   798,094  |       953   |     94  |  CA$38.28 |
+
+</details>
+
+<details>
+  <summary>2020</summary>
+
+| Year  | Month     | Requests   | Impressions | Clicks  | RPM       |
+| ----- |:--------- | ----------:| -----------:| -------:| ---------:|
 | 2021  | January   |   736,450  |       817   |     49  |  CA$37.42 |
 | 2021  | February  |   705,902  |       806   |     44  |  CA$40.84 |
 | 2021  | March     |   741,047  |     1,030   |     32  |  CA$60.63 |
@@ -316,6 +327,13 @@ The statistics anonymously tracked and reported by the application.
 | 2021  | October   |   388,566  |       655   |     74  | CA$180.02 |
 | 2021  | November  |   437,976  |       673   |     64  | CA$157.39 |
 | 2021  | December  |   388,234  |       632   |     74  | CA$207.97 |
+
+</details>
+
+`▶ 2022`
+
+| Year  | Month     | Requests   | Impressions | Clicks  | RPM       |
+| ----- |:--------- | ----------:| -----------:| -------:| ---------:|
 | 2022  | January   |   316,028  |       487   |     35  | CA$147.80 |
 | 2022  | February  |   326,058  |       401   |     40  | CA$131.53 |
 | 2022  | March     |   305,941  |       703   |     74  | CA$120.70 |
@@ -326,6 +344,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | August    |   726,712  |       667   |     95  | CA$116.15 |
 | 2022  | September |   970,075  |       960   |     97  | CA$121.80 |
 | 2022  | October   |   990,594  |       766   |     81  | CA$124.61 |
+
 
 ## Facebook Audience Network
 
