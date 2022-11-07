@@ -418,40 +418,57 @@ The statistics anonymously tracked and reported by the application.
 ## InMobi (disabled)
 
 <details>
-  <summary>View data</summary>
+  <summary>2018</summary>
 
-| Year  | Month     | Requests | Impressions | Clicks | RPM     | 
-| ----- |:--------- | --------:| -----------:| ------:| -------:|
-| 2018  | November  |   91,774 |      20,940 |    144 | US$0.80 |
-| 2018  | December  |  191,073 |      36,044 |    337 | US$1.07 |
-| 2019  | January   |  465,968 |      57,974 |    626 | US$0.77 |
-| 2019  | February  |  274,449 |      22,288 |    258 | US$0.62 |
-| 2019  | March     |  167,581 |      10,758 |    201 | US$0.65 |
-| 2019  | April     |   27,557 |       2,638 |     54 | US$0.50 |
-| 2018  | May       |       0  |        0    |     0  |  $0.00  |
+| Month     | Requests | Impressions | Clicks | RPM     | 
+|:--------- | --------:| -----------:| ------:| -------:|
+| November  |   91,774 |      20,940 |    144 | US$0.80 |
+| December  |  191,073 |      36,044 |    337 | US$1.07 |
+
+</details>
+
+<details>
+  <summary>2019</summary>
+
+| Month     | Requests | Impressions | Clicks | RPM     | 
+|:--------- | --------:| -----------:| ------:| -------:|
+| January   |  465,968 |      57,974 |    626 | US$0.77 |
+| February  |  274,449 |      22,288 |    258 | US$0.62 |
+| March     |  167,581 |      10,758 |    201 | US$0.65 |
+| April     |   27,557 |       2,638 |     54 | US$0.50 |
+| May       |       0  |        0    |     0  |  $0.00  |
 
 </details>
 
 ## Smaato (disabled)
 
 <details>
-  <summary>View data</summary>
+  <summary>2017</summary>
 
-| Year  | Month     | Requests | Impressions | Clicks | RPM     | 
-| ----- |:--------- | --------:| -----------:| ------:| -------:|
-| 2017  | May       | 130,382  |  105,237    | 1,015  |  $0.20  |
-| 2017  | June      |  54,658  |   37,690    |   201  |  $0.15  |
-| 2017  | July      |  65,724  |   39,574    |   185  |  $0.15  |
-| 2017  | August    |  54,646  |   30,263    |   225  |  $0.11  |
-| 2017  | September |  16,243  |   10,606    |    89  |  $0.29  |
-| 2017  | October   |   5,216  |    2,399    |    24  |  $0.52  |
-| 2017  | November  |   3,132  |    1,224    |    11  |  $0.22  |
-| 2017  | December  |   4,964  |    1,823    |    10  |  $0.18  |
-| 2018  | January   |   4,639  |    2,536    |    18  |  $0.07  |
-| 2018  | February  |   2,984  |    1,109    |     6  |  $0.11  |
-| 2018  | March     |   5,736  |    3,216    |    19  |  $0.16  |
-| 2018  | April     |   7,502  |    3,630    |    23  |  $0.14  |
-| 2018  | May       |   8,241  |    4,055    |    43  |  $0.14  |
-| 2018  | June      |       0  |        0    |     0  |  $0.00  |
+
+| Month     | Requests | Impressions | Clicks | RPM     | 
+|:--------- | --------:| -----------:| ------:| -------:|
+| May       | 130,382  |  105,237    | 1,015  |  $0.20  |
+| June      |  54,658  |   37,690    |   201  |  $0.15  |
+| July      |  65,724  |   39,574    |   185  |  $0.15  |
+| August    |  54,646  |   30,263    |   225  |  $0.11  |
+| September |  16,243  |   10,606    |    89  |  $0.29  |
+| October   |   5,216  |    2,399    |    24  |  $0.52  |
+| November  |   3,132  |    1,224    |    11  |  $0.22  |
+| December  |   4,964  |    1,823    |    10  |  $0.18  |
+
+</details>
+
+<details>
+  <summary>2018</summary>
+
+| Month     | Requests | Impressions | Clicks | RPM     | 
+|:--------- | --------:| -----------:| ------:| -------:|
+| January   |   4,639  |    2,536    |    18  |  $0.07  |
+| February  |   2,984  |    1,109    |     6  |  $0.11  |
+| March     |   5,736  |    3,216    |    19  |  $0.16  |
+| April     |   7,502  |    3,630    |    23  |  $0.14  |
+| May       |   8,241  |    4,055    |    43  |  $0.14  |
+| June      |       0  |        0    |     0  |  $0.00  |
 
 </details>
