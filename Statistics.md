@@ -96,6 +96,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | July      | N/A             |  132,019       | 684,215        | 3.72           | 2,025         |
 | 2022  | August    | N/A             |  134,589       | 699,713        | 3.71           | 2,043         |
 | 2022  | September | N/A             |  148,214       | 716,516        | 3.71           | 2,063         |
+| 2023  | October   | N/A             |  151,223       | 728,957        | 3.71           | 2,091         |
 
 ## Google Analytics for Firebase
 
@@ -193,6 +194,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | July      |    19,287 | 77,040 |   714,935 |  4,340,561   |
 | 2022  | August    |    21,778 | 84,387 |   730,135 |  4,562,045   |
 | 2022  | September |    23,893 | 90,725 |   832,340 |  5,153,330   |
+| 2022  | October   |    18,156 | 84,725 |   822,730 |  4,907,900   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -290,6 +292,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | July      | 1,121,578  |   900,912   | 10,563  | CA$4.78 |
 | 2022  | August    | 1,177,273  |   943,808   | 11,178  | CA$4.57 |
 | 2022  | September | 1,328,856  | 1,090,556   | 11,522  | CA$5.09 |
+| 2022  | October   | 1,279,523  | 1,040,878   | 11,005  | CA$4.81 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -322,6 +325,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | July      |   772,623  |       697   |    112  | CA$118.64 |
 | 2022  | August    |   726,712  |       667   |     95  | CA$116.15 |
 | 2022  | September |   970,075  |       960   |     97  | CA$121.80 |
+| 2022  | October   |   990,594  |       766   |     81  | CA$124.61 |
 
 ## Facebook Audience Network
 
@@ -409,6 +413,7 @@ The statistics anonymously tracked and reported by the application.
 | 2022  | July      | 308,100  | 145,618     | 1,215  | US$3.72 |
 | 2022  | August    | 311,598  | 153,229     | 1,273  | US$3.69 |
 | 2022  | September | 301,870  | 138,760     | 1,192  | US$3.77 |
+| 2022  | October   | 288,983  | 143,437     | 1,212  | US$3.78 |
 
 ## InMobi (disabled)
 
