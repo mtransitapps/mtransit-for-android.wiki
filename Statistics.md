@@ -417,6 +417,9 @@ The statistics anonymously tracked and reported by the application.
 
 ## InMobi (disabled)
 
+<details>
+  <summary>View data</summary>
+
 | Year  | Month     | Requests | Impressions | Clicks | RPM     | 
 | ----- |:--------- | --------:| -----------:| ------:| -------:|
 | 2018  | November  |   91,774 |      20,940 |    144 | US$0.80 |
@@ -427,7 +430,12 @@ The statistics anonymously tracked and reported by the application.
 | 2019  | April     |   27,557 |       2,638 |     54 | US$0.50 |
 | 2018  | May       |       0  |        0    |     0  |  $0.00  |
 
+</details>
+
 ## Smaato (disabled)
+
+<details>
+  <summary>View data</summary>
 
 | Year  | Month     | Requests | Impressions | Clicks | RPM     | 
 | ----- |:--------- | --------:| -----------:| ------:| -------:|
@@ -445,3 +453,5 @@ The statistics anonymously tracked and reported by the application.
 | 2018  | April     |   7,502  |    3,630    |    23  |  $0.14  |
 | 2018  | May       |   8,241  |    4,055    |    43  |  $0.14  |
 | 2018  | June      |       0  |        0    |     0  |  $0.00  |
+
+</details>
