@@ -15,7 +15,7 @@ git clone -b mmathieum git@github.com:mtransitapps/ca-city-transit-agency-bus-gr
 ```
 - Add git sub-modules
 ```
-git submodule add https://github.com/mtransitapps/commons.git common
+git submodule add https://github.com/mtransitapps/commons.git commons
 git submodule add https://github.com/mtransitapps/commons-java.git common-java
 git submodule add https://github.com/mtransitapps/parser.git parser (if GTFS based, not GBFS)
 git submodule add https://github.com/mtransitapps/commons-android.git commons-android
