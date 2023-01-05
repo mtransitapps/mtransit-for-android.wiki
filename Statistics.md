@@ -156,6 +156,7 @@ The statistics anonymously tracked and reported by the application.
 | September |  148,214       | 716,516        | 3.71           | 2,063         |
 | October   |  151,223       | 728,957        | 3.71           | 2,091         |
 | November  |  152,557       | 740,196        | 3.71           | 2,112         |
+| December  |  156,529       | 751,581        | 3.71           | 2,127         |
 
 ## Google Analytics for Firebase
 
@@ -315,6 +316,7 @@ The statistics anonymously tracked and reported by the application.
 | September |    23,893 | 90,725 |   832,340 |  5,153,330   |
 | October   |    18,156 | 84,725 |   822,730 |  4,907,900   |
 | November  |    17,713 | 80,328 |   816,428 |  4,761,928   |
+| December  |    17,477 | 81,823 |   763,632 |  4,538,400   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -472,6 +474,7 @@ The statistics anonymously tracked and reported by the application.
 | September | 1,328,856  | 1,090,556   | 11,522  | CA$5.09 |
 | October   | 1,279,523  | 1,040,878   | 11,005  | CA$4.81 |
 | November  | 1,260,431  | 1,007,393   | 10,833  | CA$4.62 |
+| December  | 1,238,477  | 1,065,027   | 11,548  | CA$5.33 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -524,6 +527,7 @@ The statistics anonymously tracked and reported by the application.
 | September |   970,075  |       960   |     97  | CA$121.80 |
 | October   |   990,594  |       766   |     81  | CA$124.61 |
 | November  | 1,030,078  |       807   |     97  | CA$104.37 |
+| December  |   817,146  |     1,074   |     97  |  CA$91.34 |
 
 
 ## Facebook Audience Network
@@ -672,6 +676,7 @@ The statistics anonymously tracked and reported by the application.
 | September | 301,870  | 138,760     | 1,192  | US$3.77 |
 | October   | 288,983  | 143,437     | 1,212  | US$3.78 |
 | November  | 143,634  | 131,815     | 1,109  | US$3.60 |
+| December  |  74,166  |  68,220     |   634  | US$3.67 |
 
 ## InMobi (disabled)
 
