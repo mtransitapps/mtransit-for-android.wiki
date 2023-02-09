@@ -158,6 +158,12 @@ The statistics anonymously tracked and reported by the application.
 | November  |  152,557       | 740,196        | 3.71           | 2,112         |
 | December  |  156,529       | 751,581        | 3.71           | 2,127         |
 
+`▶ 2023`
+
+| Month     | Active Install | Total Installs | Average Rating | Total Ratings |
+|:--------- | --------------:| --------------:| --------------:| -------------:|
+| January   |  143,205       | 763,931        | 3.71           | 2,142         |
+
 ## Google Analytics for Firebase
 
 <details>
@@ -318,6 +324,12 @@ The statistics anonymously tracked and reported by the application.
 | November  |    17,713 | 80,328 |   816,428 |  4,761,928   |
 | December  |    17,477 | 81,823 |   763,632 |  4,538,400   |
 
+`▶ 2023`
+
+| Month     | New Users | Users  | Sessions  | Screen Views |
+|:--------- | ---------:| ------:| ---------:| ------------:|
+| January   |    18,891 | 82,468 |   814,134 |  4,939,413   |
+
 ## Google Mobile Ads (AdMob) - Banner
 
 <details>
@@ -476,6 +488,12 @@ The statistics anonymously tracked and reported by the application.
 | November  | 1,260,431  | 1,007,393   | 10,833  | CA$4.62 |
 | December  | 1,238,477  | 1,065,027   | 11,548  | CA$5.33 |
 
+`▶ 2023`
+
+| Month     | Requests   | Impressions | Clicks  | RPM     |
+|:--------- | ----------:| -----------:| -------:| -------:|
+| January   | 1,344,231  | 1,113,268   | 11,096  | CA$3.32 |
+
 ## Google Mobile Ads (AdMob) - Rewarded
 
 <details>
@@ -528,6 +546,12 @@ The statistics anonymously tracked and reported by the application.
 | October   |   990,594  |       766   |     81  | CA$124.61 |
 | November  | 1,030,078  |       807   |     97  | CA$104.37 |
 | December  |   817,146  |     1,074   |     97  |  CA$91.34 |
+
+`▶ 2023`
+
+| Month     | Requests   | Impressions | Clicks  | RPM       |
+|:--------- | ----------:| -----------:| -------:| ---------:|
+| January   |   825,262  |       703   |     72  |  CA$88.42 |
 
 
 ## Facebook Audience Network
@@ -677,6 +701,12 @@ The statistics anonymously tracked and reported by the application.
 | October   | 288,983  | 143,437     | 1,212  | US$3.78 |
 | November  | 143,634  | 131,815     | 1,109  | US$3.60 |
 | December  |  74,166  |  68,220     |   634  | US$3.67 |
+
+`▶ 2023`
+
+| Month     | Requests | Impressions | Clicks | RPM     |
+|:--------- | --------:| -----------:| ------:| -------:|
+| January   | 139,098  | 129,133     | 1,256  | US$2.65 |
 
 ## InMobi (disabled)
 

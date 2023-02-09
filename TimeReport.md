@@ -170,3 +170,9 @@ The time spent working on this project.
 | October   |     50:15   |
 | November  |     81:30   |
 | December  |     52:45   |
+
+`▶ 2023`
+
+| Month     | Hours       |
+|:--------- | -----------:|
+| January   |     38:30   |
