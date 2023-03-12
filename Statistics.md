@@ -163,6 +163,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | Active Install | Total Installs | Average Rating | Total Ratings |
 |:--------- | --------------:| --------------:| --------------:| -------------:|
 | January   |  143,205       | 763,931        | 3.71           | 2,142         |
+| February  |  142,034       | 773,977        | 3.70           | 2,160         |
 
 ## Google Analytics for Firebase
 
@@ -329,6 +330,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | New Users | Users  | Sessions  | Screen Views |
 |:--------- | ---------:| ------:| ---------:| ------------:|
 | January   |    18,891 | 82,468 |   814,134 |  4,939,413   |
+| February  |    15,159 | 75,991 |   759,286 |  4,414,348   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -493,6 +495,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | Requests   | Impressions | Clicks  | RPM     |
 |:--------- | ----------:| -----------:| -------:| -------:|
 | January   | 1,344,231  | 1,113,268   | 11,096  | CA$3.32 |
+| February  | 1,226,882  | 1,052,868   | 10,090  | CA$3.95 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -552,6 +555,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | Requests   | Impressions | Clicks  | RPM       |
 |:--------- | ----------:| -----------:| -------:| ---------:|
 | January   |   825,262  |       703   |     72  |  CA$88.42 |
+| February  |   768,563  |       689   |     64  |  CA$72.25 |
 
 
 ## Facebook Audience Network
@@ -707,6 +711,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | Requests | Impressions | Clicks | RPM     |
 |:--------- | --------:| -----------:| ------:| -------:|
 | January   | 139,098  | 129,133     | 1,256  | US$2.65 |
+| February  |  84,161  |  77,083     |   797  | US$3.31 |
 
 ## InMobi (disabled)
 
