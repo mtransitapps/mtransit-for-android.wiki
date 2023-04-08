@@ -332,6 +332,7 @@ The statistics anonymously tracked and reported by the application.
 |:--------- | ---------:| ------:| ---------:| ------------:|
 | January   |    18,891 | 82,468 |   814,134 |  4,939,413   |
 | February  |    15,159 | 75,991 |   759,286 |  4,414,348   |
+| March     |    16,752 | 79,768 |   858,292 |  4,923,818   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
