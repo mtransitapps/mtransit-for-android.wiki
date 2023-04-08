@@ -164,6 +164,7 @@ The statistics anonymously tracked and reported by the application.
 |:--------- | --------------:| --------------:| --------------:| -------------:|
 | January   |  143,205       | 763,931        | 3.71           | 2,142         |
 | February  |  142,034       | 773,977        | 3.70           | 2,160         |
+| March     |  144,440       | 785,136        | 3.69           | 2,175         |
 
 ## Google Analytics for Firebase
 
