@@ -714,6 +714,7 @@ The statistics anonymously tracked and reported by the application.
 |:--------- | --------:| -----------:| ------:| -------:|
 | January   | 139,098  | 129,133     | 1,256  | US$2.65 |
 | February  |  84,161  |  77,083     |   797  | US$3.31 |
+| March     |  88,738  |  81,814     |   885  | US$3.44 |
 
 ## InMobi (disabled)
 
