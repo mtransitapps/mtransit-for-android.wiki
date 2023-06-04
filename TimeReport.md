@@ -179,3 +179,4 @@ The time spent working on this project.
 | February  |     23:00   |
 | March     |     11:30   |
 | April     |      9:15   |
+| May       |     32:30   |

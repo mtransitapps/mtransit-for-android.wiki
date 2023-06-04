@@ -162,10 +162,11 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | Active Install | Total Installs | Average Rating | Total Ratings |
 |:--------- | --------------:| --------------:| --------------:| -------------:|
-| January   |  143,205       | 763,931        | 3.71           | 2,142         |
-| February  |  142,034       | 773,977        | 3.70           | 2,160         |
-| March     |  144,440       | 785,136        | 3.69           | 2,175         |
-| April     |  138,567       | 796,547        | 3.69           | 2,201         |
+| January   |  159,804       | 763,931        | 3.71           | 2,142         |
+| February  |  158,350       | 773,977        | 3.70           | 2,160         |
+| March     |  161,426       | 785,136        | 3.69           | 2,175         |
+| April     |  154,235       | 796,547        | 3.69           | 2,201         |
+| May       |  158,280       | 809,744        | 3.68           | 2,214         |
 
 ## Google Analytics for Firebase
 
@@ -335,6 +336,7 @@ The statistics anonymously tracked and reported by the application.
 | February  |    15,159 | 75,991 |   759,286 |  4,414,348   |
 | March     |    16,752 | 79,768 |   858,292 |  4,923,818   |
 | April     |    17,060 | 80,339 |   816,675 |  4,887,877   |
+| May       |    18,719 | 82,160 |   821,631 |  5,195,073   |
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -502,6 +504,7 @@ The statistics anonymously tracked and reported by the application.
 | February  | 1,226,882  | 1,052,868   | 10,090  | CA$3.95 |
 | March     | 1,378,029  | 1,185,866   | 11,226  | CA$4.49 |
 | April     | 1,334,712  | 1,159,927   | 11,452  | CA$4.92 |
+| May       | 1,453,879  | 1,236,382   | 12,895  | CA$4.39 |
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -564,6 +567,7 @@ The statistics anonymously tracked and reported by the application.
 | February  |   768,563  |       689   |     64  |  CA$72.25 |
 | March     |   877,516  |     1,082   |    122  |  CA$72.14 |
 | April     |   858,189  |     1,059   |    150  |  CA$74.26 |
+| May       |   904,979  |       890   |    161  |  CA$73.79 |
 
 ## Facebook Audience Network
 
@@ -721,6 +725,7 @@ The statistics anonymously tracked and reported by the application.
 | February  |  84,161  |  77,083     |   797  | US$3.31 |
 | March     |  88,738  |  81,814     |   885  | US$3.44 |
 | April     |  69,890  |  64,648     |   762  | US$4.09 |
+| May       | 104,598  |  96,336     | 1,009  | US$3.72 |
 
 ## InMobi (disabled)
 
