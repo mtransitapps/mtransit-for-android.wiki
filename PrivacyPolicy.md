@@ -17,6 +17,8 @@ This app anonymously tracks and reports user's activity to third party services 
  - user preferences (such as distance unit)
  - bugs and crashes
 
+No user date is being collected by the MonTransit app when communicating with YouTube API Services.
+
 ## 4. Information usage
 The information collected by this mobile application might be used by third party services (such as Google).
 
