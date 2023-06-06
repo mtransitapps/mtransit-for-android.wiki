@@ -41,6 +41,8 @@ By using the app, users are agreeing to be bound by the YouTube Terms of Service
  - YouTube Terms of Service (ToS): https://www.youtube.com/t/terms
  - Google Privacy Policy: https://policies.google.com/privacy
 
+The MonTransit app uses YouTube API Services to show you the latest videos from transit agencies.
+
 ## 7. Security
 The collected information is stored in third parties services (such as Google Analytics).
 
