@@ -22,3 +22,7 @@ git submodule add https://github.com/mtransitapps/commons-android.git commons-an
 git submodule add https://github.com/mtransitapps/ca-city-transit-agency-bus-parser.git agency-parser (if GTFS based, not GBFS)
 git submodule add https://github.com/mtransitapps/ca-city-transit-agency-bus-android.git app-android
 ```
+Or to add existing submodule
+```bash
+git submodule add -- "$(git -C ./submodule-directory/ remote get-url origin)" ./submodule-directory/
+```
