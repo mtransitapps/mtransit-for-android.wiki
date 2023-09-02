@@ -169,6 +169,9 @@ The statistics anonymously tracked and reported by the application.
 | May       |  158,280       | 809,744        | 3.68           | 2,214         |
 | June      |  169,411       | 822,789        | 3.68           | 2,233         |
 | July      |  164,527       | 837,570        | 3.68           | 2,253         |
+| August    |  178,097       | 855,669        | 3.68           | 2,269         |
+
+<!-- UPDATE HERE -->
 
 ## Google Analytics for Firebase
 
@@ -341,6 +344,9 @@ The statistics anonymously tracked and reported by the application.
 | May       |    18,719 | 82,160 |   821,631 |  5,195,073   |
 | June      |    18,518 | 83,533 |   811,600 |  5,083,067   |
 | July      |    20,819 | 86,065 |   839,948 |  5,232,790   |
+| August    |    24,802 | 91,317 |   871,812 |  5,504,947   |
+
+<!-- UPDATE HERE -->
 
 ## Google Mobile Ads (AdMob) - Banner
 
@@ -511,6 +517,9 @@ The statistics anonymously tracked and reported by the application.
 | May       | 1,453,879  | 1,236,382   | 12,895  | CA$4.39 |
 | June      | 1,411,887  | 1,154,919   | 12,418  | CA$5.05 |
 | July      | 1,438,917  | 1,158,367   | 13,169  | CA$4.49 |
+| August    | 1,512,897  | 1,164,425   | 12,484  | CA$4.40 |
+
+<!-- UPDATE HERE -->
 
 ## Google Mobile Ads (AdMob) - Rewarded
 
@@ -576,6 +585,9 @@ The statistics anonymously tracked and reported by the application.
 | May       |   904,979  |       890   |    161  |  CA$73.79 |
 | June      |   925,656  |       976   |    111  |  CA$75.06 |
 | July      |   946,219  |     1,921   |    266  |  CA$77.24 |
+| August    |   992,430  |     2,076   |    302  |  CA$85.51 |
+
+<!-- UPDATE HERE -->
 
 ## Facebook Audience Network
 
@@ -736,6 +748,9 @@ The statistics anonymously tracked and reported by the application.
 | May       | 104,598  |  96,336     | 1,009  | US$3.72 |
 | June      | 146,743  | 135,344     | 1,317  | US$4.47 |
 | July      | 169,044  | 157,396     | 1,494  | US$3.62 |
+| August    | 239,558  | 218,625     | 1,859  | US$3.40 |
+
+<!-- UPDATE HERE -->
 
 ## InMobi (disabled)
 
