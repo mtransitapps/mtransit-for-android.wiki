@@ -185,3 +185,4 @@ The time spent working on this project.
 | August    |     18:45   |
 | September |     28:00   |
 | October   |     11:45   |
+| November  |     16:00   |
