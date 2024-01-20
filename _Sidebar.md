@@ -19,6 +19,7 @@
   * [2020](2020) ([FR](2020Fr))
   * [2021](2021) ([FR](2021Fr))
   * [2022](2022) ([FR](2022Fr))
+  * [2023](2023) ([FR](2023Fr))
 
 * [Privacy Policy](PrivacyPolicy) ([FR](PrivacyPolicyFr))
 
