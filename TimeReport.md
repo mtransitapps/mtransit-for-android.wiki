@@ -154,7 +154,8 @@ The time spent working on this project.
 
 </details>
 
-`▶ 2022`
+<details>
+  <summary>2022</summary>
 
 | Month     | Hours       |
 |:--------- | -----------:|
@@ -170,6 +171,8 @@ The time spent working on this project.
 | October   |     50:15   |
 | November  |     81:30   |
 | December  |     52:45   |
+
+</details>
 
 `▶ 2023`
 
@@ -187,3 +190,9 @@ The time spent working on this project.
 | October   |     11:45   |
 | November  |     16:00   |
 | December  |     82:45   |
+
+`▶ 2024`
+
+| Month     | Hours       |
+|:--------- | -----------:|
+| January   |     48:00   |

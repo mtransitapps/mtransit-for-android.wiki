@@ -141,7 +141,8 @@ The statistics anonymously tracked and reported by the application.
 
 </details>
 
-`▶ 2022`
+<details>
+  <summary>2022</summary>
 
 | Month     | Active Install | Total Installs | Average Rating | Total Ratings |
 |:--------- | --------------:| --------------:| --------------:| -------------:|
@@ -157,6 +158,8 @@ The statistics anonymously tracked and reported by the application.
 | October   |  151,223       | 728,957        | 3.71           | 2,091         |
 | November  |  152,557       | 740,196        | 3.71           | 2,112         |
 | December  |  156,529       | 751,581        | 3.71           | 2,127         |
+
+</details>
 
 `▶ 2023`
 
@@ -174,6 +177,12 @@ The statistics anonymously tracked and reported by the application.
 | October   |  180,652       | 888,166        | 3.67           | 2,302         |
 | November  |  188,024       | 899,871        | 3.67           | 2,316         |
 | December  |  183,772       | 910,833        | 3.67           | 2,333         |
+
+`▶ 2024`
+
+| Month     | Active Install | Total Installs | Average Rating | Total Ratings |
+|:--------- | --------------:| --------------:| --------------:| -------------:|
+| January   |  186,237       | 923,271        | 3.66           | 2,347         |
 
 <!-- UPDATE HERE -->
 
@@ -320,7 +329,8 @@ The statistics anonymously tracked and reported by the application.
 
 </details>
 
-`▶ 2022`
+<details>
+  <summary>2022</summary>
 
 | Month     | New Users | Users  | Sessions  | Screen Views |
 |:--------- | ---------:| ------:| ---------:| ------------:|
@@ -336,6 +346,8 @@ The statistics anonymously tracked and reported by the application.
 | October   |    18,156 | 84,725 |   822,730 |  4,907,900   |
 | November  |    17,713 | 80,328 |   816,428 |  4,761,928   |
 | December  |    17,477 | 81,823 |   763,632 |  4,538,400   |
+
+</details>
 
 `▶ 2023`
 
@@ -353,6 +365,12 @@ The statistics anonymously tracked and reported by the application.
 | October   |    19,132 | 92,890 |   927,582 |  5,693,990   |
 | November  |    17,142 | 86,164 |   901,244 |  5,365,193   |
 | December  |    16,198 | 85,721 |   865,447 |  5,016,678   |
+
+`▶ 2024`
+
+| Month     | New Users | Users  | Sessions  | Screen Views |
+|:--------- | ---------:| ------:| ---------:| ------------:|
+| January   |    17,274 | 85,053 |   841,261 |  4,906,064   |
 
 <!-- UPDATE HERE -->
 
@@ -497,7 +515,8 @@ The statistics anonymously tracked and reported by the application.
 
 </details>
 
-`▶ 2022`
+<details>
+  <summary>2022</summary>
 
 | Month     | Requests   | Impressions | Clicks  | RPM     |
 |:--------- | ----------:| -----------:| -------:| -------:|
@@ -513,6 +532,8 @@ The statistics anonymously tracked and reported by the application.
 | October   | 1,279,523  | 1,040,878   | 11,005  | CA$4.81 |
 | November  | 1,260,431  | 1,007,393   | 10,833  | CA$4.62 |
 | December  | 1,238,477  | 1,065,027   | 11,548  | CA$5.33 |
+
+</details>
 
 `▶ 2023`
 
@@ -530,6 +551,12 @@ The statistics anonymously tracked and reported by the application.
 | October   | 1,594,565  | 1,258,965   | 15,273  | CA$4.56 |
 | November  | 1,541,274  | 1,233,173   | 12,368  | CA$4.41 |
 | December  | 1,467,468  | 1,208,434   | 12,311  | CA$4.03 |
+
+`▶ 2024`
+
+| Month     | Requests   | Impressions | Clicks  | RPM     |
+|:--------- | ----------:| -----------:| -------:| -------:|
+| January   | 1,560,308  | 1,217,593   | 12,261  | CA$3.15 |
 
 <!-- UPDATE HERE -->
 
@@ -569,7 +596,8 @@ The statistics anonymously tracked and reported by the application.
 
 </details>
 
-`▶ 2022`
+<details>
+  <summary>2022</summary>
 
 | Month     | Requests   | Impressions | Clicks  | RPM       |
 |:--------- | ----------:| -----------:| -------:| ---------:|
@@ -585,6 +613,8 @@ The statistics anonymously tracked and reported by the application.
 | October   |   990,594  |       766   |     81  | CA$124.61 |
 | November  | 1,030,078  |       807   |     97  | CA$104.37 |
 | December  |   817,146  |     1,074   |     97  |  CA$91.34 |
+
+</details>
 
 `▶ 2023`
 
@@ -602,6 +632,12 @@ The statistics anonymously tracked and reported by the application.
 | October   | 1,042,820  |     1,589   |    202  | CA$104.96 |
 | November  |   990,814  |     1,413   |    191  | CA$105.11 |
 | December  |   919,692  |     1,416   |    174  | CA$104.56 |
+
+`▶ 2024`
+
+| Month     | Requests   | Impressions | Clicks  | RPM       |
+|:--------- | ----------:| -----------:| -------:| ---------:|
+| January   |   243,646  |       442   |     40  | CA$106.48 |
 
 <!-- UPDATE HERE -->
 
@@ -736,7 +772,8 @@ The statistics anonymously tracked and reported by the application.
 
 </details>
 
-`▶ 2022`
+<details>
+  <summary>2022</summary>
 
 | Month     | Requests | Impressions | Clicks | RPM     | 
 |:--------- | --------:| -----------:| ------:| -------:|
@@ -752,6 +789,8 @@ The statistics anonymously tracked and reported by the application.
 | October   | 288,983  | 143,437     | 1,212  | US$3.78 |
 | November  | 143,634  | 131,815     | 1,109  | US$3.60 |
 | December  |  74,166  |  68,220     |   634  | US$3.67 |
+
+</details>
 
 `▶ 2023`
 
@@ -769,6 +808,12 @@ The statistics anonymously tracked and reported by the application.
 | October   | 215,353  | 198,167     | 1,634  | US$3.43 |
 | November  | 190,857  | 173,094     | 1,463  | US$3.35 |
 | December  | 155,905  | 142,620     | 1,224  | US$2.85 |
+
+`▶ 2024`
+
+| Month     | Requests | Impressions | Clicks | RPM     |
+|:--------- | --------:| -----------:| ------:| -------:|
+| January   | 239,212  | 222,723     | 1,887  | US$2.27 |
 
 <!-- UPDATE HERE -->
 
