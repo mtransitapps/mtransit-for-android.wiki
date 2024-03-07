@@ -196,3 +196,4 @@ The time spent working on this project.
 | Month     | Hours       |
 |:--------- | -----------:|
 | January   |     48:00   |
+| February  |     27:00   |
