@@ -12,10 +12,11 @@ This privacy policy does not cover third parties apps, products, services or web
 
 ## 3. Information collected
 This app anonymously tracks and reports user's activity to third party services (such as Google Analytics):
- - device location (city-level precision) 
- - user interactions (such as screens displayed, buttons clicks)
+ - device location: approximate & precise
+ - device ID: user-resettable and user-deletable Advertising ID
+ - app interactions (such as screens displayed, buttons clicks)
  - user preferences (such as distance unit)
- - bugs and crashes
+ - app info and performance, crash logs and diagnostics
 
 No user data is being collected by the MonTransit app when communicating with YouTube API Services.
 
