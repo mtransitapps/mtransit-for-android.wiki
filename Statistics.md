@@ -184,8 +184,9 @@ The statistics anonymously tracked and reported by the application.
 |:--------- | --------------:| --------------:| --------------:| -------------:|
 | January   |  186,237       | 923,271        | 3.66           | 2,347         |
 | February  |  188,592       | 932,480        | 3.68           | 2,422         |
-| March     |  189,436       | 942,448        | 3.80           | 3.831         |
-| April     |  178,354       | 952,943        | 3.82           | 3.820         |
+| March     |  189,436       | 942,448        | 3.80           | 2.912         |
+| April     |  178,354       | 952,943        | 3.82           | 3.064         |
+| May       |  177,254       | 964,297        | 3.84           | 3,159         |
 
 <!-- UPDATE HERE -->
 
@@ -377,6 +378,7 @@ The statistics anonymously tracked and reported by the application.
 | February  |    13,794 | 81,368 |   859,133 |  4,987,739   |
 | March     |    14,002 | 82,823 |   876,585 |  5,192,383   |
 | April     |    14,000 | 82,895 |   880,163 |  5,190,016   |
+| May       |    14,911 | 84,721 |   884,892 |  5,286,334   |
 
 <!-- UPDATE HERE -->
 
@@ -566,6 +568,7 @@ The statistics anonymously tracked and reported by the application.
 | February  | 1,441,519  | 1,093,789   | 10,964  | CA$3.47 |
 | March     | 1,494,127  | 1,186,168   | 12,978  | CA$4.97 |
 | April     | 1,500,805  | 1,198,758   | 12,852  | CA$3.90 |
+| May       | 1,552,408  | 1,318,217   | 15,191  | CA$4.11 |
 
 <!-- UPDATE HERE -->
 
@@ -650,6 +653,7 @@ The statistics anonymously tracked and reported by the application.
 | February  |   114,125  |       232   |     16  | CA$116.91 |
 | March     |    97,692  |       226   |      7  | CA$140.42 |
 | April     |    89,347  |       166   |     21  | CA$132.40 |
+| May       |    85,513  |       212   |     26  | CA$141.37 |
 
 <!-- UPDATE HERE -->
 
@@ -829,6 +833,7 @@ The statistics anonymously tracked and reported by the application.
 | February  | 246,263  | 229,790     | 1,981  | US$2.37 |
 | March     | 201,121  | 186,967     | 1,548  | US$2.97 |
 | April     | 197,596  | 183,894     | 1,677  | US$2.56 |
+| May       | 126,225  | 117,866     | 1,331  | US$2.67 |
 
 <!-- UPDATE HERE -->
 
