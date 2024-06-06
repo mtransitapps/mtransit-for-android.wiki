@@ -1,4 +1,4 @@
-# <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/mtransit-for-android/master/src/main/play/listings/en-US/graphics/icon/1.png"/> MonTransit
+# <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/mtransit-for-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> MonTransit
 
 ## [Apps](Apps)
 
