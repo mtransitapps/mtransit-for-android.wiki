@@ -1,1 +1,1 @@
-<img width="2%" height="2%" src="https://github.com/mtransitapps/mtransit-for-android/blob/master/src/main/play/listings/en-US/graphics/icon/1.png"/> MonTransit
+<img width="2%" height="2%" src="https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> MonTransit
