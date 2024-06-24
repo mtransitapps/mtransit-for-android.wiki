@@ -14,6 +14,8 @@ Once you've join the test, you'll be able to download the apps and receive the u
 
 # Canada
 
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-via-rail-train-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> VIA Rail trains 🚆 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.ca_via_rail_train)
+
 ## Alberta
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-airdrie-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Airdrie Transit buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.ca_airdrie_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-calgary-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Calgary Transit buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.ca_calgary_transit_bus)
