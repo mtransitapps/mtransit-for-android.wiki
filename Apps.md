@@ -3,6 +3,7 @@
 ### Available on [Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android)
 
 # Canada
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-via-rail-train-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> VIA Rail trains 🚆 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_via_rail_train)
 
 ## Alberta
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-airdrie-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Airdrie Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_airdrie_transit_bus)
