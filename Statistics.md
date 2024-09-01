@@ -182,13 +182,14 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | Active Install | Total Installs | Average Rating | Total Ratings |
 |:--------- | --------------:| --------------:| --------------:| -------------:|
-| January   |  186,237       | 923,271        | 3.66           | 2,347         |
-| February  |  188,592       | 932,480        | 3.68           | 2,422         |
-| March     |  189,436       | 942,448        | 3.80           | 2.912         |
-| April     |  178,354       | 952,943        | 3.82           | 3.064         |
-| May       |  177,254       | 964,297        | 3.84           | 3,159         |
-| June      |  169,344       | 976,001        | 3.85           | 3,258         |
-| July      |  189,818       | 989,511        | 3.89           | 3,442         |
+| January   |  186,237       |   923,271      | 3.66           | 2,347         |
+| February  |  188,592       |   932,480      | 3.68           | 2,422         |
+| March     |  189,436       |   942,448      | 3.80           | 2.912         |
+| April     |  178,354       |   952,943      | 3.82           | 3.064         |
+| May       |  177,254       |   964,297      | 3.84           | 3,159         |
+| June      |  169,344       |   976,001      | 3.85           | 3,258         |
+| July      |  189,818       |   989,511      | 3.89           | 3,442         |
+| August    |  ???,???       | 1,005,028      | ?.??           | 3,551         |
 
 <!-- UPDATE HERE -->
 
@@ -383,6 +384,7 @@ The statistics anonymously tracked and reported by the application.
 | May       |    14,911 | 84,721 |   884,892 |  5,286,334   |
 | June      |    15,392 | 83,975 |   830,173 |  5,010,242   |
 | July      |    17,727 | 87,412 |   866,631 |  5,156,797   |
+| August    |    20,234 | 89,952 |   842,426 |  5,236,034   |
 
 <!-- UPDATE HERE -->
 
@@ -575,6 +577,7 @@ The statistics anonymously tracked and reported by the application.
 | May       | 1,552,408  | 1,318,217   | 15,191  | CA$4.11 |
 | June      | 1,475,779  | 1,233,685   | 13,541  | CA$4.15 |
 | July      | 1,502,686  | 1,249,159   | 13,963  | CA$3.84 |
+| August    | 1,537,926  | 1,304,292   | 14,943  | CA$3.81 |
 
 <!-- UPDATE HERE -->
 
@@ -662,6 +665,7 @@ The statistics anonymously tracked and reported by the application.
 | May       |    85,513  |       212   |     26  | CA$141.37 |
 | June      |    70,378  |       130   |     11  | CA$148.29 |
 | July      |    71,864  |       202   |     15  | CA$155.12 |
+| August    |    61,761  |       143   |     14  | CA$143.98 |
 
 <!-- UPDATE HERE -->
 
@@ -844,6 +848,7 @@ The statistics anonymously tracked and reported by the application.
 | May       | 126,225  | 117,866     | 1,331  | US$2.67 |
 | June      | 142,593  | 132,389     | 1,753  | US$2.73 |
 | July      | 156,075  | 144,494     | 2,066  | US$2.66 |
+| August    | 136,630  | 123,897     | 1,662  | US$2.59 |
 
 <!-- UPDATE HERE -->
 
@@ -903,3 +908,10 @@ The statistics anonymously tracked and reported by the application.
 | June      |       0  |        0    |     0  |  $0.00  |
 
 </details>
+
+
+### Public Dashboards
+
+- [AppBrain](https://www.appbrain.com/app/montransit/org.mtransit.android)
+- [data.ai (AppAnnie)](https://www.data.ai/apps/google-play/app/org.mtransit.android)
+- [SensorTower](https://app.sensortower.com/overview/org.mtransit.android)
