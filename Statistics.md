@@ -189,7 +189,7 @@ The statistics anonymously tracked and reported by the application.
 | May       |  177,254       |   964,297      | 3.84           | 3,159         |
 | June      |  169,344       |   976,001      | 3.85           | 3,258         |
 | July      |  189,818       |   989,511      | 3.89           | 3,442         |
-| August    |  ???,???       | 1,005,028      | ?.??           | 3,551         |
+| August    |  191,269       | 1,005,028      | 3.95           | 3,551         |
 
 <!-- UPDATE HERE -->
 
