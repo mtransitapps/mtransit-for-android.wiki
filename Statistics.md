@@ -189,7 +189,8 @@ The statistics anonymously tracked and reported by the application.
 | May       |  177,254       |   964,297      | 3.84           | 3,159         |
 | June      |  169,344       |   976,001      | 3.85           | 3,258         |
 | July      |  189,818       |   989,511      | 3.89           | 3,442         |
-| August    |  191,269       | 1,005,028      | 3.95           | 3,551         |
+| August    |  191,269       | 1,005,028      | 3.95?          | 3,551         |
+| September |  195,042       | 1,020,320      | 3.99?          | 3,591         |
 
 <!-- UPDATE HERE -->
 
@@ -385,6 +386,7 @@ The statistics anonymously tracked and reported by the application.
 | June      |    15,392 | 83,975 |   830,173 |  5,010,242   |
 | July      |    17,727 | 87,412 |   866,631 |  5,156,797   |
 | August    |    20,234 | 89,952 |   842,426 |  5,236,034   |
+| September |    20,418 | 91,749 |   925,101 |  5,711,423   |
 
 <!-- UPDATE HERE -->
 
@@ -578,6 +580,7 @@ The statistics anonymously tracked and reported by the application.
 | June      | 1,475,779  | 1,233,685   | 13,541  | CA$4.15 |
 | July      | 1,502,686  | 1,249,159   | 13,963  | CA$3.84 |
 | August    | 1,537,926  | 1,304,292   | 14,943  | CA$3.81 |
+| September | 1,636,201  | 1,450,559   | 18,572  | CA$4.52 |
 
 <!-- UPDATE HERE -->
 
@@ -666,6 +669,7 @@ The statistics anonymously tracked and reported by the application.
 | June      |    70,378  |       130   |     11  | CA$148.29 |
 | July      |    71,864  |       202   |     15  | CA$155.12 |
 | August    |    61,761  |       143   |     14  | CA$143.98 |
+| September |    45,078  |       115   |     14  | CA$152.09 |
 
 <!-- UPDATE HERE -->
 
@@ -849,6 +853,7 @@ The statistics anonymously tracked and reported by the application.
 | June      | 142,593  | 132,389     | 1,753  | US$2.73 |
 | July      | 156,075  | 144,494     | 2,066  | US$2.66 |
 | August    | 136,630  | 123,897     | 1,662  | US$2.59 |
+| September |  91,482  |  85,822     | 1,189  | US$2.87 |
 
 <!-- UPDATE HERE -->
 
