@@ -189,8 +189,9 @@ The statistics anonymously tracked and reported by the application.
 | May       |  177,254       |   964,297      | 3.84           | 3,159         |
 | June      |  169,344       |   976,001      | 3.85           | 3,258         |
 | July      |  189,818       |   989,511      | 3.89           | 3,442         |
-| August    |  191,269       | 1,005,028      | 3.95?          | 3,551         |
-| September |  195,042       | 1,020,320      | 3.99?          | 3,591         |
+| August    |  191,269       | 1,005,028      | 3.93           | 3,551         |
+| September |  195,042       | 1,020,320      | 3.93           | 3,591         |
+| October   |  192,159       | 1,031,502      | 3.93           | 3,628         |
 
 <!-- UPDATE HERE -->
 
@@ -387,6 +388,7 @@ The statistics anonymously tracked and reported by the application.
 | July      |    17,727 | 87,412 |   866,631 |  5,156,797   |
 | August    |    20,234 | 89,952 |   842,426 |  5,236,034   |
 | September |    20,418 | 91,749 |   925,101 |  5,711,423   |
+| October   |    15,170 | 88,219 |   923,945 |  5,394,491   |
 
 <!-- UPDATE HERE -->
 
@@ -581,6 +583,7 @@ The statistics anonymously tracked and reported by the application.
 | July      | 1,502,686  | 1,249,159   | 13,963  | CA$3.84 |
 | August    | 1,537,926  | 1,304,292   | 14,943  | CA$3.81 |
 | September | 1,636,201  | 1,450,559   | 18,572  | CA$4.52 |
+| October   | 1,615,844  | 1,395,202   | 15,069  | CA$4.07 |
 
 <!-- UPDATE HERE -->
 
@@ -670,6 +673,7 @@ The statistics anonymously tracked and reported by the application.
 | July      |    71,864  |       202   |     15  | CA$155.12 |
 | August    |    61,761  |       143   |     14  | CA$143.98 |
 | September |    45,078  |       115   |     14  | CA$152.09 |
+| October   |    39,292  |        89   |     16  | CA$156.71 |
 
 <!-- UPDATE HERE -->
 
@@ -854,6 +858,7 @@ The statistics anonymously tracked and reported by the application.
 | July      | 156,075  | 144,494     | 2,066  | US$2.66 |
 | August    | 136,630  | 123,897     | 1,662  | US$2.59 |
 | September |  91,482  |  85,822     | 1,189  | US$2.87 |
+| October   | 124,602  | 116,974     | 1,484  | US$2.46 |
 
 <!-- UPDATE HERE -->
 
