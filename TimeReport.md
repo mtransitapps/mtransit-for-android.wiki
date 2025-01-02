@@ -206,3 +206,4 @@ The time spent working on this project.
 | September |     30:45   |
 | October   |     13:00   |
 | November  |     47:30   |
+| December  |     67:00   |
