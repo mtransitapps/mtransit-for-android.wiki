@@ -31,7 +31,7 @@
 
 # Channels
 * Mobile app stores (Google Play now, Amazon and/or Apple later).
-* Mobile ads on Google and Facebook targeting frequent transit users on their mobile devices (Android phones for now).
+* Mobile ads on AdMob and Audience Network targeting frequent transit users on their mobile devices (Android phones for now).
 * Transit agencies apps listing on app stores with screenshots and video showing how MonTransit will help them when they use this transit agency services.
 
 # Customer Segments
