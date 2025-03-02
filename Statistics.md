@@ -203,6 +203,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | Active Install | Total Installs | Average Rating | Total Ratings |
 |:--------- | --------------:| --------------:| --------------:| -------------:|
 | January   |  182,858       | 1,057,772      | 3.94           | 3,809         |
+| February  |  182,506       | 1,065,688      | 3.95           | 3,863         |
 
 <!-- UPDATE HERE -->
 
@@ -411,6 +412,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | New Users | Users  | Sessions  | Screen Views |
 |:--------- | ---------:| ------:| ---------:| ------------:|
 | January   |    12,061 | 82,517 |   834,461 |  4,721,333   |
+| February  |    11,148 | 79,765 |   783,834 |  4,934,473   |
 
 <!-- UPDATE HERE -->
 
@@ -616,7 +618,8 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | Requests   | Impressions | Clicks  | RPM     |
 |:--------- | ----------:| -----------:| -------:| -------:|
-| January   | 3,387,172* | 2,632,761*  | 12,076  | CA$1.43 |
+| January   | 3,387,172* | 2,632,761*  | 12,076  | CA$1.43*|
+| February  | 3,130,167  | 2,342,389*  | 12,811  | CA$1.70 |
 
 <!-- UPDATE HERE -->
 
@@ -718,6 +721,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | Requests   | Impressions | Clicks  | RPM       |
 |:--------- | ----------:| -----------:| -------:| ---------:|
 | January   |    45,314  |        47   |     3   | CA$149.62 |
+| February  |    37,495  |        38   |     5   | CA$163.31 |
 
 
 <!-- UPDATE HERE -->
@@ -908,13 +912,14 @@ The statistics anonymously tracked and reported by the application.
 | September |  91,482  |  85,822     | 1,189  | US$2.87 |
 | October   | 124,602  | 116,974     | 1,484  | US$2.46 |
 | November  | 113,702  | 106,465     | 1,358  | US$2.57 |
-| December  | 191,162* | 176,997*    | 1,694  | US$1.90 |
+| December  | 191,162* | 176,997*    | 1,694  | US$1.90*|
 
 `▶ 2025`
 
 | Month     | Requests | Impressions | Clicks | RPM     |
 |:--------- | --------:| -----------:| ------:| -------:|
-| January   | 340,855  | 308,518     | 1,786  | US$0.87 |
+| January   | 340,855* | 308,518*    | 1,786  | US$0.87*|
+| February  | 357,161  | 321,374     | 1,875  | US$1.06 |
 
 <!-- UPDATE HERE -->
 
