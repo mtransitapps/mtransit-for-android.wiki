@@ -722,7 +722,7 @@ The statistics anonymously tracked and reported by the application.
 
 <!-- UPDATE HERE -->
 
-## Facebook Audience Network
+## Audience Network
 
 <details>
   <summary>2015</summary>
