@@ -1,6 +1,6 @@
 # How to add new transit agency module (WIP)
 
-### Last Update: 2025-04-01
+### Last Update: 2025-04-03
 
 - Pick project directory ID: 
 > 2 letter country code + city/area name + agency name + transport mode 
@@ -57,3 +57,27 @@ git checkout -b mmathieum
 ../other_directory/commons/code_setup.sh
 ```
 - ... (WIP)
+- trigger `MT sync code & data` workflow to sync latest code (+generate) & download & parse latest static data
+- ... (WIP)
+- Create new app on [Google Play Console](https://play.google.com/console/developers)
+  - `Test and release`
+    - `Setup`
+      - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
+    - `Production`
+      - `Countries/regions`: target All countries/regions
+    - `Testing`
+      - `Closed testing`:
+        - `Alpha` > `Manage track`
+          - `Testers`:
+            - Email lists: `MonTransit Alpha` & `MonTransit Team`
+        - `Create track` with name `Beta (Private)`:
+          - `Testers`:
+            - Google Groups: `montransit-beta@googlegroups.com`
+            - Feedback URL `https://groups.google.com/g/montransit-beta`
+  - ... (WIP)
+- Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA)
+- Download the app from the Play Store (Alpha/Beta channel)
+- Using Play Store main app, create & upload new screenshots on Play Store (& git)
+- Publish to Production
+- Update main app discovery: [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json) & bump version [ModuleDbHelper.DB_VERSION](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/java/org/mtransit/android/provider/ModuleDbHelper.java#L33)
+- Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
