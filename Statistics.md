@@ -206,6 +206,7 @@ The statistics anonymously tracked and reported by the application.
 | February  |  182,506       | 1,065,688      | 3.95           | 3,863         |
 | March     |  179,420       | 1,073,134      | 3.96           | 3,930         |
 | April     |  177,296       | 1,080,685      | 3.97           | 3,983         |
+| May       |  176,290       | 1,089,296      | 3.97           | 4,061         |
 
 <!-- UPDATE HERE -->
 
@@ -417,6 +418,7 @@ The statistics anonymously tracked and reported by the application.
 | February  |    11,148 | 79,765 |   783,834 |  4,934,473   |
 | March     |    10,648 | 81,244 |   819,037 |  5,357,757   |
 | April     |    10,792 | 79,937 |   828,522 |  5,585,265   |
+| May       |    12,058 | 83,405 |   868,349 |  5,915,222   |
 
 <!-- UPDATE HERE -->
 
@@ -626,6 +628,7 @@ The statistics anonymously tracked and reported by the application.
 | February  | 3,130,167  | 2,342,389   | 12,811  | CA$1.70 |
 | March     | 3,507,905  | 2,591,125   | 12,027  | CA$1.94 |
 | April     | 2,794,531* | 2,323,750   | 12,535  | CA$2.40*|
+| May       | 3,240,158* | 2,654,805   | 11,366  | CA$2.44*|
 
 <!-- UPDATE HERE -->
 
@@ -730,6 +733,7 @@ The statistics anonymously tracked and reported by the application.
 | February  |    37,495  |        38   |     5   | CA$163.31 |
 | March     |    33,186  |        40   |     7   | CA$177.94 |
 | April     |    34,635  |        46   |     8   | CA$169.89 |
+| May       |    38,607  |        45   |     4   | CA$165.03 |
 
 <!-- UPDATE HERE -->
 
@@ -929,6 +933,7 @@ The statistics anonymously tracked and reported by the application.
 | February  | 357,161  | 321,374     | 1,875  | US$1.06 |
 | March     | 256,323  | 230,431     | 1,411  | US$1.17 |
 | April     | 151,180* | 135,754*    | 1,015  | US$1.40 |
+| May       | 223,137* | 196,325*    | 1,221  | US$1.49 |
 
 <!-- UPDATE HERE -->
 
