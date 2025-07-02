@@ -207,6 +207,7 @@ The statistics anonymously tracked and reported by the application.
 | March     |  179,420       | 1,073,134      | 3.96           | 3,930         |
 | April     |  177,296       | 1,080,685      | 3.97           | 3,983         |
 | May       |  176,290       | 1,089,296      | 3.97           | 4,061         |
+| June      |  172,185       | 1,098,702      | 3.98           | 4,141         |
 
 <!-- UPDATE HERE -->
 
@@ -419,6 +420,7 @@ The statistics anonymously tracked and reported by the application.
 | March     |    10,648 | 81,244 |   819,037 |  5,357,757   |
 | April     |    10,792 | 79,937 |   828,522 |  5,585,265   |
 | May       |    12,058 | 83,405 |   868,349 |  5,915,222   |
+| June      |    13,018 | 84,909 |   820,956 |  5,883,732   |
 
 <!-- UPDATE HERE -->
 

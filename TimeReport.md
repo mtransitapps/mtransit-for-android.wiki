@@ -220,3 +220,4 @@ The time spent working on this project.
 | March     |     35:15   |
 | April     |     11:15   |
 | May       |     31:45   |
+| June      |     37:30   |
