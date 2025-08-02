@@ -208,6 +208,7 @@ The statistics anonymously tracked and reported by the application.
 | April     |  177,296       | 1,080,685      | 3.97           | 3,983         |
 | May       |  176,290       | 1,089,296      | 3.97           | 4,061         |
 | June      |  172,185       | 1,098,702      | 3.98           | 4,141         |
+| July      |  174,371       | 1,109,252      | 3.99           | 4,202         |
 
 <!-- UPDATE HERE -->
 
@@ -421,6 +422,7 @@ The statistics anonymously tracked and reported by the application.
 | April     |    10,792 | 79,937 |   828,522 |  5,585,265   |
 | May       |    12,058 | 83,405 |   868,349 |  5,915,222   |
 | June      |    13,018 | 84,909 |   820,956 |  5,883,732   |
+| July      |    14,451 | 85,828 |   806,774 |  5,527,556   |
 
 <!-- UPDATE HERE -->
 
@@ -631,6 +633,8 @@ The statistics anonymously tracked and reported by the application.
 | March     | 3,507,905  | 2,591,125   | 12,027  | CA$1.94 |
 | April     | 2,794,531* | 2,323,750   | 12,535  | CA$2.40*|
 | May       | 3,240,158* | 2,654,805   | 11,366  | CA$2.44*|
+| June      | 3,518,288* | 2,687,554   | 11,550  | CA$2.11*|
+| July      | 2,771,938  | 2,226,628   | 12,116  | CA$2.70 |
 
 <!-- UPDATE HERE -->
 
@@ -736,6 +740,8 @@ The statistics anonymously tracked and reported by the application.
 | March     |    33,186  |        40   |     7   | CA$177.94 |
 | April     |    34,635  |        46   |     8   | CA$169.89 |
 | May       |    38,607  |        45   |     4   | CA$165.03 |
+| June      |    37,638  |        45   |     6   | CA$177.32 |
+| July      |    40,253  |        63   |     7   | CA$193.78 |
 
 <!-- UPDATE HERE -->
 
@@ -936,6 +942,8 @@ The statistics anonymously tracked and reported by the application.
 | March     | 256,323  | 230,431     | 1,411  | US$1.17 |
 | April     | 151,180* | 135,754*    | 1,015  | US$1.40 |
 | May       | 223,137* | 196,325*    | 1,221  | US$1.49 |
+| June      | 438,771  | 390,244     | 2,126  | US$1.48 |
+| July      | 254,700  | 229,108     | 1,715  | US$1.93 |
 
 <!-- UPDATE HERE -->
 
