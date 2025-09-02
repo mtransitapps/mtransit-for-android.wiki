@@ -222,3 +222,4 @@ The time spent working on this project.
 | May       |     31:45   |
 | June      |     37:30   |
 | July      |     27:45   |
+| August    |     24:30   |
