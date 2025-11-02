@@ -211,6 +211,7 @@ The statistics anonymously tracked and reported by the application.
 | July      |  174,371       | 1,109,252      | 3.99           | 4,202         |
 | August    |  170,938       | 1,120,587      | 3.99           | 4,272         |
 | September |  174,373       | 1,132,150      | 4.00           | 4,349         |
+| October   |  169,414       | 1,140,802      | 4.01           | 4,411         |
 
 <!-- UPDATE HERE -->
 
@@ -427,6 +428,7 @@ The statistics anonymously tracked and reported by the application.
 | July      |    14,451 | 85,828 |   806,774 |  5,527,556   |
 | August    |    15,097 | 85,922 |   768,228 |  5,750,337   |
 | September |    15,498 | 87,736 |   876,452 |  6,248,473   |
+| October   |    11,720 | 84,149 |   840,516 |  5,889,794   |
 
 <!-- UPDATE HERE -->
 
@@ -641,6 +643,7 @@ The statistics anonymously tracked and reported by the application.
 | July      | 2,771,938  | 2,226,628   | 12,116  | CA$2.70 |
 | August    | 2,683,529  | 2,181,148   | 11,677  | CA$2.96 |
 | September | 4,000,924  | 3,315,704   | 12,328  | CA$2.24 |
+| October   | 3,965,114  | 3,227,459   | 11,547  | CA$1.71 |
 
 <!-- UPDATE HERE -->
 
@@ -750,6 +753,7 @@ The statistics anonymously tracked and reported by the application.
 | July      |    40,253  |        63   |     7   | CA$193.78 |
 | August    |    40,411  |        56   |     9   | CA$166.94 |
 | September |    48,317  |        64   |     9   | CA$162.96 |
+| October   |    36,258  |        57   |     9   | CA$189.63 |
 
 <!-- UPDATE HERE -->
 
@@ -954,6 +958,7 @@ The statistics anonymously tracked and reported by the application.
 | July      | 254,700  | 229,108     | 1,715  | US$1.93 |
 | August    | 208,416  | 187,543     | 1,325  | US$2.16 |
 | September | 259,891  | 233,845     | 1,346  | US$1.78 |
+| October   | 300,650  | 267,858     | 1,428  | US$1.36 |
 
 <!-- UPDATE HERE -->
 
