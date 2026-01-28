@@ -10,3 +10,4 @@
 - TTC 🇨🇦 GTFS-RT: https://gtfsrt.ttc.ca/
 - OCTranspo 🇨🇦 GTFS-RT: https://nextrip-public-api.developer.azure-api.net/
 - JCDecaux 🇪🇺 🚲 GBFS: https://developer.jcdecaux.com/#/gbfs?page=usage
+- PAN 🇫🇷 by French Gov: https://transport.data.gouv.fr/
