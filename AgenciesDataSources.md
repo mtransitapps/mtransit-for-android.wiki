@@ -6,6 +6,7 @@
 -----
 
 - Données Québec 🇨🇦: https://www.donneesquebec.ca/recherche/group/transport?tags=Transport+en+commun
+- Open Gov Portal 🇨🇦: https://open.canada.ca/data/en/dataset/b8241e15-2872-4a63-9d36-3083d03e8474 [XLSx](https://ftp.maps.canada.ca/pub/infc/Public-transit_Transport-en-commun/canadian_public_transit_systems/gtfs_sources.xlsx)
 - JCDecaux 🇪🇺 🚲 GBFS: https://developer.jcdecaux.com/#/gbfs?page=usage
 - PAN 🇫🇷 by French Gov: https://transport.data.gouv.fr/
 
