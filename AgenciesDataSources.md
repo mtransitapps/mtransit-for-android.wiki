@@ -5,14 +5,17 @@
 
 -----
 
+- Données Québec 🇨🇦: https://www.donneesquebec.ca/recherche/group/transport?tags=Transport+en+commun
+- JCDecaux 🇪🇺 🚲 GBFS: https://developer.jcdecaux.com/#/gbfs?page=usage
+- PAN 🇫🇷 by French Gov: https://transport.data.gouv.fr/
+
+-----
+
 - Chrono SAEIV 🇨🇦 GTFS-RT: https://portail-developpeur.chrono-saeiv.com/
 - STM 🇨🇦 GTFS-RT: https://portail.developpeurs.stm.info/
 - TTC 🇨🇦 GTFS-RT: https://gtfsrt.ttc.ca/
 - TransLink 🇨🇦: https://www.translink.ca/developer
 - OCTranspo 🇨🇦 GTFS-RT: https://nextrip-public-api.developer.azure-api.net/
-- Données Québec 🇨🇦: https://www.donneesquebec.ca/recherche/group/transport?tags=Transport+en+commun
-- JCDecaux 🇪🇺 🚲 GBFS: https://developer.jcdecaux.com/#/gbfs?page=usage
-- PAN 🇫🇷 by French Gov: https://transport.data.gouv.fr/
 
 -----
 
