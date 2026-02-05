@@ -233,8 +233,6 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | New Users | Users  | Sessions  | Screen Views |
 |:--------- | ---------:| ------:| ---------:| ------------:|
-| Month     | New Users | Users  | Sessions  | Screen Views |
-|:--------- | ---------:| ------:| ---------:| ------------:|
 | February  |       671 |    686 |     2,875 |     42,012   |
 | March     |       887 |  1,170 |     6,737 |     85,633   |
 | April     |     3,176 |  3,777 |    22,261 |    276,993   |
