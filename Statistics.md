@@ -1,6 +1,6 @@
 The statistics anonymously tracked and reported by the application.
 
-## Google Play Store
+## Play Store
 
 <details>
   <summary>2015</summary>
@@ -226,7 +226,7 @@ The statistics anonymously tracked and reported by the application.
 
 <!-- UPDATE HERE -->
 
-## Google Analytics for Firebase
+## Firebase Analytics
 
 <details>
   <summary>2015</summary>
@@ -454,7 +454,7 @@ The statistics anonymously tracked and reported by the application.
 
 <!-- UPDATE HERE -->
 
-## Google Mobile Ads (AdMob) - Banner
+## AdMob - Banner
 
 <details>
   <summary>2015</summary>
@@ -680,7 +680,7 @@ The statistics anonymously tracked and reported by the application.
 
 <!-- UPDATE HERE -->
 
-## Google Mobile Ads (AdMob) - Rewarded
+## AdMob - Rewarded
 
 <details>
   <summary>2020</summary>

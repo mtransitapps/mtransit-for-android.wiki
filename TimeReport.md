@@ -3,6 +3,8 @@ The time spent working on this project.
 <details>
   <summary>2014</summary>
 
+###### 2014
+
 | Month     | Hours       |
 |:--------- | -----------:|
 | Month     | Hours       |
@@ -16,6 +18,8 @@ The time spent working on this project.
 
 <details>
   <summary>2015</summary>
+
+###### 2015
 
 | Month     | Hours       |
 |:--------- | -----------:|
@@ -37,6 +41,8 @@ The time spent working on this project.
 <details>
   <summary>2016</summary>
 
+###### 2016
+
 | Month     | Hours       |
 |:--------- | -----------:|
 | January   |    100:30   |
@@ -56,6 +62,8 @@ The time spent working on this project.
 
 <details>
   <summary>2017</summary>
+
+###### 2017
 
 | Month     | Hours       |
 |:--------- | -----------:|
@@ -77,6 +85,8 @@ The time spent working on this project.
 <details>
   <summary>2018</summary>
 
+###### 2018
+
 | Month     | Hours       |
 |:--------- | -----------:|
 | January   |     37:00   |
@@ -96,6 +106,8 @@ The time spent working on this project.
 
 <details>
   <summary>2019</summary>
+
+###### 2019
 
 | Month     | Hours       |
 |:--------- | -----------:|
@@ -117,6 +129,8 @@ The time spent working on this project.
 <details>
   <summary>2020</summary>
 
+###### 2020
+
 | Month     | Hours       |
 |:--------- | -----------:|
 | January   |     51:45   |
@@ -136,6 +150,8 @@ The time spent working on this project.
 
 <details>
   <summary>2021</summary>
+
+###### 2021
 
 | Month     | Hours       |
 |:--------- | -----------:|
@@ -157,6 +173,8 @@ The time spent working on this project.
 <details>
   <summary>2022</summary>
 
+###### 2022
+
 | Month     | Hours       |
 |:--------- | -----------:|
 | January   |     32:30   |
@@ -176,6 +194,8 @@ The time spent working on this project.
 
 <details>
   <summary>2023</summary>
+
+###### 2023
 
 | Month     | Hours       |
 |:--------- | -----------:|
@@ -197,6 +217,8 @@ The time spent working on this project.
 <details>
   <summary>2024</summary>
 
+###### 2024
+
 | Month     | Hours       |
 |:--------- | -----------:|
 | January   |     48:00   |
@@ -216,6 +238,8 @@ The time spent working on this project.
 
 `▶ 2025`
 
+###### 2025
+
 | Month     | Hours       |
 |:--------- | -----------:|
 | January   |     17:30   |
@@ -232,6 +256,8 @@ The time spent working on this project.
 | December  |     29:45   |
 
 `▶ 2026`
+
+###### 2026
 
 | Month     | Hours       |
 |:--------- | -----------:|

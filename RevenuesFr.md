@@ -5,6 +5,8 @@ Ce tableau montre **tous** les revenus générés par l'application.
 <details>
   <summary>2014</summary>
 
+###### 2014
+
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
 | Septembre |        CA$0.00    |         CA$0.00   |                  CA$0.00   |        **CA$0.00**  |
@@ -16,6 +18,8 @@ Ce tableau montre **tous** les revenus générés par l'application.
 
 <details>
   <summary>2015</summary>
+
+###### 2015
 
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
@@ -37,6 +41,8 @@ Ce tableau montre **tous** les revenus générés par l'application.
 <details>
   <summary>2016</summary>
 
+###### 2016
+
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
 | Janvier   |       CA$18.20    |       CA$454.15   |                CA$123.60   |      **CA$595.95**  |
@@ -57,6 +63,8 @@ Ce tableau montre **tous** les revenus générés par l'application.
 <details>
   <summary>2017</summary>
 
+###### 2017
+
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
 | Janvier   |       CA$20.57    |     CA$1,309.01   |                CA$107.89   |    **CA$1,437.47**  |
@@ -72,11 +80,12 @@ Ce tableau montre **tous** les revenus générés par l'application.
 | Novembre  |       CA$25.39    |     CA$2,023.41   |                 CA$26.54   |    **CA$2,075.34**  |
 | Décembre  |       CA$37.50    |     CA$1,742.17   |                CA$105.86   |    **CA$1,885.53**  |
 
-
 </details>
 
 <details>
   <summary>2018</summary>
+
+###### 2018
 
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
@@ -98,6 +107,8 @@ Ce tableau montre **tous** les revenus générés par l'application.
 <details>
   <summary>2019</summary>
 
+###### 2019
+
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
 | Janvier   |       CA$33.03    |     CA$3,755.97   |                CA$120.53   |    **CA$3,909.53**  |
@@ -113,11 +124,12 @@ Ce tableau montre **tous** les revenus générés par l'application.
 | Novembre  |       CA$49.76    |     CA$4,680.77   |                CA$258.47   |    **CA$4,989.00**  |
 | Décembre  |       CA$41.44    |     CA$3,644.25   |                CA$631.98   |    **CA$4,317.67**  |
 
-
 </details>
 
 <details>
   <summary>2020</summary>
+
+###### 2020
 
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
@@ -134,11 +146,12 @@ Ce tableau montre **tous** les revenus générés par l'application.
 | Novembre  |       CA$51.11    |     CA$2,713.23   |                CA$100.02   |    **CA$2,864.36**  |
 | Décembre  |       CA$43.38    |     CA$2,622.01   |                 CA$92.77   |    **CA$2,758.16**  |
 
-
 </details>
 
 <details>
   <summary>2021</summary>
+
+###### 2021
 
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
@@ -160,6 +173,8 @@ Ce tableau montre **tous** les revenus générés par l'application.
 <details>
   <summary>2022</summary>
 
+###### 2022
+
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
 | Janvier   |       CA$46.06    |     CA$2,263.98   |                CA$491.27   |    **CA$2,801.31**  |
@@ -179,6 +194,8 @@ Ce tableau montre **tous** les revenus générés par l'application.
 
 <details>
   <summary>2023</summary>
+
+###### 2023
 
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
@@ -200,6 +217,8 @@ Ce tableau montre **tous** les revenus générés par l'application.
 <details>
   <summary>2024</summary>
 
+###### 2024
+
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
 | Janvier   |       CA$58.33    |     CA$3,876.82   |                CA$674.84   |    **CA$4,609.99**  |
@@ -219,6 +238,8 @@ Ce tableau montre **tous** les revenus générés par l'application.
 
 `▶ 2025`
 
+###### 2025
+
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
 | Janvier   |       CA$48.82    |     CA$3,784.21   |                CA$369.33   |    **CA$4,202.36**  |
@@ -235,6 +256,8 @@ Ce tableau montre **tous** les revenus générés par l'application.
 | Décembre  |       CA$41.43    |     CA$5,173.26   |               _US$279.00_  |   _**CA$5,598.07**_ |
 
 `▶ 2026`
+
+###### 2026
 
 | Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL               |
 |:--------- | -----------------:| -----------------:| --------------------------:| -------------------:|
