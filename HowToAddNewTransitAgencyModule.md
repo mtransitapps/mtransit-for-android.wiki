@@ -81,3 +81,6 @@ git checkout -b mmathieum
 - Publish to Production
 - Update main app discovery: [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json) & bump version [ModuleDbHelper.DB_VERSION](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/java/org/mtransit/android/provider/ModuleDbHelper.java#L33)
 - Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
+
+-----
+- [Agencies data sources](AgenciesDataSources)
