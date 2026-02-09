@@ -25,3 +25,6 @@ Transit agencies data to be added:
 - [ ] Société des traversiers du Québec🇨🇦 GTFS https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses
 - [ ] Ville de Trois-Rivières🇨🇦 GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf
 
+-----
+
+- [How to add a new transit agency](HowToAddNewTransitAgencyModule)
