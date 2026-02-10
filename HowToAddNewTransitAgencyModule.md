@@ -6,9 +6,9 @@
 > 2 letter country code + city/area name + agency name + transport mode 
 (ca-city-transit-agency-bus)
 - _(Alternative: use an existing module repo code as a template/starting point)_
-- [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/ca-city-transit-agency-bus-android` with default branch `master` (default for mtransitapps org)
+- [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/ca-city-transit-agency-bus-android` with default branch `master` (default for mtransitapps org) and a README or LICENSE to have 1 commit on the default branch or use `git commit --allow-empty -m "First commit" & git push` after cloning
 ```
-gh repo create mtransitapps/ca-city-transit-agency-bus-android --public
+gh repo create mtransitapps/ca-city-transit-agency-bus-android --public --add-readme --license=apache-2.0
 ```
 - Checkout the repo project (https://github.com/mtransitapps/ca-city-transit-agency-bus-android)
 ```
@@ -49,7 +49,7 @@ git checkout -b mmathieum
 - Add an `app-android` directory with the necessary files
   - `src/main/res/values/`
     - `gtfs_rts_values.xml`: GTFS static settings
-    - `gtfs_rts_values_gen.xml`: GTFS static settings (generated) <- soon not required
+    - `gtfs_rts_values_gen.xml`: GTFS static settings (generated) <- [so](https://github.com/mtransitapps/commons-android/pull/57)[on](https://github.com/mtransitapps/commons/pull/557) not required
       - `gtfs_rts_agency_type`: route type integer from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
     - `gtfs_real_time_values.xml`: GTFS Real-Time settings
     - `instagram_values.xml`: Instagram settings (not working at the moment)
@@ -60,8 +60,20 @@ git checkout -b mmathieum
 ```
 ../other_directory/commons/code_setup.sh
 ```
+- verify generated files (git submodules...) and stage all current changes with `git add .`
+- (RDS agencies only) <- this _should be_ done automatically when opening the PR
+  - download input data with `./download_only.sh`
+  - prepare downloaded input data with `./prepare_only.sh`
+  - parse current data with `./parse_current.sh`
+  - parse next data with `./parse_next.sh`
+  - verify and stage all new changes with with `git add .`
+- Create "setup" branch and push `git checkout -b setup && git push`
+- Open pull request for this branch with `gh pr create`
+<!--
 - ... (WIP)
-- trigger `MT sync code & data` workflow to sync latest code (+generate) & download & parse latest static data
+-->
+- trigger `MT sync code & data` workflow to sync latest code (+generate) & download & parse latest data <- this _should be_ done automatically when opening the PR
+<!-- TODO HERE NOW -->
 - ... (WIP)
 - Create new app on [Google Play Console](https://play.google.com/console/developers)
   - `Test and release`
