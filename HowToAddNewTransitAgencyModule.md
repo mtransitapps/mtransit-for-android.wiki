@@ -56,7 +56,7 @@ git checkout -b mmathieum
     - `rss_values.xml`: RSS settings
     - `twitter_values.xml`: Twitter/X settings
     - `youtube_values.xml`: YouTube settings
-- Init repo with [code_setup.sh](https://github.com/mtransitapps/commons/blob/master/code_setup.sh) from [commons repo](https://github.com/mtransitapps/commons) in another directory (WIP)
+- Init repo with [code_setup.sh](https://github.com/mtransitapps/commons/blob/master/code_setup.sh) from [commons repo](https://github.com/mtransitapps/commons) in another directory (needed for CI workflows)
 ```
 ../other_directory/commons/code_setup.sh
 ```
