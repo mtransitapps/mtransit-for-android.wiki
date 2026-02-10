@@ -14,10 +14,12 @@ gh repo create mtransitapps/ca-city-transit-agency-bus-android --public
 ```
 git clone git@github.com:mtransitapps/ca-city-transit-agency-bus-gradle.git
 ```
+<!--
 - Create `mmathieum` branch (TO BE DEPRECATED LATER)
 ```
 git checkout -b mmathieum
 ```
+-->
 - Add a `config` directory with the necessary files
   - `agency_name`: all valid agency names from short to long (TO BE OPTIONAL LATER)
   - `cities`: static list of cities deserved by the agency (TO BE GENERATED LATER)
