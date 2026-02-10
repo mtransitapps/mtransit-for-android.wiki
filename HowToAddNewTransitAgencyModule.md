@@ -51,6 +51,7 @@ git checkout -b mmathieum
     - `gtfs_rts_values_gen.xml`: GTFS static settings (generated) <- soon not required
       - `gtfs_rts_agency_type`: route type integer from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
     - `gtfs_real_time_values.xml`: GTFS Real-Time settings
+    - `instagram_values.xml`: Instagram settings (not working at the moment)
     - `rss_values.xml`: RSS settings
     - `twitter_values.xml`: Twitter/X settings
     - `youtube_values.xml`: YouTube settings
