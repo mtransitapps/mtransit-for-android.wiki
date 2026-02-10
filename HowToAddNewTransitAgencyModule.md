@@ -48,8 +48,8 @@ git checkout -b mmathieum
 - Add an `app-android` directory with the necessary files
   - `src/main/res/values/`
     - `gtfs_rts_values.xml`: GTFS static settings
-    - `gtfs_rts_values_gen.xml`: GTFS static settings (generated)
-      - `gtfs_rts_agency_type`: route type interger from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
+    - `gtfs_rts_values_gen.xml`: GTFS static settings (generated) <- soon not required
+      - `gtfs_rts_agency_type`: route type integer from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
     - `gtfs_real_time_values.xml`: GTFS Real-Time settings
     - `rss_values.xml`: RSS settings
     - `twitter_values.xml`: Twitter/X settings
