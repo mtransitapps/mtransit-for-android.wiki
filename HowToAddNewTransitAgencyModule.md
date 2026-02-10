@@ -25,6 +25,7 @@ git checkout -b mmathieum
   - `cities`: static list of cities deserved by the agency (TO BE GENERATED LATER)
   - `input_url`: GTFS static url
   - `parent_agency_name`: (optional) all valid parent agency names from short to long
+  - `parent_agency_color`: (optional) the parent agency color
   - `pkg`: package name for Google Play Store like `org.mtransit.android.ca_city_transit_agency_bus`
   - `source_url`: web page URL where the GTFS static feed is shared
   - `state`: (optional) state/territories/provinces names from short to long
