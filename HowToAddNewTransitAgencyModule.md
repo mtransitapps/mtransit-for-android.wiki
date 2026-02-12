@@ -1,10 +1,12 @@
 # How to add new transit agency module (WIP)
 
-### Last Update: 2025-04-03
+_Last update: February 2026_
 
+## Git repository setup
 - Pick project directory ID: 
 > 2 letter country code + city/area name + agency name + transport mode 
 (ca-city-transit-agency-bus)
+<!-- TODO: template git repo -->
 - _(Alternative: use an existing module repo code as a template/starting point)_
 - [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/ca-city-transit-agency-bus-android` with default branch `master` (default for mtransitapps org) and a README or LICENSE to have 1 commit on the default branch or use `git commit --allow-empty -m "First commit" & git push` after cloning
 ```
@@ -20,9 +22,10 @@ git clone git@github.com:mtransitapps/ca-city-transit-agency-bus-gradle.git
 git checkout -b mmathieum
 ```
 -->
+## Agency config setup
 - Add a `config` directory with the necessary files
-  - `agency_name`: all valid agency names from short to long (TO BE OPTIONAL LATER)
-  - `cities`: static list of cities deserved by the agency (TO BE GENERATED LATER)
+  - `agency_name`: all valid agency names from short to long <!-- TO BE OPTIONAL LATER -->
+  - `cities`: static list of cities deserved by the agency <!-- TO BE GENERATED LATER -->
   - `input_url`: GTFS static url
   - `parent_agency_name`: (optional) all valid parent agency names from short to long
   - `parent_agency_color`: (optional) the parent agency color
@@ -49,19 +52,23 @@ git checkout -b mmathieum
 - Add an `app-android` directory with the necessary files
   - `src/main/res/values/`
     - `gtfs_rts_values.xml`: GTFS static settings
+    <!-- Not needed anymore
     - `gtfs_rts_values_gen.xml`: GTFS static settings (generated) <- [so](https://github.com/mtransitapps/commons-android/pull/57)[on](https://github.com/mtransitapps/commons/pull/557) not required
       - `gtfs_rts_agency_type`: route type integer from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
+    -->
     - `gtfs_real_time_values.xml`: GTFS Real-Time settings
     - `instagram_values.xml`: Instagram settings (not working at the moment)
     - `rss_values.xml`: RSS settings
     - `twitter_values.xml`: Twitter/X settings
     - `youtube_values.xml`: YouTube settings
+# Initial pull request
 - Init repo with [code_setup.sh](https://github.com/mtransitapps/commons/blob/master/code_setup.sh) from [commons repo](https://github.com/mtransitapps/commons) in another directory (needed for CI workflows)
 ```
 ../other_directory/commons/code_setup.sh
 ```
 - verify generated files (git submodules...) and stage all current changes with `git add .`
 - (RDS agencies only) <- this _should be_ done automatically when opening the PR
+<!-- TODO: check this for next agency -->
   - download input data with `./download_only.sh`
   - prepare downloaded input data with `./prepare_only.sh`
   - parse current data with `./parse_current.sh`
@@ -72,9 +79,17 @@ git checkout -b mmathieum
 <!--
 - ... (WIP)
 -->
+<!-- DONE: 
 - trigger `MT sync code & data` workflow to sync latest code (+generate) & download & parse latest data <- this _should be_ done automatically when opening the PR
+-->
 <!-- TODO HERE NOW -->
+- After `MT sync code & data` workflow has run on PR, pull latest changes with `git pull`
+## App screenshots
+- Using a physical device connected with USB or an emulator...
+- Make sure [the latest Play Store version](https://play.google.com/store/apps/details?id=org.mtransit.android) of the main app is installed.
+- Install the **release** build of the app with `./app_install_release.sh`
 - ... (WIP)
+## Play Store setup
 - Create new app on [Google Play Console](https://play.google.com/console/developers)
   - `Test and release`
     - `Setup`
@@ -91,11 +106,14 @@ git checkout -b mmathieum
             - Google Groups: `montransit-beta@googlegroups.com`
             - Feedback URL `https://groups.google.com/g/montransit-beta`
   - ... (WIP)
+  - Publish to Production
+# Post release tasks
 - Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA)
+<!--
 - Download the app from the Play Store (Alpha/Beta channel)
 - Using Play Store main app, create & upload new screenshots on Play Store (& git)
-- Publish to Production
-- Update main app discovery: [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json) & bump version [ModuleDbHelper.DB_VERSION](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/java/org/mtransit/android/provider/ModuleDbHelper.java#L33)
+-->
+- Update main app discovery: [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json) & bump version [ModuleDbHelper.DB_VERSION](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/java/org/mtransit/android/provider/ModuleDbHelper.java#L33) (will be in next release, nice to have)
 - Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
 
 -----
