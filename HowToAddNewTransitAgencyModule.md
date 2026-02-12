@@ -52,16 +52,24 @@ git checkout -b mmathieum
     <!-- - `production`: empty file presence indicating to automation that this module is available in Production channel -->
 - Add an `app-android` directory with the necessary files
   - `src/main/res/values/`
-    - `gtfs_rts_values.xml`: GTFS static settings
-    <!-- Not needed anymore
-    - `gtfs_rts_values_gen.xml`: GTFS static settings (generated) <- [so](https://github.com/mtransitapps/commons-android/pull/57)[on](https://github.com/mtransitapps/commons/pull/557) not required
-      - `gtfs_rts_agency_type`: route type integer from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
-    -->
-    - `gtfs_real_time_values.xml`: GTFS Real-Time settings
-    - `instagram_values.xml`: Instagram settings (not working at the moment)
-    - `rss_values.xml`: RSS settings
-    - `twitter_values.xml`: Twitter/X settings
-    - `youtube_values.xml`: YouTube settings
+    - route/direction/stop agencies:
+      - `gtfs_rts_values.xml`: GTFS static settings
+        - `gtfs_rts_db_version`: `integer` that will be automatically overwritten (`0`)
+        - `gtfs_rts_contact_us[_fr]`: `string` with the URL of the contact us web page
+        - `gtfs_rts_fares[_fr]`: `string` with the URL of the fares web page
+      <!-- Not needed anymore
+      - `gtfs_rts_values_gen.xml`: GTFS static settings (generated) <- [so](https://github.com/mtransitapps/commons-android/pull/57)[on](https://github.com/mtransitapps/commons/pull/557) not required
+        - `gtfs_rts_agency_type`: route type integer from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
+      -->
+      - `gtfs_real_time_values.xml`: GTFS Real-Time settings
+      - `next_bus_values.xml`: Next Bus settings
+    - bikes agencies:
+      - `bike_station_values.xml`: GBFS settings
+    - common:
+      - `instagram_values.xml`: Instagram news settings (not working at the moment)
+      - `rss_values.xml`: RSS news settings
+      - `twitter_values.xml`: Twitter/X news settings
+      - `youtube_values.xml`: YouTube news settings
 ## Initial pull request
 - Init repo with [code_setup.sh](https://github.com/mtransitapps/commons/blob/master/code_setup.sh) from [commons repo](https://github.com/mtransitapps/commons) in another directory (needed for CI workflows)
 ```
