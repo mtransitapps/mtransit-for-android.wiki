@@ -27,28 +27,29 @@ git checkout -b mmathieum
   - `agency_name`: all valid agency names from short to long <!-- TO BE OPTIONAL LATER -->
   - `cities`: static list of cities deserved by the agency <!-- TO BE GENERATED LATER -->
   - `input_url`: GTFS static url
+  - `input_url_next`: (optional) another GTFS static url for future schedule
   - `parent_agency_name`: (optional) all valid parent agency names from short to long
   - `parent_agency_color`: (optional) the parent agency color
   - `pkg`: package name for Google Play Store like `org.mtransit.android.ca_city_transit_agency_bus`
   - `source_url`: web page URL where the GTFS static feed is shared
   - `state`: (optional) state/territories/provinces names from short to long
   - `gtfs`:
-    - `agency.json`: JSON file containing agency settings
+    - `agency.json`: JSON file containing agency settings ([source](https://github.com/mtransitapps/parser/blob/master/src/main/java/org/mtransit/parser/config/gtfs/data/AgencyConfig.kt))
       - `target_route_type_id`: route type interger from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
       - `default_strings_cleaner_enabled`: default string cleaner enabled/disabled (based on language/country/field)
       - `default_color_enabled`: default color enabled/disabled for agency (based on routes colors)
       - `default_color`: default color if not extracted from routes colors
       - `default_color_comment`: description of the source of the default color
-    - `route.json`: JSON file containing route settings
+    - `route.json`: JSON file containing route settings ([source](https://github.com/mtransitapps/parser/blob/master/src/main/java/org/mtransit/parser/config/gtfs/data/RouteConfig.kt))
       - `default_route_id_enabled`: default route ID number generated from `routes.route_id` string
       - `use_route_short_name_for_route_id`: generate route ID number from `routes.route_short_name` instead of `routes.route_id`
       - `route_id_cleanup_regex`: regex to clean `route_id` so it's more stable accross schedule changes
       - `route_colors.[route_short_name,color]`: arraw of route color provided when missing
       - `direction_finder_enabled`: turn on direction string finder from `trips.trip_headsign`...
   - `store`:
-    - `alpha`: empty file presence indicating to automation that this module is available in alpha channel
-    - `beta-private`: empty file presence indicating to automation that this module is available in Beta (Private) channel
-    - `production`: empty file presence indicating to automation that this module is available in Production channel
+    - `alpha`: empty file presence indicating to automation that this module is available in `Alpha` channel
+    - `beta-private`: empty file presence indicating to automation that this module is available in `Beta (Private)` channel
+    <!-- - `production`: empty file presence indicating to automation that this module is available in Production channel -->
 - Add an `app-android` directory with the necessary files
   - `src/main/res/values/`
     - `gtfs_rts_values.xml`: GTFS static settings
@@ -61,7 +62,7 @@ git checkout -b mmathieum
     - `rss_values.xml`: RSS settings
     - `twitter_values.xml`: Twitter/X settings
     - `youtube_values.xml`: YouTube settings
-# Initial pull request
+## Initial pull request
 - Init repo with [code_setup.sh](https://github.com/mtransitapps/commons/blob/master/code_setup.sh) from [commons repo](https://github.com/mtransitapps/commons) in another directory (needed for CI workflows)
 ```
 ../other_directory/commons/code_setup.sh
@@ -83,32 +84,50 @@ git checkout -b mmathieum
 - trigger `MT sync code & data` workflow to sync latest code (+generate) & download & parse latest data <- this _should be_ done automatically when opening the PR
 -->
 <!-- TODO HERE NOW -->
-- After `MT sync code & data` workflow has run on PR, pull latest changes with `git pull`
-## App screenshots
-- Using a physical device connected with USB or an emulator...
-- Make sure [the latest Play Store version](https://play.google.com/store/apps/details?id=org.mtransit.android) of the main app is installed.
-- Install the **release** build of the app with `./app_install_release.sh`
-- ... (WIP)
+<!-- - After `MT sync code & data` workflow has run on PR, pull latest changes with `git pull` -->
 ## Play Store setup
-- Create new app on [Google Play Console](https://play.google.com/console/developers)
+- Create new app on [Play Store console](https://play.google.com/console/developers)
+- `Test and release`
+  - `Setup`
+    - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
+  - `Production`
+    - `Countries/regions`: target All countries/regions
+  - `Testing`
+    - `Closed testing`:
+      - `Alpha` > `Manage track`
+        - `Testers`:
+          - Email lists: `MonTransit Alpha` & `MonTransit Team`
+      - `Create track` with name `Beta (Private)`:
+        - `Testers`:
+          - Google Groups: `montransit-beta@googlegroups.com`
+          - Feedback URL `https://groups.google.com/g/montransit-beta`
+- Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA) to add the app
+- ... (WIP)
+
+## App screenshots
+<!-- Or can:
+- Use [app-signing-release-keys](https://github.com/mtransitapps/commons/blob/master/shared/app-android/app-signing-release-keys.properties):
+    - with manual values or with `MT_ENCRYPT_KEY` & [app-android/keys_setup.sh](https://github.com/mtransitapps/commons/blob/master/shared/app-android/keys_setup.sh)
+    - then `./app_install_release.sh`
+-->
+- Using a physical device connected with USB or an emulator.
+- Make sure [the latest Play Store version](https://play.google.com/store/apps/details?id=org.mtransit.android) of the main app is installed.
+- Install the **release** build of the app from the Play Store (Alpha/Beta channel)
+- ... (WIP)
+## Release
+- Check if the Play Store listing looks good
+- Publish in `Production` on the Play Store:
   - `Test and release`
-    - `Setup`
-      - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
-    - `Production`
-      - `Countries/regions`: target All countries/regions
-    - `Testing`
-      - `Closed testing`:
-        - `Alpha` > `Manage track`
-          - `Testers`:
-            - Email lists: `MonTransit Alpha` & `MonTransit Team`
-        - `Create track` with name `Beta (Private)`:
-          - `Testers`:
-            - Google Groups: `montransit-beta@googlegroups.com`
-            - Feedback URL `https://groups.google.com/g/montransit-beta`
-  - ... (WIP)
-  - Publish to Production
-# Post release tasks
-- Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA)
+    - `Latest releases and bundles`
+      - Select the `->` of the `Beta (Private)` track
+      - Click on `Promote release` -> `Production`
+      - Click on `Next` then `Save`
+      - Click on `Go to overview` to go to
+  - `Publishing overview`
+    - Click on `Send * change(s) for review`
+- Wait for the app to be released in Production and visible signed-out Play Store
+## Post release tasks
+- Add an empty `production` file in the `config/store` directory to enable automatic app updates in `Production` channel
 <!--
 - Download the app from the Play Store (Alpha/Beta channel)
 - Using Play Store main app, create & upload new screenshots on Play Store (& git)
@@ -116,5 +135,5 @@ git checkout -b mmathieum
 - Update main app discovery: [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json) & bump version [ModuleDbHelper.DB_VERSION](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/java/org/mtransit/android/provider/ModuleDbHelper.java#L33) (will be in next release, nice to have)
 - Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
 
------
+## Related
 - [Agencies data sources](AgenciesDataSources)
