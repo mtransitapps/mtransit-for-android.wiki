@@ -8,7 +8,7 @@ _Last update: February 2026_
 (ca-city-transit-agency-bus)
 <!-- TODO: template git repo -->
 - _(Alternative: use an existing module repo code as a template/starting point)_
-- [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/ca-city-transit-agency-bus-android` with default branch `master` (default for mtransitapps org) and a README or LICENSE to have 1 commit on the default branch or use `git commit --allow-empty -m "First commit" & git push` after cloning
+- [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/ca-city-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README or LICENSE to have 1 commit on the default branch or use `git commit --allow-empty -m "First commit" & git push` after cloning
 ```
 gh repo create mtransitapps/ca-city-transit-agency-bus-android --public --add-readme --license=apache-2.0
 ```
@@ -36,7 +36,7 @@ git checkout -b mmathieum
   - `state`: (optional) state/territories/provinces names from short to long
   - `gtfs`:
     - `agency.json`: JSON file containing agency settings ([source](https://github.com/mtransitapps/parser/blob/master/src/main/java/org/mtransit/parser/config/gtfs/data/AgencyConfig.kt))
-      - `target_route_type_id`: route type interger from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
+      - `target_route_type_id`: route type integer from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
       - `default_strings_cleaner_enabled`: default string cleaner enabled/disabled (based on language/country/field)
       - `default_color_enabled`: default color enabled/disabled for agency (based on routes colors)
       - `default_color`: default color if not extracted from routes colors
@@ -44,8 +44,8 @@ git checkout -b mmathieum
     - `route.json`: JSON file containing route settings ([source](https://github.com/mtransitapps/parser/blob/master/src/main/java/org/mtransit/parser/config/gtfs/data/RouteConfig.kt))
       - `default_route_id_enabled`: default route ID number generated from `routes.route_id` string
       - `use_route_short_name_for_route_id`: generate route ID number from `routes.route_short_name` instead of `routes.route_id`
-      - `route_id_cleanup_regex`: regex to clean `route_id` so it's more stable accross schedule changes
-      - `route_colors.[route_short_name,color]`: arraw of route color provided when missing
+      - `route_id_cleanup_regex`: regex to clean `route_id` so it's more stable across schedule changes
+      - `route_colors.[route_short_name,color]`: array of route color provided when missing
       - `direction_finder_enabled`: turn on direction string finder from `trips.trip_headsign`...
   - `store`:
     - `alpha`: empty file presence indicating to automation that this module is available in `Alpha` channel
