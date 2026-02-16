@@ -77,14 +77,14 @@ git checkout -b mmathieum
 ../other_directory/commons/code_setup.sh
 ```
 - verify generated files (git submodules...) and stage all current changes with `git add .`
-- (RDS agencies only) <- this _should be_ done automatically when opening the PR
-<!-- TODO: check this for next agency -->
+- (RDS agencies only) <- this _should be_ done automatically when opening the PR <!-- TODO: check this for next agency -->
   - download input data with `./download_only.sh`
   - prepare downloaded input data with `./prepare_only.sh`
   - parse current data with `./parse_current.sh`
   - parse next data with `./parse_next.sh`
   - verify and stage all new changes with with `git add .`
-- Create "setup" branch and push `git checkout -b setup && git push`
+- Create "setup" branch with `git checkout -b setup`
+- Commit and push staged changes with `git commit -m "Setup" && git push`
 - Open pull request for this branch with `gh pr create`
 <!--
 - ... (WIP)
