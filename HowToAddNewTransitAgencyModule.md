@@ -22,6 +22,7 @@ git clone git@github.com:mtransitapps/ca-city-transit-agency-bus-gradle.git
 git checkout -b mmathieum
 ```
 -->
+<!-- TODO: init repo values from GTFS/GBFS url -->
 ## Agency config setup
 - Add a `config` directory with the necessary files
   - `agency_name`: all valid agency names from short to long <!-- TO BE OPTIONAL LATER -->
@@ -53,7 +54,7 @@ git checkout -b mmathieum
 - Add an `app-android` directory with the necessary files
   - `src/main/res/values/`
     - route/direction/stop agencies:
-      - `gtfs_rts_values.xml`: GTFS static settings
+      - `gtfs_rts_values.xml`: GTFS static settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/gtfs_rts_values.xml))
         - `gtfs_rts_db_version`: `integer` that will be automatically overwritten (`0`)
         - `gtfs_rts_contact_us[_fr]`: `string` with the URL of the contact us web page
         - `gtfs_rts_fares[_fr]`: `string` with the URL of the fares web page
@@ -61,15 +62,15 @@ git checkout -b mmathieum
       - `gtfs_rts_values_gen.xml`: GTFS static settings (generated) <- [so](https://github.com/mtransitapps/commons-android/pull/57)[on](https://github.com/mtransitapps/commons/pull/557) not required
         - `gtfs_rts_agency_type`: route type integer from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
       -->
-      - `gtfs_real_time_values.xml`: GTFS Real-Time settings
-      - `next_bus_values.xml`: Next Bus settings
+      - `gtfs_real_time_values.xml`: GTFS Real-Time settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/gtfs_real_time_values.xml))
+      - `next_bus_values.xml`: Next Bus settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/next_bus_values.xml))
     - bikes agencies:
-      - `bike_station_values.xml`: GBFS settings
+      - `bike_station_values.xml`: GBFS settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/bike_station_values.xml))
     - common:
-      - `instagram_values.xml`: Instagram news settings (not working at the moment)
-      - `rss_values.xml`: RSS news settings
-      - `twitter_values.xml`: Twitter/X news settings
-      - `youtube_values.xml`: YouTube news settings
+      - `instagram_values.xml`: Instagram news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/instagram_values.xml)) (not working at the moment)
+      - `rss_values.xml`: RSS news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/rss_values.xml))
+      - `twitter_values.xml`: Twitter/X news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/twitter_values.xml))
+      - `youtube_values.xml`: YouTube news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/youtube_values.xml))
 ## Initial pull request
 - Init repo with [code_setup.sh](https://github.com/mtransitapps/commons/blob/master/code_setup.sh) from [commons repo](https://github.com/mtransitapps/commons) in another directory (needed for CI workflows)
 ```
