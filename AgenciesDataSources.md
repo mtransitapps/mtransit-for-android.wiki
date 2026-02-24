@@ -25,6 +25,7 @@ Transit agencies data to be added:
 - [ ] Société des traversiers du Québec🇨🇦 GTFS https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses
 - [ ] Ville de Trois-Rivières🇨🇦 GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf
 - [ ] Orillia Transit 🇨🇦 GTFS: http://metrolinx.tmix.se/gtfs/gtfs-orillia.zip [other](https://www.orillia.ca/en/city-hall/resources/Engineering/google_transit.zip)
+- [ ] Belleville Transit 🇨🇦 GTFS: https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip
 
 -----
 
