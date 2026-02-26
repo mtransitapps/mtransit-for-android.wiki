@@ -26,6 +26,7 @@ Transit agencies data to be added:
 - [ ] Ville de Trois-Rivières🇨🇦 GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf
 - [ ] Orillia Transit 🇨🇦 GTFS: http://metrolinx.tmix.se/gtfs/gtfs-orillia.zip [other](https://www.orillia.ca/en/city-hall/resources/Engineering/google_transit.zip)
 - [ ] Belleville Transit 🇨🇦 GTFS: https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip
+- [ ] Réseau interurbain liO Occitanie 🇫🇷 GTFS https://transport.data.gouv.fr/datasets/reseau-lio-occitanie
 
 -----
 
