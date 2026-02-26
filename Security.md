@@ -25,4 +25,4 @@ Especially because Antivirus apps on Android have no power to block potential ha
 Antivirus apps can just warm you after it's too late:  
 the potential harmful app is already installed and potentially running in the background.
 
-_Cette page est également disponible [en français](SecurityFr)._
+_Cette page est également disponible [en français](/SecurityFr)._

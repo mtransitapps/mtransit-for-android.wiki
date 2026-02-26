@@ -142,4 +142,4 @@
 
 The goal of the BETA program is to let you try new transit agencies before they're publicly released and to receive app updates a little bit before the public release.
 
-To learn more about the BETA program [here](BETA).
+To learn more about the BETA program [here](/BETA).

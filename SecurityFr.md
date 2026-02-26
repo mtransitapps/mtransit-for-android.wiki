@@ -21,4 +21,4 @@ Notamment parce que les applications Antivirus sur Android n'ont aucun pouvoir p
 Les applications Antivirus peuvent uniquement vous avertir après qu'il soit déjà trop tard :  
 l'app potentiellement dangereuse est déjà installée et potentiellement en cours d'exécution en arrière plan. 
 
-_This page is also available [in English](Security)._
+_This page is also available [in English](/Security)._
