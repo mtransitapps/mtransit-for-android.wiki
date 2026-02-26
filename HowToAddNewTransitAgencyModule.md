@@ -8,10 +8,16 @@ _Last update: February 2026_
 (ca-city-transit-agency-bus)
 <!-- TODO: template git repo -->
 - _(Alternative: use an existing module repo code as a template/starting point)_
-- [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/ca-city-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README or LICENSE to have 1 commit on the default branch or use `git commit --allow-empty -m "First commit" & git push` after cloning
+- [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/ca-city-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README or LICENSE to have 1 commit on the default branch or use `git commit --allow-empty -m "First commit" & git push` after cloning ([gh repo create](https://cli.github.com/manual/gh_repo_create))
 ```
 gh repo create mtransitapps/ca-city-transit-agency-bus-android --public --add-readme --license=apache-2.0
 ```
+<!-- TODO links to main wiki in repo wiki? -->
+<!-- AUTO: - Set repo description
+```
+gh repo edit --description "DSsdas" --homepage ""
+```
+-->
 - Checkout the repo project (https://github.com/mtransitapps/ca-city-transit-agency-bus-android)
 ```
 git clone git@github.com:mtransitapps/ca-city-transit-agency-bus-gradle.git
@@ -52,9 +58,11 @@ git checkout -b mmathieum
       - ...
     - _(only set values when different from default)_
     - _(to add comments to the JSON config related to a field: append `_comment` the field name like `field_name_comment` for comments about `field_name`)_
+  <!--
   - `store`:
     - `alpha`: empty file presence indicating to automation that this module is available in `Alpha` channel
     - `beta-private`: empty file presence indicating to automation that this module is available in `Beta (Private)` channel
+    -->
     <!-- - `production`: empty file presence indicating to automation that this module is available in Production channel -->
 - Add an `app-android` directory with the necessary files
   - `src/main/res/values/`
@@ -91,6 +99,10 @@ git checkout -b mmathieum
 - Create "setup" branch with `git checkout -b setup`
 - Commit and push staged changes with `git commit -m "Setup" && git push`
 - Open pull request for this branch with `gh pr create`
+- _(Create [app screenshots](/#app-screenshots) now locally? with **debug** build?)_
+- Once PR looks good, it can be merged.
+- Then mannualy trigger `mt-sync-code-data.yml` workflow to generate 1st GitHub release with an release APK asset
+<!-- - Add to DEV build status dashboard: https://github.com/mtransitapps/mtransitapps.github.io -->
 <!--
 - ... (WIP)
 -->
@@ -100,6 +112,7 @@ git checkout -b mmathieum
 <!-- TODO HERE NOW -->
 <!-- - After `MT sync code & data` workflow has run on PR, pull latest changes with `git pull` -->
 ## Play Store setup
+_(need Play Store console access)_
 - Create new app on [Play Store console](https://play.google.com/console/developers)
 - `Test and release`
   - `Setup`
@@ -115,10 +128,16 @@ git checkout -b mmathieum
         - `Testers`:
           - Google Groups: `montransit-beta@googlegroups.com`
           - Feedback URL `https://groups.google.com/g/montransit-beta`
-- Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA) to add the app
 - ... (WIP)
 
+## Alpha/Beta (private) release
+ -  Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA) to add the app
+ - Inside the `/config/store` directory, add: <!-- TODO: GH workflow -->
+   - `alpha`: empty file presence indicating to automation that this module is available in `Alpha` channel
+   - `beta-private`: empty file presence indicating to automation that this module is available in `Beta (Private)` channel
+
 ## App screenshots
+<!-- _(using the **debug** builds might work as well)_ -->
 <!-- Or can:
 - Use [app-signing-release-keys](https://github.com/mtransitapps/commons/blob/master/shared/app-android/app-signing-release-keys.properties):
     - with manual values or with `MT_ENCRYPT_KEY` & [app-android/keys_setup.sh](https://github.com/mtransitapps/commons/blob/master/shared/app-android/keys_setup.sh)
@@ -127,8 +146,20 @@ git checkout -b mmathieum
 - Using a physical device connected with USB or an emulator.
 - Make sure [the latest Play Store version](https://play.google.com/store/apps/details?id=org.mtransit.android) of the main app is installed.
 - Install the **release** build of the app from the Play Store (Alpha/Beta channel)
-- ... (WIP)
-## Release
+- Make screenshots for the default language (`en-US`): <!-- TODO create 1 script that creates all screenshots for all supported languages -->
+```
+./commons-android/pub/module-app-screenshot.sh en-US phone 1
+./commons-android/pub/module-app-screenshot.sh en-US phone 2
+./commons-android/pub/module-app-screenshot.sh en-US phone 3
+```
+- If the module supports french, make screenshots for the french language (`fr-FR`):
+```
+./commons-android/pub/module-app-screenshot.sh fr-FR phone 1
+./commons-android/pub/module-app-screenshot.sh fr-FR phone 2
+./commons-android/pub/module-app-screenshot.sh fr-FR phone 3
+```
+- Commit the app screenshots in `/app-android/src/main/play/listings/*/graphics/*-screenshots`
+## Production release
 - Check if the Play Store listing looks good
 - Publish in `Production` on the Play Store:
   - `Test and release`
@@ -140,14 +171,14 @@ git checkout -b mmathieum
   - `Publishing overview`
     - Click on `Send * change(s) for review`
 - Wait for the app to be released in Production and visible signed-out Play Store
-## Post release tasks
-- Add an empty `production` file in the `config/store` directory to enable automatic app updates in `Production` channel
-<!--
-- Download the app from the Play Store (Alpha/Beta channel)
-- Using Play Store main app, create & upload new screenshots on Play Store (& git)
--->
-- Update main app discovery: [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json) & bump version [ModuleDbHelper.DB_VERSION](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/java/org/mtransit/android/provider/ModuleDbHelper.java#L33) (will be in next release, nice to have)
+## Post production release tasks
+- Inside the `/config/store` directory, add: <!-- TODO: GH workflow -->
+  - an empty `production` file to enable automatic app updates in `Production` channel
+- Update main app discovery:
+  - add agency inside [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json)
+  - bump version [modules_values.xml [module_db_version]](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/values/modules_values.xml) <!-- TODO: GH workflow to bump db version when modules.json is updated -->
+  - _(will be in next release, nice to have)_
 - Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
 
 ## Related
-- [Agencies data sources](AgenciesDataSources)
+- [Agencies data sources](/AgenciesDataSources)
