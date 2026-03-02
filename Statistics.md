@@ -222,7 +222,8 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | Active Install | Total Installs | Average Rating | Total Ratings |
 |:--------- | --------------:| --------------:| --------------:| -------------:|
-| January   |  165,735       | 1,163,708      | 4.05           | 4,596         |
+| January   |  165,735       | 1,163,708      | 4.78*          | 4,596         |
+| February  |  165,886       | 1,169,373      | 4.62           | 4,654         |
 
 <!-- UPDATE HERE -->
 
@@ -449,6 +450,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | New Users | Users  | Sessions  | Screen Views |
 |:--------- | ---------:| ------:| ---------:| ------------:|
 | January   |     9,947 | 76,867 |   775,693 |  5,264,844   |
+| February  |     7,890 | 71,914 |   691,590 |  4,769,741   |
 
 <!-- UPDATE HERE -->
 
@@ -675,6 +677,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | Requests   | Impressions | Clicks  | RPM     |
 |:--------- | ----------:| -----------:| -------:| -------:|
 | January   | 3,620,861  | 2,892,295   |  9,299  | CA$1.28 |
+| February  | 3,259,078  | 2,601,189   |  8,717  | CA$1.43 |
 
 <!-- UPDATE HERE -->
 
@@ -796,6 +799,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | Requests   | Impressions | Clicks  | RPM       |
 |:--------- | ----------:| -----------:| -------:| ---------:|
 | January   |    29,654  |        38   |     7   | CA$170.58 |
+| Februar   |    25,033  |        29   |    11   | CA$179.40 |
 
 <!-- UPDATE HERE -->
 
@@ -1011,7 +1015,8 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | Requests | Impressions | Clicks | RPM     |
 |:--------- | --------:| -----------:| ------:| -------:|
-| January   | 305,090  |   275,100   | 1,078  | US$0.75*|
+| January   | 305,090  |   275,100   | 1,078  | US$0.75 |
+| February  | 275,309  |   247,848   | 1,035  | US$0.95 |
 
 <!-- UPDATE HERE -->
 
