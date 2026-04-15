@@ -131,7 +131,8 @@ _(need Play Store console access)_
 - ... (WIP)
 
 ## Alpha/Beta (private) release
- -  Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA) to add the app
+ - Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA) to add the app
+ - Update [.github/ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md)
  - Inside the `/config/store` directory, add: <!-- TODO: GH workflow -->
    - `alpha`: empty file presence indicating to automation that this module is available in `Alpha` channel
    - `beta-private`: empty file presence indicating to automation that this module is available in `Beta (Private)` channel
