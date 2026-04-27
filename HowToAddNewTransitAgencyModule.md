@@ -119,19 +119,44 @@ git checkout -b mmathieum
 _(need Play Store console access)_
 - Create new app on [Play Store console](https://play.google.com/console/developers)
 - `Test and release`
-  - `Setup`
-    - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
+  - `App integrity`
+    - `Play app signing` > `Settings` (available later?)
+      - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
+- `Grow users`
+  - `Store presence` > `Store listings`
+   - `Create default store listing`: use texts & images from `/app-android/src/main/play/listings/`, then `Save.
+- `Monitor and improve`
+  - `Policy and programs` > `App content`
+   - `Ads` > `No, my app does not contain ads`
+   - `App access` > `All functionality in my app is available without any access restrictions`
+   - `Content ratings`
+     - `Email address`, `All Other App Types`, ☑️ `I agree... IARC`
+     - `No` for all questions.
+   - `Financial features` > `My app doesn't provide any financial features`
+   - `Health apps` > `My app does not have any health features`
+   - `Target audience and content` > `18 and over`
+   - `Privacy Policy` > `https://mtransitapps.github.io/privacy`
+- `Test and release`
   - `Production`
     - `Countries/regions`: target All countries/regions
   - `Testing`
     - `Closed testing`:
-      - `Alpha` > `Manage track`
-        - `Testers`:
-          - Email lists: `MonTransit Alpha` & `MonTransit Team`
       - `Create track` with name `Beta (Private)`:
         - `Testers`:
           - Google Groups: `montransit-beta@googlegroups.com`
           - Feedback URL `https://groups.google.com/g/montransit-beta`
+      - `Alpha` > `Manage track`
+        - `Testers`:
+          - Email lists: `MonTransit Alpha` & `MonTransit Team`
+        - `Create new release`
+          - **IMPORTANT** > `Change signing key` > Confirm:
+            - `Use the same key as another app in this developer account` > select any app
+          - Make an App bundle with `./gradlew :app-android:bundleRelease` and _Upload_ it.
+          - `Release name` should auto-fill (like: `YY.MM.DDr0000`)
+          - `Release notes` should come from `/app-android/src/main/play/release-notes/*/default.txt`
+          - `NEXT`
+
+     - 
 - ... (WIP)
 
 ## Alpha/Beta (private) release
