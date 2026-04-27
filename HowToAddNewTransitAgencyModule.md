@@ -30,7 +30,7 @@ git checkout -b mmathieum
 -->
 <!-- TODO: init repo values from GTFS/GBFS url -->
 ## Agency config setup
-- Add a `config` directory with the necessary files
+- in `/config` directory:
   - `agency_name`: all valid agency names from short to long <!-- TO BE OPTIONAL LATER -->
   - `cities`: static list of cities deserved by the agency <!-- TO BE GENERATED LATER -->
   - `input_url`: GTFS static url
@@ -52,13 +52,13 @@ git checkout -b mmathieum
       -->
       - ...
     - `route.json`: JSON file containing route settings ([source](https://github.com/mtransitapps/parser/blob/master/src/main/java/org/mtransit/parser/config/gtfs/data/RouteConfig.kt))
-       <!-- optional
+      <!-- optional
       - `default_route_id_enabled`: (recommanded) default route ID number generated from `routes.route_id` string
       - `use_route_short_name_for_route_id`: (recommanded) generate route ID number from `routes.route_short_name` instead of `routes.route_id`
       - `[route/trip/stop]_id_cleanup_regex`: (recommended) regex to clean `[route/trip/stop]_id` so it's more stable across schedule changes
       - `[route/trip/stop]_id_clean_merged`: (recommended) remove `_merged_*` from `[route/trip/stop]_id`
       - `direction_finder_enabled`: (recommended) turn on direction string finder from `trips.trip_headsign`
-     -->
+      -->
       - ...
     - _(only set values when different from default)_
     - _(to add comments to the JSON config related to a field: append `_comment` the field name like `field_name_comment` for comments about `field_name`)_
@@ -68,7 +68,7 @@ git checkout -b mmathieum
     - `beta-private`: empty file presence indicating to automation that this module is available in `Beta (Private)` channel
     -->
     <!-- - `production`: empty file presence indicating to automation that this module is available in Production channel -->
-- Add an `app-android` directory with the necessary files
+- in `/app-android` directory:
   - `src/main/res/values/`
     - route/direction/stop agencies:
       - `gtfs_rts_values.xml`: GTFS static settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/gtfs_rts_values.xml))
@@ -105,7 +105,7 @@ git checkout -b mmathieum
 - Open pull request for this branch with `gh pr create`
 - _(Create [app screenshots](/#app-screenshots) now locally? with **debug** build?)_
 - Once PR looks good, it can be merged.
-- Then mannualy trigger `mt-sync-code-data.yml` workflow to generate 1st GitHub release with an release APK asset
+- Then manually trigger `mt-sync-code-data.yml` workflow to generate 1st GitHub release with an release APK asset
 <!-- - Add to DEV build status dashboard: https://github.com/mtransitapps/mtransitapps.github.io -->
 <!--
 - ... (WIP)
