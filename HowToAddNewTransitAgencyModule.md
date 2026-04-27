@@ -43,18 +43,22 @@ git checkout -b mmathieum
   - `gtfs`: 
     - `agency.json`: JSON file containing agency settings ([source](https://github.com/mtransitapps/parser/blob/master/src/main/java/org/mtransit/parser/config/gtfs/data/AgencyConfig.kt))
       - `target_route_type_id`: (required) route type integer from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
-       - `default_color`: (required) default color if not extracted from routes colors
+      - `default_color`: (required) default color if not extracted from routes colors
+      <!-- optional
       - `default_strings_cleaner_enabled`: (recommended) default string cleaner enabled/disabled (based on language/country/field)
       - `default_color_enabled`: (recommended) default color enabled/disabled for agency (based on routes colors)
       - `service_id_cleanup_regex`: (recommended) regex to clean `service_id` so it's more stable across schedule changes
       - `service_id_clean_merged`: (recommended) remove `_merged_*` from `service_id`
+      -->
       - ...
     - `route.json`: JSON file containing route settings ([source](https://github.com/mtransitapps/parser/blob/master/src/main/java/org/mtransit/parser/config/gtfs/data/RouteConfig.kt))
+       <!-- optional
       - `default_route_id_enabled`: (recommanded) default route ID number generated from `routes.route_id` string
       - `use_route_short_name_for_route_id`: (recommanded) generate route ID number from `routes.route_short_name` instead of `routes.route_id`
       - `[route/trip/stop]_id_cleanup_regex`: (recommended) regex to clean `[route/trip/stop]_id` so it's more stable across schedule changes
       - `[route/trip/stop]_id_clean_merged`: (recommended) remove `_merged_*` from `[route/trip/stop]_id`
       - `direction_finder_enabled`: (recommended) turn on direction string finder from `trips.trip_headsign`
+     -->
       - ...
     - _(only set values when different from default)_
     - _(to add comments to the JSON config related to a field: append `_comment` the field name like `field_name_comment` for comments about `field_name`)_
