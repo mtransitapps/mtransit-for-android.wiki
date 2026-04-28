@@ -18,14 +18,14 @@ gh repo create mtransitapps/ca-city-transit-agency-bus-android --public --add-re
 gh repo edit --description "DSsdas" --homepage ""
 ```
 -->
-- Checkout the repo project (https://github.com/mtransitapps/ca-city-transit-agency-bus-android)
+- Clone the repo project (https://github.com/mtransitapps/ca-city-transit-agency-bus-android)
 ```
 git clone git@github.com:mtransitapps/ca-city-transit-agency-bus.git
 ```
 <!--
 - Create `mmathieum` branch (TO BE DEPRECATED LATER)
 ```
-git checkout -b mmathieum
+git switch -C mmathieum
 ```
 -->
 <!-- TODO: init repo values from GTFS/GBFS url -->
@@ -100,7 +100,7 @@ git checkout -b mmathieum
   - parse current data with `./parse_current.sh`
   - parse next data with `./parse_next.sh`
   - verify and stage all new changes with with `git add .`
-- Create "setup" branch with `git checkout -b setup`
+- Create "setup" branch with `git switch -C setup`
 - Commit and push staged changes with `git commit -m "Setup" && git push`
 - Open pull request for this branch with `gh pr create`
 - _(Create [app screenshots](/#app-screenshots) now locally? with **debug** build?)_
