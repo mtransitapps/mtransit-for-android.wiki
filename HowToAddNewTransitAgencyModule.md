@@ -20,7 +20,7 @@ gh repo edit --description "DSsdas" --homepage ""
 -->
 - Checkout the repo project (https://github.com/mtransitapps/ca-city-transit-agency-bus-android)
 ```
-git clone git@github.com:mtransitapps/ca-city-transit-agency-bus-gradle.git
+git clone git@github.com:mtransitapps/ca-city-transit-agency-bus.git
 ```
 <!--
 - Create `mmathieum` branch (TO BE DEPRECATED LATER)
