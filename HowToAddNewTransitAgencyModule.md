@@ -1,6 +1,6 @@
 # How to add new transit agency module (WIP)
 
-_Last update: February 2026_
+_Last update: April 2026_
 
 ## Git repository setup
 - Pick project directory ID: 
@@ -176,16 +176,20 @@ _(need Play Store console access)_
    - `beta-private`: empty file presence indicating to automation that this module is available in `Beta (Private)` channel
 
 ## App screenshots
+
+Use `mt-record-screenshots.yml` workflow ([original](https://github.com/mtransitapps/commons/blob/master/shared-overwrite/.github/workflows/mt-record-screenshots.yml))
+
 <!-- _(using the **debug** builds might work as well)_ -->
 <!-- Or can:
 - Use [app-signing-release-keys](https://github.com/mtransitapps/commons/blob/master/shared/app-android/app-signing-release-keys.properties):
     - with manual values or with `MT_ENCRYPT_KEY` & [app-android/keys_setup.sh](https://github.com/mtransitapps/commons/blob/master/shared/app-android/keys_setup.sh)
     - then `./app_install_release.sh`
 -->
+<-- 
 - Using a physical device connected with USB or an emulator.
 - Make sure [the latest Play Store version](https://play.google.com/store/apps/details?id=org.mtransit.android) of the main app is installed.
 - Install the **release** build of the app from the Play Store (Alpha/Beta channel)
-- Make screenshots for the default language (`en-US`): <!-- TODO create 1 script that creates all screenshots for all supported languages -->
+- Make screenshots for the default language (`en-US`):
 ```
 ./commons-android/pub/module-app-screenshot.sh en-US phone 1
 ./commons-android/pub/module-app-screenshot.sh en-US phone 2
@@ -198,6 +202,9 @@ _(need Play Store console access)_
 ./commons-android/pub/module-app-screenshot.sh fr-FR phone 3
 ```
 - Commit the app screenshots in `/app-android/src/main/play/listings/*/graphics/*-screenshots`
+
+-->
+
 ## Production release
 - Check if the Play Store listing looks good
 - Publish in `Production` on the Play Store:
