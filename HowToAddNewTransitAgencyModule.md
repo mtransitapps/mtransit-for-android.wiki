@@ -105,8 +105,9 @@ git checkout -b mmathieum
 - Open pull request for this branch with `gh pr create`
 - _(Create [app screenshots](/#app-screenshots) now locally? with **debug** build?)_
 - Once PR looks good, it can be merged.
-- Then manually trigger `mt-sync-code-data.yml` workflow to generate 1st GitHub release with an release APK asset
-<!-- - Add to DEV build status dashboard: https://github.com/mtransitapps/mtransitapps.github.io -->
+- (?) Then manually trigger `mt-sync-code-data.yml` workflow to generate 1st GitHub release with an release APK asset
+- Add to **DEV build status** dashboard `dev/build-status/index.html` in [mtransitapps.github.io](https://github.com/mtransitapps/mtransitapps.github.io)
+- Update [ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md)
 <!--
 - ... (WIP)
 -->
@@ -118,19 +119,16 @@ git checkout -b mmathieum
 ## Play Store setup
 _(need Play Store console access)_
 - Create new app on [Play Store console](https://play.google.com/console/developers)
-- `Test and release`
-  - `App integrity`
-    - `Play app signing` > `Settings` (available later?)
-      - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
-- `Grow users`
-  - `Store presence`
-    - `Store listings`
-      - `Create default store listing`: use texts & images from `/app-android/src/main/play/listings/`
-    - `Store settings`
-      - `Category`: `Maps & Navigation`
-      - `Tags`: `Bus`(?), `Maps & navigation`, `Public transport`, `Train`(?), `Travel & local`
-      - `Email address`: from `/app-android/src/main/play/contact-email.txt`
-      - `Website`: from `/app-android/src/main/play/contact-website.txt` 
+- `Test and release` > `App integrity` > `Play app signing` > `Settings` (available later?)
+  - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
+- `Grow users` > `Store presence`
+  - `Store listings`
+    - `Create default store listing`: use texts & images from `/app-android/src/main/play/listings/`
+  - `Store settings`
+    - `Category`: `Maps & Navigation`
+    - `Tags`: `Bus`(?), `Maps & navigation`, `Public transport`, `Train`(?), `Travel & local`
+    - `Email address`: from `/app-android/src/main/play/contact-email.txt`
+    - `Website`: from `/app-android/src/main/play/contact-website.txt` 
 - `Monitor and improve`
   - `Policy and programs` > `App content`
    - `Advertising ID` > 🔘 `No`
@@ -138,7 +136,7 @@ _(need Play Store console access)_
    - `App access` > 🔘 `All functionality in my app is available without any access restrictions`
    - `Content ratings`
      - `Email address`, `All Other App Types`, ☑️ `I agree... IARC`
-     - `No` for all questions.
+     - 🔘 `No` for all questions.
    - `Data safety`
      - `Data collection and security` > 🔘 `No`
    - `Financial features` > 🔘 `My app doesn't provide any financial features`
@@ -149,29 +147,38 @@ _(need Play Store console access)_
 - `Test and release`
   - `Production`
     - `Countries/regions`: target All countries/regions
-  - `Testing`
-    - `Closed testing`:
-      - `Create track` with name `Beta (Private)`:
-        - `Testers`:
-          - Google Groups: `montransit-beta@googlegroups.com`
-          - Feedback URL `https://groups.google.com/g/montransit-beta`
-      - `Alpha` > `Manage track`
-        - `Testers`:
-          - Email lists: `MonTransit Alpha` & `MonTransit Team`
-        - `Create new release`
-          - **IMPORTANT** > `Change signing key` > Confirm:
-            - `Use the same key as another app in this developer account` > select any app
-          - Make an App bundle with `./gradlew :app-android:bundleRelease` and _Upload_ it.
-          - `Release name` should auto-fill (like: `YY.MM.DDr0000`)
-          - `Release notes` should come from `/app-android/src/main/play/release-notes/*/default.txt`
-          - `NEXT` > `Save`
+  - `Testing` > `Closed testing`:
+    - `Create track` with name `Beta (Private)`:
+      - `Testers`:
+        - Google Groups: `montransit-beta@googlegroups.com`
+        - Feedback URL `https://groups.google.com/g/montransit-beta`
+    - `Alpha` > `Manage track`
+      - `Testers`:
+        - Email lists: `MonTransit Alpha` & `MonTransit Team`
+      - `Create new release`
+        - **IMPORTANT** > `Change signing key` > Confirm:
+          - `Use the same key as another app in this developer account` > select any app
+        - Make an App bundle with `./gradlew :app-android:bundleRelease` and _Upload_ it.
+        - `Release name` should auto-fill (like: `YY.MM.DDr0000`)
+        - `Release notes` should come from `/app-android/src/main/play/release-notes/*/default.txt`
+        - `NEXT` > `Save`
 - `Publishing overview`
-  - `Sent X changes for review` > **WAIT** 🔄 
+  - `Sent X changes for review`
+  
+**WAIT** 🔄 until `Alpha` channel is published.
+
+- `Test and release` > `Latest releases and bundles`
+  - Select the `Alpha` track
+  - Click on `Promote release` > `Closed testing` > `Beta (Private)`
+  - Click on `Next` then `Save`
+- `Publishing overview`
+  - `Sent X changes for review`
+
+**WAIT** 🔄 until `Beta (Private)` channel is published.
 
 ## Alpha/Beta (private) release
  - Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA) to add the app
- - Update [.github/ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md)
- - Inside the `/config/store` directory, add: <!-- TODO: GH workflow -->
+ - In `/config/store` directory, add: <!-- TODO: GH workflow -->
    - `alpha`: empty file presence indicating to automation that this module is available in `Alpha` channel
    - `beta-private`: empty file presence indicating to automation that this module is available in `Beta (Private)` channel
 
@@ -207,17 +214,17 @@ Use `mt-record-screenshots.yml` workflow ([original](https://github.com/mtransit
 ## Production release
 - Check if the Play Store listing looks good
 - Publish in `Production` on the Play Store:
-  - `Test and release`
-    - `Latest releases and bundles`
-      - Select the `->` of the `Beta (Private)` track
-      - Click on `Promote release` -> `Production`
-      - Click on `Next` then `Save`
-      - Click on `Go to overview` to go to
-  - `Publishing overview`
-    - Click on `Send * change(s) for review`
-- Wait for the app to be released in Production and visible signed-out Play Store
+- `Test and release` > `Latest releases and bundles`
+  - Select the `Beta (Private)` track
+  - Click on `Promote release` -> `Production`
+  - Click on `Next` then `Save`
+- `Publishing overview`
+  - `Sent X changes for review`
+
+**WAIT** 🔄 until `Production` channel is published.
+
 ## Post production release tasks
-- Inside the `/config/store` directory, add: <!-- TODO: GH workflow -->
+- In `/config/store` directory, add: <!-- TODO: GH workflow -->
   - an empty `production` file to enable automatic app updates in `Production` channel
 - Update main app discovery:
   - add agency inside [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json)
