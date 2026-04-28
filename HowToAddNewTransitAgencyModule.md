@@ -123,18 +123,28 @@ _(need Play Store console access)_
     - `Play app signing` > `Settings` (available later?)
       - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
 - `Grow users`
-  - `Store presence` > `Store listings`
-   - `Create default store listing`: use texts & images from `/app-android/src/main/play/listings/`, then `Save.
+  - `Store presence`
+    - `Store listings`
+      - `Create default store listing`: use texts & images from `/app-android/src/main/play/listings/`
+    - `Store settings`
+      - `Category`: `Maps & Navigation`
+      - `Tags`: `Bus`(?), `Maps & navigation`, `Public transport`, `Train`(?), `Travel & local`
+      - `Email address`: from `/app-android/src/main/play/contact-email.txt`
+      - `Website`: from `/app-android/src/main/play/contact-website.txt` 
 - `Monitor and improve`
   - `Policy and programs` > `App content`
-   - `Ads` > `No, my app does not contain ads`
-   - `App access` > `All functionality in my app is available without any access restrictions`
+   - `Advertising ID` > 🔘 `No`
+   - `Ads` > 🔘 `No, my app does not contain ads`
+   - `App access` > 🔘 `All functionality in my app is available without any access restrictions`
    - `Content ratings`
      - `Email address`, `All Other App Types`, ☑️ `I agree... IARC`
      - `No` for all questions.
-   - `Financial features` > `My app doesn't provide any financial features`
-   - `Health apps` > `My app does not have any health features`
-   - `Target audience and content` > `18 and over`
+   - `Data safety`
+     - `Data collection and security` > 🔘 `No`
+   - `Financial features` > 🔘 `My app doesn't provide any financial features`
+   - `Government apps`-> 🔘 `No`
+   - `Health apps` > 🔘 `My app does not have any health features`
+   - `Target audience and content` > ☑️ `18 and over`
    - `Privacy Policy` > `https://mtransitapps.github.io/privacy`
 - `Test and release`
   - `Production`
@@ -154,10 +164,9 @@ _(need Play Store console access)_
           - Make an App bundle with `./gradlew :app-android:bundleRelease` and _Upload_ it.
           - `Release name` should auto-fill (like: `YY.MM.DDr0000`)
           - `Release notes` should come from `/app-android/src/main/play/release-notes/*/default.txt`
-          - `NEXT`
-
-     - 
-- ... (WIP)
+          - `NEXT` > `Save`
+- `Publishing overview`
+  - `Sent X changes for review` > **WAIT** 🔄 
 
 ## Alpha/Beta (private) release
  - Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA) to add the app
