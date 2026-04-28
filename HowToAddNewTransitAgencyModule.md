@@ -185,7 +185,7 @@ Use `mt-record-screenshots.yml` workflow ([original](https://github.com/mtransit
     - with manual values or with `MT_ENCRYPT_KEY` & [app-android/keys_setup.sh](https://github.com/mtransitapps/commons/blob/master/shared/app-android/keys_setup.sh)
     - then `./app_install_release.sh`
 -->
-<-- 
+<!--
 - Using a physical device connected with USB or an emulator.
 - Make sure [the latest Play Store version](https://play.google.com/store/apps/details?id=org.mtransit.android) of the main app is installed.
 - Install the **release** build of the app from the Play Store (Alpha/Beta channel)
@@ -202,7 +202,6 @@ Use `mt-record-screenshots.yml` workflow ([original](https://github.com/mtransit
 ./commons-android/pub/module-app-screenshot.sh fr-FR phone 3
 ```
 - Commit the app screenshots in `/app-android/src/main/play/listings/*/graphics/*-screenshots`
-
 -->
 
 ## Production release
