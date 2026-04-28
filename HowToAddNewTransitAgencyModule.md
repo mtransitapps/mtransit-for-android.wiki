@@ -233,4 +233,4 @@ Use `mt-record-screenshots.yml` workflow ([original](https://github.com/mtransit
 - Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
 
 ## Related
-- [Agencies data sources](/AgenciesDataSources)
+- [Agencies data sources](AgenciesDataSources)
