@@ -17,7 +17,7 @@
 - TTC 🇨🇦 GTFS-RT: https://gtfsrt.ttc.ca/
 - TransLink 🇨🇦: https://www.translink.ca/developer
 - OCTranspo 🇨🇦 GTFS-RT: https://nextrip-public-api.developer.azure-api.net/
-- BC Transit 🇨🇦 GTFS & RT: https://www.bctransit.com/open-data/
+- BC Transit 🇨🇦 GTFS & RT: https://www.bctransit.com/open-data/ (⚠️ many agencies are grouped together!)
 
 -----
 
