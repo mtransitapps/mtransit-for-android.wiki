@@ -53,8 +53,8 @@ git switch -C mmathieum
       - ...
     - `route.json`: JSON file containing route settings ([source](https://github.com/mtransitapps/parser/blob/master/src/main/java/org/mtransit/parser/config/gtfs/data/RouteConfig.kt))
       <!-- optional
-      - `default_route_id_enabled`: (recommanded) default route ID number generated from `routes.route_id` string
-      - `use_route_short_name_for_route_id`: (recommanded) generate route ID number from `routes.route_short_name` instead of `routes.route_id`
+      - `default_route_id_enabled`: (recommended) default route ID number generated from `routes.route_id` string
+      - `use_route_short_name_for_route_id`: (recommended) generate route ID number from `routes.route_short_name` instead of `routes.route_id`
       - `[route/trip/stop]_id_cleanup_regex`: (recommended) regex to clean `[route/trip/stop]_id` so it's more stable across schedule changes
       - `[route/trip/stop]_id_clean_merged`: (recommended) remove `_merged_*` from `[route/trip/stop]_id`
       - `direction_finder_enabled`: (recommended) turn on direction string finder from `trips.trip_headsign`
@@ -158,7 +158,9 @@ _(need Play Store console access)_
       - `Create new release`
         - **IMPORTANT** > `Change signing key` > Confirm:
           - `Use the same key as another app in this developer account` > select any app
-        - Make an App bundle with `./gradlew :app-android:bundleRelease` and _Upload_ it.
+        - Make an App bundle with (and _Upload_ it.): 
+          - `./gradlew :app-android:bundleRelease`
+          - `gh workflow run mt-release.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true -f skipPublishRelease=true`
         - `Release name` should auto-fill (like: `YY.MM.DDr0000`)
         - `Release notes` should come from `/app-android/src/main/play/release-notes/*/default.txt`
         - `NEXT` > `Save`
