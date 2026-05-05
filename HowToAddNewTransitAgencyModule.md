@@ -119,8 +119,10 @@ git switch -C mmathieum
 ## Play Store setup
 _(need Play Store console access)_
 - Create new app on [Play Store console](https://play.google.com/console/developers)
+<!--
 - `Test and release` > `App integrity` > `Play app signing` > `Settings` (available later?)
   - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
+-->
 - `Grow users` > `Store presence`
   - `Store listings`
     - `Create default store listing`: use texts & images from `/app-android/src/main/play/listings/`
