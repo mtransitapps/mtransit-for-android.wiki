@@ -133,19 +133,19 @@ _(need Play Store console access)_
     - `Website`: from `/app-android/src/main/play/contact-website.txt` 
 - `Monitor and improve`
   - `Policy and programs` > `App content`
-   - `Advertising ID` > 🔘 `No`
-   - `Ads` > 🔘 `No, my app does not contain ads`
-   - `App access` > 🔘 `All functionality in my app is available without any access restrictions`
-   - `Content ratings`
-     - `Email address`, `All Other App Types`, ☑️ `I agree... IARC`
-     - 🔘 `No` for all questions.
-   - `Data safety`
-     - `Data collection and security` > 🔘 `No`
-   - `Financial features` > 🔘 `My app doesn't provide any financial features`
-   - `Government apps`-> 🔘 `No`
-   - `Health apps` > 🔘 `My app does not have any health features`
-   - `Target audience and content` > ☑️ `18 and over`
-   - `Privacy Policy` > `https://mtransitapps.github.io/privacy`
+    - `Advertising ID` > 🔘 `No`
+    - `Ads` > 🔘 `No, my app does not contain ads`
+    - `App access` > 🔘 `All functionality in my app is available without any access restrictions`
+    - `Content ratings`
+      - `Email address`, `All Other App Types`, ☑️ `I agree... IARC`
+      - 🔘 `No` for all questions.
+    - `Data safety`
+      - `Data collection and security` > 🔘 `No`
+    - `Financial features` > 🔘 `My app doesn't provide any financial features`
+    - `Government apps`-> 🔘 `No`
+    - `Health apps` > 🔘 `My app does not have any health features`
+    - `Target audience and content` > ☑️ `18 and over`
+    - `Privacy Policy` > `https://mtransitapps.github.io/privacy`
 - `Test and release`
   - `Production`
     - `Countries/regions`: target All countries/regions
