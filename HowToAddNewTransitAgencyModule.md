@@ -150,7 +150,10 @@ _(need Play Store console access)_
   - `Production`
     - `Countries/regions`: target All countries/regions
   - `Testing` > `Closed testing`:
-    - `Create track` with name `Beta (Private)`:
+    - `Create track` with name:
+      ```
+      Beta (Private)
+      ```
       - `Testers`:
         - Google Groups: `montransit-beta@googlegroups.com`
         - Feedback URL `https://groups.google.com/g/montransit-beta`
