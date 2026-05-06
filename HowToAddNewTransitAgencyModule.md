@@ -106,7 +106,7 @@ git switch -C mmathieum
 - _(Create [app screenshots](/#app-screenshots) now locally? with **debug** build?)_
 - Once PR looks good, it can be merged.
 - (?) Then manually trigger `mt-sync-code-data.yml` workflow to generate 1st GitHub release with an release APK asset
-- Add to **DEV build status** dashboard `dev/build-status/index.html` in [mtransitapps.github.io](https://github.com/mtransitapps/mtransitapps.github.io)
+- Add to **DEV build status** dashboard [dev/build-status/index.html](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/dev/build-status/index.html) in [mtransitapps.github.io](https://github.com/mtransitapps/mtransitapps.github.io)
 - Update [ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md)
 <!--
 - ... (WIP)
