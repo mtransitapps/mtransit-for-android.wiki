@@ -155,11 +155,17 @@ _(need Play Store console access)_
       Beta (Private)
       ```
       - `Testers`:
-        - Google Groups: `montransit-beta@googlegroups.com`
-        - Feedback URL `https://groups.google.com/g/montransit-beta`
+        - 🔘 Google Groups:
+          ```
+          montransit-beta@googlegroups.com
+          ```
+        - Feedback URL:
+          ```
+          https://groups.google.com/g/montransit-beta
+          ```
     - `Alpha` > `Manage track`
       - `Testers`:
-        - Email lists: `MonTransit Alpha` & `MonTransit Team`
+        - 🔘 Email lists: ☑️`MonTransit Alpha` & ☑️`MonTransit Team`
       - `Create new release`
         - **IMPORTANT** > `Change signing key` > Confirm:
           - `Use the same key as another app in this developer account` > select any app
