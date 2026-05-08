@@ -145,7 +145,10 @@ _(need Play Store console access)_
     - `Government apps`-> 🔘 `No`
     - `Health apps` > 🔘 `My app does not have any health features`
     - `Target audience and content` > ☑️ `18 and over`
-    - `Privacy Policy` > `https://mtransitapps.github.io/privacy`
+    - `Privacy Policy`:
+      ```
+      https://mtransitapps.github.io/privacy
+      ```
 - `Test and release`
   - `Production`
     - `Countries/regions`: target All countries/regions
