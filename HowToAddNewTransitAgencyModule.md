@@ -245,5 +245,20 @@ Use `mt-record-screenshots.yml` workflow ([original](https://github.com/mtransit
   - _(will be in next release, nice to have)_
 - Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
 
+## Template
+
+```
+- [ ] Update [mtransitapps.github.io/dev/build-status](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/dev/build-status/index.html)
+- [ ] Update [ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md)
+- [ ] Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA)
+- [ ] Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
+- [ ] [Generate screenshots](../actions/workflows/mt-record-screenshots.yml) during service hours
+- [ ] [Publish to store](https://play.google.com/console/) channels:
+  - [ ] `Alpha`
+  - [ ] `Beta (private)`
+  - [ ] `Production`
+- [ ] Update recommended [modules](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json) & [version](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/values/modules_values.xml)
+```
+
 ## Related
 - [Agencies data sources](AgenciesDataSources)
