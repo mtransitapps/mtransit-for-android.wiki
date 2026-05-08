@@ -250,19 +250,24 @@ Use `mt-record-screenshots.yml` workflow ([original](https://github.com/mtransit
   - _(will be in next release, nice to have)_
 - Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
 
-## Template
+## `Setup` issue template
 
 ```
-- [ ] Update [mtransitapps.github.io/dev/build-status](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/dev/build-status/index.html)
-- [ ] Update [ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md)
-- [ ] Update [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA)
-- [ ] Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
-- [ ] [Generate screenshots](../actions/workflows/mt-record-screenshots.yml) during service hours
-- [ ] [Publish to store](https://play.google.com/console/) channels:
-  - [ ] `Alpha`
-  - [ ] `Beta (private)`
-  - [ ] `Production`
-- [ ] Update recommended [modules](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json) & [version](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/values/modules_values.xml)
+- [ ] Created initial `Setup` PR with agency module configuration [ℹ️](https://github.com/mtransitapps/mtransit-for-android/wiki/HowToAddNewTransitAgencyModule#agency-config-setup)
+- [ ] [Generated release AAB](../actions/workflows/mt-release.yml)
+- [ ] [Created store initial setup](https://play.google.com/console/) [ℹ️](https://github.com/mtransitapps/mtransit-for-android/wiki/HowToAddNewTransitAgencyModule#play-store-setup)
+- [ ] Updated [mtransitapps.github.io/dev/build-status](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/dev/build-status/index.html)
+- [ ] Updated [ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md)
+- [ ] [Published to store `Alpha` channel](https://play.google.com/console/)
+- [ ] [Enabled store `Alpha` channel](../actions/workflows/mt-store-channels.yml) for the repo https://github.com/mtransitapps/ca-mount-waddington-regional-transit-bus-android/pull/4
+- [ ] [Published to store `Beta (private)` channel](https://play.google.com/console/)
+- [ ] [Enabled store `Beta (private)` channel](../actions/workflows/mt-store-channels.yml) for the repo.
+- [ ] Updates [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA)
+- [ ] [Generated screenshots](../actions/workflows/mt-record-screenshots.yml) _during service hours_
+- [ ] [Published to store `Production` channel](https://play.google.com/console/)
+- [ ] Updated [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
+- [ ] [Enabled store `Production` channel](../actions/workflows/mt-store-channels.yml) for the repo.
+- [ ] Updated recommended [modules](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json) & [version](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/values/modules_values.xml)
 ```
 
 ## Related
