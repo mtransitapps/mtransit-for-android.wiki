@@ -18,10 +18,12 @@ gh repo create mtransitapps/ca-city-transit-agency-bus-android --public --add-re
 gh repo edit --description "DSsdas" --homepage ""
 ```
 -->
+<!--
 - Clone the repo project (https://github.com/mtransitapps/ca-city-transit-agency-bus-android)
 ```
 git clone git@github.com:mtransitapps/ca-city-transit-agency-bus.git
 ```
+-->
 <!--
 - Create `mmathieum` branch (TO BE DEPRECATED LATER)
 ```
@@ -170,7 +172,7 @@ _(need Play Store console access)_
       - `Testers`:
         - 🔘 Email lists: ☑️`MonTransit Alpha` & ☑️`MonTransit Team`
       - `Create new release`
-        - **IMPORTANT** > `Change signing key` > Confirm:
+        - **IMPORTANT** ⚠️ > `Change signing key` 🔐 > Confirm:
           - `Use the same key as another app in this developer account` > select any app
         - Make an App bundle with (and _Upload_ it.): 
           - `./gradlew :app-android:bundleRelease`
