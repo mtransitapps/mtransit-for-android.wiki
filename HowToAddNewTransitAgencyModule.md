@@ -1,6 +1,4 @@
-# How to add new transit agency module (WIP)
-
-_Last update: April 2026_
+# How to add new transit agency module (WIP) ➕🆕
 
 ## Git repository setup
 - Pick project directory ID: 
