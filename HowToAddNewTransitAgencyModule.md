@@ -260,7 +260,7 @@ gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEA
 - [ ] Updated [mtransitapps.github.io/dev/build-status](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/dev/build-status/index.html)
 - [ ] Updated [ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md)
 - [ ] [Published to store `Alpha` channel](https://play.google.com/console/)
-- [ ] [Enabled store `Alpha` channel](../actions/workflows/mt-store-channels.yml) for the repo https://github.com/mtransitapps/ca-mount-waddington-regional-transit-bus-android/pull/4
+- [ ] [Enabled store `Alpha` channel](../actions/workflows/mt-store-channels.yml) for the repo
 - [ ] [Published to store `Beta (private)` channel](https://play.google.com/console/)
 - [ ] [Enabled store `Beta (private)` channel](../actions/workflows/mt-store-channels.yml) for the repo.
 - [ ] Updates [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA)
