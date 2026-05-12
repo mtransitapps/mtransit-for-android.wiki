@@ -200,7 +200,10 @@ _(need Play Store console access)_
 
 ## App screenshots
 
-Use `mt-record-screenshots.yml` workflow ([original](https://github.com/mtransitapps/commons/blob/master/shared-overwrite/.github/workflows/mt-record-screenshots.yml))
+Use `mt-record-screenshots.yml` workflow ([original](https://github.com/mtransitapps/commons/blob/master/shared-overwrite/.github/workflows/mt-record-screenshots.yml)):
+```
+gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEAD) -f buildFromSource=true
+```
 
 <!-- _(using the **debug** builds might work as well)_ -->
 <!-- Or can:
