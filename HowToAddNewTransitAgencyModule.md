@@ -173,8 +173,13 @@ _(need Play Store console access)_
         - **IMPORTANT** ⚠️ > `Change signing key` 🔐 > Confirm:
           - `Use the same key as another app in this developer account` > select any app
         - Make an App bundle with (and _Upload_ it.): 
+          <!--
           - `./gradlew :app-android:bundleRelease`
-          - `gh workflow run mt-release.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true -f skipPublishRelease=true`
+          -
+          --> 
+          ```
+           gh workflow run mt-release.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true -f skipPublishRelease=true
+           ```
         - `Release name` should auto-fill (like: `YY.MM.DDr0000`)
         - `Release notes` should come from `/app-android/src/main/play/release-notes/*/default.txt`
         - `NEXT` > `Save`
