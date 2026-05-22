@@ -2,7 +2,7 @@
 
 ### Available on [Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android)
 
-# Canada
+# Canada 🇨🇦
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-via-rail-train-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> VIA Rail trains 🚆 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_via_rail_train)
 
 ## Alberta
@@ -40,6 +40,7 @@
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-prince-rupert-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Prince Rupert Region Transit Systems buses 🚌 (BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_prince_rupert_transit_system_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-quesnel-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Quesnel Region Transit Systems buses 🚌 (BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_quesnel_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-nanaimo-rdn-transit-system-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Regional District of Nanaimo Transit Systems buses 🚌 (RDN, BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_nanaimo_rdn_transit_system_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-revelstoke-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Revelstoke Region Transit Systems buses 🚌 (BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_revelstoke_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-smithers-district-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Smithers Region Transit Systems buses 🚌 (BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_smithers_district_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-south-okanagan-similkameen-transit-system-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> South Okanagan-Similkameen Transit Systems buses 🚌 (BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_south_okanagan_similkameen_transit_system_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-squamish-transit-system-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Squamish Transit Systems buses 🚌 (BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_squamish_transit_system_bus)
@@ -138,7 +139,7 @@
 ## Yukon
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-whitehorse-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Whitehorse Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_whitehorse_transit_bus)
 
-# United States
+# United States 🇺🇸
 
 ## Alaska
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-juneau-capital-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Capital Transit buses 🚌 (Juneau) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.us_juneau_capital_transit_bus)
