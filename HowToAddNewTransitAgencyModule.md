@@ -190,6 +190,10 @@ _(need Play Store console access)_
       - `Create new release`
         - **IMPORTANT** ⚠️ > `Change signing key` 🔐 > Confirm:
           - `Use the same key as another app in this developer account` > select any app
+          - **App signing key certificate** is visible in `Protected with Play` -> `App signing` (`.../keymanagement` in URL)
+            - MD5 certificate fingerprint: `6C:73...F0:D9`
+            - SHA-1 certificate fingerprint: `EE:6B...F6:39`
+            - SHA-256 certificate fingerprint: `F8:EA...DA:7A`
         - Make an App bundle with (and _Upload_ it.): 
           <!--
           - `./gradlew :app-android:bundleRelease`
