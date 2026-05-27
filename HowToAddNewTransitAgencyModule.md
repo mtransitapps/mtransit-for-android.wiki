@@ -89,6 +89,12 @@ git switch -C mmathieum
       - `rss_values.xml`: RSS news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/rss_values.xml))
       - `twitter_values.xml`: Twitter/X news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/twitter_values.xml))
       - `youtube_values.xml`: YouTube news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/youtube_values.xml))
+  - `src/play/listings/`
+    - generate images with:
+```
+gh workflow run mt-image-gen.yml --ref $(git rev-parse --abbrev-ref HEAD) -f commitDirectly=true
+```
+
 ## Initial pull request
 - Init repo with [code_setup.sh](https://github.com/mtransitapps/commons/blob/master/code_setup.sh) from [commons repo](https://github.com/mtransitapps/commons) in another directory (needed for CI workflows)
 ```
@@ -105,6 +111,9 @@ git switch -C mmathieum
 - Commit and push staged changes with `git commit -m "Setup" && git push`
 - Open pull request for this branch with `gh pr create`
 - _((?) Create [app screenshots](/#app-screenshots) now)_
+```
+gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEAD) -f buildFromSource=true
+```
 - Once PR looks good, it can be merged.
 <!-- - (?) Then manually trigger `mt-sync-code-data.yml` workflow to generate 1st GitHub release with an release APK asset -->
 - (?) Can trigger `mt-release.yml` workflow to generate 1st AAB.
@@ -126,13 +135,13 @@ _(need Play Store console access)_
   - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
 -->
 - `Grow users` > `Store presence`
-  - `Store listings`
-    - `Create default store listing`: use texts & images from `/app-android/src/main/play/listings/`
+  <!-- - `Store listings` -->
+  <!--   - `Create default store listing`: use texts & images from `/app-android/src/main/play/listings/` -->
   - `Store settings`
     - `Category`: `Maps & Navigation`
-    - `Tags`: `Bus`(?), `Maps & navigation`, `Public transport`, `Train`(?), `Travel & local`
-    - `Email address`: from `/app-android/src/main/play/contact-email.txt`
-    - `Website`: from `/app-android/src/main/play/contact-website.txt` 
+    - `Tags`: `Bus`(?), `Public transport`, `Train`(?), `Travel & local`
+    <!-- - `Email address`: from `/app-android/src/main/play/contact-email.txt` -->
+    <!-- - `Website`: from `/app-android/src/main/play/contact-website.txt` -->
 - `Monitor and improve`
   - `Policy and programs` > `App content`
     - `Advertising ID` > 🔘 `No`
@@ -214,12 +223,14 @@ _(need Play Store console access)_
    - `beta-private`: empty file presence indicating to automation that this module is available in `Beta (Private)` channel
 -->
 
+<!--
 ## App screenshots
 
 Use `mt-record-screenshots.yml` workflow ([original](https://github.com/mtransitapps/commons/blob/master/shared-overwrite/.github/workflows/mt-record-screenshots.yml)):
 ```
 gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEAD) -f buildFromSource=true
 ```
+-->
 
 <!-- _(using the **debug** builds might work as well)_ -->
 <!-- Or can:
