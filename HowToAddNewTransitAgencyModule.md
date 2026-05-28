@@ -62,9 +62,10 @@ git switch -C mmathieum
       - ...
     - _(only set values when different from default)_
     - _(to add comments to the JSON config related to a field: append `_comment` the field name like `field_name_comment` for comments about `field_name`)_
-  <!--
+
   - `store`:
     - `internal`: empty file presence indicating to automation that this module is available in `Internal` channel
+   <!--
     - `alpha`: empty file presence indicating to automation that this module is available in `Alpha` channel
     - `beta-private`: empty file presence indicating to automation that this module is available in `Beta (Private)` channel
     -->
@@ -105,18 +106,18 @@ gh workflow run mt-image-gen.yml --ref $(git rev-parse --abbrev-ref HEAD) -f com
   - download input data with `./download_only.sh`
   - prepare downloaded input data with `./prepare_only.sh`
   - parse current data with `./parse_current.sh`
-  - parse next data with `./parse_next.sh`
+  <!-- - parse next data with `./parse_next.sh` DONE automatically in PR -->
   - verify and stage all new changes with with `git add .`
 - Create "setup" branch with `git switch -C setup`
 - Commit and push staged changes with `git commit -m "Setup" && git push`
-- Open pull request for this branch with `gh pr create`
+- Open pull request for this branch with `gh pr create --draft --assignee "@me" --fill-first`
 - _((?) Create [app screenshots](/#app-screenshots) now)_
 ```
 gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEAD) -f buildFromSource=true
 ```
-- Once PR looks good, it can be merged.
+- Once PR looks good✨, it can be merged🔀.
 <!-- - (?) Then manually trigger `mt-sync-code-data.yml` workflow to generate 1st GitHub release with an release APK asset -->
-- (?) Can trigger `mt-release.yml` workflow to generate 1st AAB.
+<!-- - (?) Can trigger `mt-release.yml` workflow to generate 1st AAB. -->
 - Add to **DEV build status** dashboard [dev/build-status/index.html](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/dev/build-status/index.html) in [mtransitapps.github.io](https://github.com/mtransitapps/mtransitapps.github.io)
 - Update [ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md)
 <!--
@@ -129,7 +130,14 @@ gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEA
 <!-- - After `MT sync code & data` workflow has run on PR, pull latest changes with `git pull` -->
 ## Play Store setup
 _(need Play Store console access)_
-- Create new app on [Play Store console](https://play.google.com/console/developers)
+- Create new app on [Play Store console](https://play.google.com/console/developers/create-new-app)
+  - `App name`: from `/app-android/src/main/play/listings/en-US/title.txt`
+  - `Package name`: from `/config/pkg`
+  - `Default language`: `English (United States)` (default)
+  - `App or game`: 🔘 `App`
+  - `Free or paid`: 🔘 `Free`
+  - `You'll get automatic protection`: Turn off
+  - `Declarations`: ☑️ Developer Program Policies & ☑️ US export laws
 <!--
 - `Test and release` > `App integrity` > `Play app signing` > `Settings` (available later?)
   - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
@@ -165,7 +173,7 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
       ```
 - `Test and release`
   - `Production`
-    - `Countries/regions`: target All countries/regions
+    - 🗺️ `Countries/regions`: target All countries/regions
   <!-- INTERNAL ONLY NOW
   - `Testing` > `Closed testing`:
     - `Create track` with name:
@@ -189,15 +197,15 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
     - `Internal testing`
       - `Testers`:
         - 🔘 Email lists: ☑️`MonTransit Team`
-        - Click on `Copy link` to get the testing link 
+        - Click on 🔗`Copy link` to get the testing URL
       - `Create new release`
         - **IMPORTANT** ⚠️ > `Change signing key` 🔐 > Confirm:
           - `Use the same key as another app in this developer account` > select any app
-          - Confirm change key is visible in `Protected with Play` > `App signing` (`.../keymanagement` in URL)
-            - **App signing key certificate**
-              - MD5 certificate fingerprint: `6C:73...F0:D9`
-              - SHA-1 certificate fingerprint: `EE:6B...F6:39`
-              - SHA-256 certificate fingerprint: `F8:EA...DA:7A`
+          - ☑️ Confirm change key is set in `Protected with Play` > `App signing` (`.../keymanagement` in URL)
+            - `App signing key certificate`
+              - `MD5 certificate fingerprint`: `6C:73...F0:D9`
+              - `SHA-1 certificate fingerprint`: `EE:6B...F6:39`
+              - `SHA-256 certificate fingerprint`: `F8:EA...DA:7A`
         <!-- - Make an App bundle with (and _Upload_ it.): 
           ```
            gh workflow run mt-release.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true -f skipPublishRelease=true
@@ -206,9 +214,13 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
         - `Release notes` should come from `/app-android/src/main/play/release-notes/*/default.txt`
         - `NEXT` > `Save` -->
         - Use workflow to publish release to `Internal`
-- `Publishing overview`
+        ```
+        gh workflow run mt-release.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true
+        ```
+        - ⬇️Install & 🧪test the app quickly
+<!-- - `Publishing overview`
   - `Sent X changes for review`
-
+-->
 <!-- 
 **WAIT** 🔄 until `Alpha` channel is published.
 
@@ -263,7 +275,7 @@ gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEA
 -->
 
 ## Production release
-- Check if the Play Store listing looks good
+<!-- - Check if the Play Store listing looks good -->
 - Publish in `Production` on the Play Store:
 - `Test and release` > `Latest releases and bundles`
   - Select the `Internal` track
@@ -276,7 +288,7 @@ gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEA
 **WAIT** 🔄 until `Production` channel is published.
 
 ## Post production release tasks
-- Use `mt-store-channels.yml` to add an empty `/config/store/production` file to enable automatic app updates in `Production` channel
+- Use `mt-store-channels.yml` to <!-- add an empty `/config/store/production` file to --> enable automatic app updates in `Production` channel
 - Update main app discovery:
   - add agency inside [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json)
   - bump version [modules_values.xml [module_db_version]](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/values/modules_values.xml) <!-- TODO: GH workflow to bump db version when modules.json is updated -->
