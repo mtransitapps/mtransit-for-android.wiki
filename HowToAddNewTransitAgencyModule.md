@@ -135,7 +135,10 @@ _(need Play Store console access)_
   - `App Signing`: _do NOT use Play App Signing_, instead re-use signing key from main "MonTransit" app
 -->
 - `Grow users` > `Store presence`
-  <!-- - `Store listings` -->
+  - `Store listings`
+```
+gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true
+```
   <!--   - `Create default store listing`: use texts & images from `/app-android/src/main/play/listings/` -->
   - `Store settings`
     - `Category`: `Maps & Navigation`
