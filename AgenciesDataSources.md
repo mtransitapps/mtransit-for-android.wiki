@@ -28,13 +28,12 @@ Transit agencies data to be added:
   - [ ] Orillia Transit 🇨🇦 GTFS: http://metrolinx.tmix.se/gtfs/gtfs-orillia.zip [other](https://www.orillia.ca/en/city-hall/resources/Engineering/google_transit.zip)
   - [ ] Belleville Transit 🇨🇦 GTFS: https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip
   - [ ] ...
-- France 🇫🇷 
+- France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html))
   - [ ] Réseau interurbain liO Occitanie 🇫🇷 GTFS https://transport.data.gouv.fr/datasets/reseau-lio-occitanie
   - [ ] Pony Perpignan 🚲  🇫🇷 https://proxy.transport.data.gouv.fr/resource/pony-perpignan-gbfs/gbfs.json
   - [ ] Tisséo Toulouse 🇫🇷 GTFS https://data.toulouse-metropole.fr/explore/dataset/tisseo-gtfs/information/ [gtfs](https://www.data.gouv.fr/api/1/datasets/r/64318177-f5b5-4144-a6be-2d0f22d26c77) [gtfs-rt](https://api.tisseo.fr/opendata/gtfsrt/GtfsRt.pb)
   - [ ] VélÔToulouse 🚲 🇫🇷 GBFS https://api.cyclocity.fr/contracts/toulouse/gbfs/v3/gbfs.json
   - [ ] ...
-
 
 -----
 
