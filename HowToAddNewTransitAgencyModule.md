@@ -6,7 +6,7 @@
 (ca-city-transit-agency-bus)
 <!-- TODO: template git repo -->
 - _(Alternative: use an existing module repo code as a template/starting point)_
-- [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/ca-city-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README or LICENSE to have 1 commit on the default branch or use `git commit --allow-empty -m "First commit" & git push` after cloning ([gh repo create](https://cli.github.com/manual/gh_repo_create))
+- [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/ca-city-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README & LICENSE to have 1 commit on the default branch <!-- or use `git commit --allow-empty -m "First commit" & git push` after cloning --> ([gh repo create](https://cli.github.com/manual/gh_repo_create))
 ```
 gh repo create mtransitapps/ca-city-transit-agency-bus-android --public --add-readme --license=apache-2.0 --clone
 ```
@@ -31,15 +31,15 @@ git switch -C mmathieum
 <!-- TODO: init repo values from GTFS/GBFS url -->
 ## Agency config setup
 - in `/config` directory:
-  - `agency_name`: all valid agency names from short to long <!-- TO BE OPTIONAL LATER -->
+  - `agency_name`: all valid agency names (short -> long) <!-- TO BE OPTIONAL LATER -->
   - `cities`: static list of cities deserved by the agency <!-- TO BE GENERATED LATER -->
   - `input_url`: GTFS static url
   - `input_url_next`: (optional) another GTFS static url for future schedule
-  - `parent_agency_name`: (optional) all valid parent agency names from short to long
+  - `parent_agency_name`: (optional) all valid parent agency names (short -> long)
   - `parent_agency_color`: (optional) the parent agency color
   - `pkg`: package name for Google Play Store like `org.mtransit.android.ca_city_transit_agency_bus`
   - `source_url`: web page URL where the GTFS static feed is shared
-  - `state`: (optional) state/territories/provinces names from short to long
+  - `state`: (optional) state/territories/provinces names (short -> long)
   - `gtfs`: 
     - `agency.json`: JSON file containing agency settings ([source](https://github.com/mtransitapps/parser/blob/master/src/main/java/org/mtransit/parser/config/gtfs/data/AgencyConfig.kt))
       - `target_route_type_id`: (required) route type integer from GTFS Static [routes.route_type](https://gtfs.org/documentation/schedule/reference/#routestxt)
@@ -71,7 +71,7 @@ git switch -C mmathieum
     <!-- - `production`: empty file presence indicating to automation that this module is available in Production channel -->
 - in `/app-android` directory:
   - `src/main/res/values/`
-    - route/direction/stop agencies:
+    - route/direction/stop agencies: `#GTFS`
       - `gtfs_rts_values.xml`: GTFS static settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/gtfs_rts_values.xml))
         - `gtfs_rts_db_version`: `integer` that will be automatically overwritten (`0`)
         - `gtfs_rts_contact_us[_fr]`: `string` with the URL of the contact us web page
@@ -82,10 +82,10 @@ git switch -C mmathieum
       -->
       - `gtfs_real_time_values.xml`: GTFS Real-Time settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/gtfs_real_time_values.xml))
       - `next_bus_values.xml`: Next Bus settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/next_bus_values.xml))
-    - bikes agencies:
+    - bikes agencies: `#GBFS`
       - `bike_station_values.xml`: GBFS settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/bike_station_values.xml))
     - common:
-      - `instagram_values.xml`: Instagram news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/instagram_values.xml)) (not working at the moment)
+      <!-- - `instagram_values.xml`: Instagram news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/instagram_values.xml)) (not working at the moment) -->
       - `rss_values.xml`: RSS news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/rss_values.xml))
       - `twitter_values.xml`: Twitter/X news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/twitter_values.xml))
       - `youtube_values.xml`: YouTube news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/youtube_values.xml))
@@ -193,21 +193,19 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
       - `Create new release`
         - **IMPORTANT** ⚠️ > `Change signing key` 🔐 > Confirm:
           - `Use the same key as another app in this developer account` > select any app
-          - **App signing key certificate** is visible in `Protected with Play` -> `App signing` (`.../keymanagement` in URL)
-            - MD5 certificate fingerprint: `6C:73...F0:D9`
-            - SHA-1 certificate fingerprint: `EE:6B...F6:39`
-            - SHA-256 certificate fingerprint: `F8:EA...DA:7A`
-        - Make an App bundle with (and _Upload_ it.): 
-          <!--
-          - `./gradlew :app-android:bundleRelease`
-          -
-          --> 
+          - Confirm change key is visible in `Protected with Play` > `App signing` (`.../keymanagement` in URL)
+            - **App signing key certificate**
+              - MD5 certificate fingerprint: `6C:73...F0:D9`
+              - SHA-1 certificate fingerprint: `EE:6B...F6:39`
+              - SHA-256 certificate fingerprint: `F8:EA...DA:7A`
+        <!-- - Make an App bundle with (and _Upload_ it.): 
           ```
            gh workflow run mt-release.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true -f skipPublishRelease=true
            ```
         - `Release name` should auto-fill (like: `YY.MM.DDr0000`)
         - `Release notes` should come from `/app-android/src/main/play/release-notes/*/default.txt`
-        - `NEXT` > `Save`
+        - `NEXT` > `Save` -->
+        - Use workflow to publish release to `Internal`
 - `Publishing overview`
   - `Sent X changes for review`
 
