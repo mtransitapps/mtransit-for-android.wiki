@@ -140,7 +140,7 @@ _(need Play Store console access)_
   - `Default language`: `English (United States)` (default)
   - `App or game`: 🔘 `App`
   - `Free or paid`: 🔘 `Free`
-  - `You'll get automatic protection`: `Turn off`
+  - `You'll get automatic protection`: `Turn off` (do NOT want to prevent unauthorized redistribution outside of Play Store)
   - `Declarations`: ☑️ Developer Program Policies & ☑️ US export laws
 <!--
 - `Test and release` > `App integrity` > `Play app signing` > `Settings` (available later?)
