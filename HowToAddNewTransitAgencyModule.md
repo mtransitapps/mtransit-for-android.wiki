@@ -30,7 +30,8 @@ git switch -C mmathieum
 -->
 <!-- TODO: init repo values from GTFS/GBFS url -->
 ## Agency config setup
-- in `/config` directory:
+
+- in `/config` directory: 
   - `agency_name`: all valid agency names (short -> long) <!-- TO BE OPTIONAL LATER -->
   - `cities`: static list of cities deserved by the agency <!-- TO BE GENERATED LATER -->
   - `input_url`: GTFS static url
@@ -62,14 +63,15 @@ git switch -C mmathieum
       - ...
     - _(only set values when different from default)_
     - _(to add comments to the JSON config related to a field: append `_comment` the field name like `field_name_comment` for comments about `field_name`)_
-
   - `store`:
     - `internal`: empty file presence indicating to automation that this module is available in `Internal` channel
-   <!--
+    <!--
     - `alpha`: empty file presence indicating to automation that this module is available in `Alpha` channel
     - `beta-private`: empty file presence indicating to automation that this module is available in `Beta (Private)` channel
     -->
-    <!-- - `production`: empty file presence indicating to automation that this module is available in Production channel -->
+    <!--
+    - `production`: empty file presence indicating to automation that this module is available in Production channel
+    -->
 - in `/app-android` directory:
   - `src/main/res/values/`
     - route/direction/stop agencies: `#GTFS`
@@ -86,15 +88,17 @@ git switch -C mmathieum
     - bikes agencies: `#GBFS`
       - `bike_station_values.xml`: GBFS settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/bike_station_values.xml))
     - common:
-      <!-- - `instagram_values.xml`: Instagram news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/instagram_values.xml)) (not working at the moment) -->
+      <!--
+      - `instagram_values.xml`: Instagram news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/instagram_values.xml)) (not working at the moment)
+      -->
       - `rss_values.xml`: RSS news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/rss_values.xml))
       - `twitter_values.xml`: Twitter/X news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/twitter_values.xml))
       - `youtube_values.xml`: YouTube news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/youtube_values.xml))
   - `src/play/listings/`
     - generate images with:
-```
-gh workflow run mt-image-gen.yml --ref $(git rev-parse --abbrev-ref HEAD) -f commitDirectly=true
-```
+    ```
+    gh workflow run mt-image-gen.yml --ref $(git rev-parse --abbrev-ref HEAD) -f commitDirectly=true
+    ```
 
 ## Initial pull request
 - Init repo with [code_setup.sh](https://github.com/mtransitapps/commons/blob/master/code_setup.sh) from [commons repo](https://github.com/mtransitapps/commons) in another directory (needed for CI workflows)
