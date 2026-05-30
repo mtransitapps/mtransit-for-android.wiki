@@ -37,6 +37,7 @@ Transit agencies data to be added:
     - [ ] Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
     - [ ] ...
   - Québec
+    - [ ] Drummondville [GTFS](https://geomatique.drummondville.ca/GTFS/GTFS_DMV.zip) ([source](https://donnees-vdrummondville.opendata.arcgis.com/documents/f04474f1a8dc48d8b021f7269474bda2/about))
     - [ ] Société des traversiers du Québec [GTFS](https://gtfs.traversiers.com/api/gtfs.zip) ([source](https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses))
     <!-- - [ ] Ville de Trois-Rivières GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf -->
     - [ ] ...
