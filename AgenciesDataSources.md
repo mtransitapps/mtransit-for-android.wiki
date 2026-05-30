@@ -22,7 +22,7 @@
 -----
 
 Transit agencies data to be added:
-- Canada 🇨🇦 
+- Canada 🇨🇦
   - Ontario
     - [x] [Orillia Transit](https://github.com/mtransitapps/ca-orillia-transit-bus-android/issues/1) GTFS+RT: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-orillia.zip)
     - [ ] Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
