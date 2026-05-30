@@ -24,7 +24,7 @@
 Transit agencies data to be added:
 - Canada 🇨🇦 
   - Ontario
-    - [x] [Orillia Transit](https://github.com/mtransitapps/ca-orillia-transit-bus-android/issues/1) 🇨🇦 GTFS+RT: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-orillia.zip)
+    - [x] [Orillia Transit](https://github.com/mtransitapps/ca-orillia-transit-bus-android/issues/1) GTFS+RT: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-orillia.zip)
     - [ ] Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
     - [ ] Sarnia Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-sarnia/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-sarnia/alerts.pb)
     - [ ] Sault Ste. Marie Transit:[GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-saultstemarie/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-saultstemarie/alerts.pb)
@@ -37,7 +37,7 @@ Transit agencies data to be added:
     - [ ] Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
     - [ ] ...
   - Québec
-    - [ ] Société des traversiers du Québec GTFS https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses
+    - [ ] Société des traversiers du Québec [GTFS](https://gtfs.traversiers.com/api/gtfs.zip) ([source](https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses))
     <!-- - [ ] Ville de Trois-Rivières GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf -->
     - [ ] ...
 - France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html)) ([starting](https://transport.data.gouv.fr/datasets/region/76?locale=fr&type=public-transit) [2](https://transport.data.gouv.fr/datasets/region/76?type=vehicles-sharing))
