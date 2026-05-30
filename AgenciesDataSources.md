@@ -23,11 +23,23 @@
 
 Transit agencies data to be added:
 - Canada 🇨🇦 
-  - [ ] Société des traversiers du Québec🇨🇦 GTFS https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses
-  <!-- - [ ] Ville de Trois-Rivières🇨🇦 GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf -->
-  - [ ] Orillia Transit 🇨🇦 GTFS: http://metrolinx.tmix.se/gtfs/gtfs-orillia.zip [other](https://www.orillia.ca/en/city-hall/resources/Engineering/google_transit.zip)
-  - [ ] Belleville Transit 🇨🇦 GTFS: https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip
-  - [ ] ...
+  - Ontario
+    - [x] [Orillia Transit](https://github.com/mtransitapps/ca-orillia-transit-bus-android/issues/1) 🇨🇦 GTFS+RT: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-orillia.zip)
+    - [ ] Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
+    - [ ] Sarnia Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-sarnia/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-sarnia/alerts.pb)
+    - [ ] Sault Ste. Marie Transit:[GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-saultstemarie/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-saultstemarie/alerts.pb)
+    - [ ] Simcoe County LINX Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-simcoe.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-simcoe/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-simcoe/alerts.pb)
+    - [ ] Kawartha Lindsay Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-kawartha.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-kawartha/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-kawartha/alerts.pb)
+    - [ ] Orangeville Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-orangeville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-orangeville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-orangeville/alerts.pb)
+    - [ ] Stratford Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stratford.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stratford/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stratford/alerts.pb)
+    - [ ] St Thomas Railway City Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stthomas/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stthomas/alerts.pb)
+    - [ ] Temiskaming Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
+    - [ ] Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
+    - [ ] ...
+  - Québec
+    - [ ] Société des traversiers du Québec GTFS https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses
+    <!-- - [ ] Ville de Trois-Rivières GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf -->
+    - [ ] ...
 - France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html)) ([starting](https://transport.data.gouv.fr/datasets/region/76?locale=fr&type=public-transit) [2](https://transport.data.gouv.fr/datasets/region/76?type=vehicles-sharing))
   - [ ] Réseau interurbain liO Occitanie 🇫🇷 GTFS https://transport.data.gouv.fr/datasets/reseau-lio-occitanie
   - [ ] Pony Perpignan 🚲  🇫🇷 https://proxy.transport.data.gouv.fr/resource/pony-perpignan-gbfs/gbfs.json
