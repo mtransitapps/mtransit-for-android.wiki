@@ -21,7 +21,7 @@
 
 -----
 
-Transit agencies data to be added:
+Transit agencies data to be added ([project](https://github.com/orgs/mtransitapps/projects/9/views/1)):
 - Canada 🇨🇦
   - Alberta
     - [ ] Medicine Hat Transit [GTFS](https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/) RT [TU](https://medicinehat.tmix.se/gtfs-realtime/tripupdates.pb) [V](https://medicinehat.tmix.se/gtfs-realtime/vehicleupdates.pb) [A](https://medicinehat.tmix.se/gtfs-realtime/alerts.pb)
