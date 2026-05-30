@@ -23,6 +23,8 @@
 
 Transit agencies data to be added:
 - Canada 🇨🇦
+  - Alberta
+    - [ ] Medicine Hat Transit [GTFS](https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/) RT [TU](https://medicinehat.tmix.se/gtfs-realtime/tripupdates.pb) [V](https://medicinehat.tmix.se/gtfs-realtime/vehicleupdates.pb) [A](https://medicinehat.tmix.se/gtfs-realtime/alerts.pb)
   - Ontario
     - [x] [Orillia Transit](https://github.com/mtransitapps/ca-orillia-transit-bus-android/issues/1) GTFS+RT: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-orillia.zip)
     - [ ] Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
