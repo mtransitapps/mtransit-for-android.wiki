@@ -40,6 +40,7 @@ Transit agencies data to be added:
     - [ ] ...
   - Québec
     - [ ] Drummondville [GTFS](https://geomatique.drummondville.ca/GTFS/GTFS_DMV.zip) ([source](https://donnees-vdrummondville.opendata.arcgis.com/documents/f04474f1a8dc48d8b021f7269474bda2/about))
+    - [ ] [Rimouski](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/177) [GTFS](https://www.donneesquebec.ca/recherche/dataset/d2d92b84-4361-42f0-81eb-3c395bc54597/resource/bd4021ba-d3ae-4d3b-b8fd-016405166761/download/gtfsrimouskibus.zip) [source](https://www.donneesquebec.ca/recherche/dataset/transport-collectif)
     - [ ] [Transcolines (Régie intermunicipale de transport des Collines)](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/178) [FR+EN] [GTFS](https://github.com/transcollines/gtfs/raw/master/transcollines-qc-ca.zip) [SRC](https://transcollines.ca/en/open-data/) [SRC_FR](https://transcollines.ca/donnees-ouvertes/) [RSS](https://transcollines.ca/en/feed/) [RSS_FR](https://transcollines.ca/feed/) [X](https://x.com/Transcollines1) [IG](https://www.instagram.com/transcollines/)
     - [ ] Société des traversiers du Québec [GTFS](https://gtfs.traversiers.com/api/gtfs.zip) ([source](https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses))
     <!-- - [ ] Ville de Trois-Rivières GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf -->
