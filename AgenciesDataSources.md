@@ -1,7 +1,7 @@
 # Agencies data sources
 
 - Mobility Database (fka TransitFeeds) by MobilityData: https://mobilitydatabase.org/
-- Transitand by Interline: https://www.transit.land/
+- Transitand by Interline: https://www.transit.land/ [github.com/transitland/transitland-atlas](https://github.com/transitland/transitland-atlas/tree/main/feeds)
 
 -----
 
