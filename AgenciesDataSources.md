@@ -48,6 +48,7 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
     - [ ] [Transcolines (Régie intermunicipale de transport des Collines)](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/178) [FR+EN] [GTFS](https://github.com/transcollines/gtfs/raw/master/transcollines-qc-ca.zip) [SRC](https://transcollines.ca/en/open-data/) [SRC_FR](https://transcollines.ca/donnees-ouvertes/) [RSS](https://transcollines.ca/en/feed/) [RSS_FR](https://transcollines.ca/feed/) [X](https://x.com/Transcollines1) [IG](https://www.instagram.com/transcollines/)
     - [ ] Société des traversiers du Québec [GTFS](https://gtfs.traversiers.com/api/gtfs.zip) ([source](https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses))
     <!-- - [ ] Ville de Trois-Rivières GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf -->
+    - [ ] [PLUmobile à Boischatel](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/209)
     - [ ] ...
 - France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html)) ([starting](https://transport.data.gouv.fr/datasets/region/76?locale=fr&type=public-transit) [2](https://transport.data.gouv.fr/datasets/region/76?type=vehicles-sharing))
   - [ ] Réseau interurbain liO Occitanie 🇫🇷 GTFS https://transport.data.gouv.fr/datasets/reseau-lio-occitanie
