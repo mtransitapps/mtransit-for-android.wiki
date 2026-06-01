@@ -23,9 +23,9 @@
 
 Transit agencies data to be added ([project](https://github.com/orgs/mtransitapps/projects/9/views/1)):
 - Canada 🇨🇦
-  - Alberta
+  - Alberta 🏴󠁣󠁡󠁡󠁢󠁿
     - [ ] Medicine Hat Transit [GTFS](https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/) RT [TU](https://medicinehat.tmix.se/gtfs-realtime/tripupdates.pb) [V](https://medicinehat.tmix.se/gtfs-realtime/vehicleupdates.pb) [A](https://medicinehat.tmix.se/gtfs-realtime/alerts.pb)
-  - Ontario
+  - Ontario 🏴󠁣󠁡󠁯󠁮󠁿
     - [x] [Orillia Transit](https://github.com/mtransitapps/ca-orillia-transit-bus-android/issues/1) GTFS+RT: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-orillia.zip)
     - [ ] Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
     - [ ] Sarnia Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-sarnia/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-sarnia/alerts.pb)
@@ -38,7 +38,7 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
     - [ ] Temiskaming Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
     - [ ] Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
     - [ ] ...
-  - Québec
+  - Québec 🏴󠁣󠁡󠁱󠁣󠁿
     - [ ] Drummondville [GTFS](https://geomatique.drummondville.ca/GTFS/GTFS_DMV.zip) ([source](https://donnees-vdrummondville.opendata.arcgis.com/documents/f04474f1a8dc48d8b021f7269474bda2/about))
     - [ ] Mont-Tremblant [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=tcmt6w8qbuxm) RT [VP](https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=tcmt6w8qbuxm) [TU](https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=tcmt6w8qbuxm)
     - [ ] MRC de Montcalm [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=mrc-montcalm) RT [VP](https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=mrc-montcalm) [TU](https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=mrc-montcalm)
