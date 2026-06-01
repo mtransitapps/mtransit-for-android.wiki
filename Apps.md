@@ -5,7 +5,7 @@
 # Canada 🇨🇦
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-via-rail-train-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> VIA Rail trains 🚆 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_via_rail_train)
 
-## Alberta
+## Alberta 🏴󠁣󠁡󠁡󠁢󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-airdrie-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Airdrie Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_airdrie_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-calgary-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Calgary Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_calgary_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-calgary-transit-train-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Calgary Transit CTrain 🚋 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_calgary_transit_train)
@@ -18,7 +18,7 @@
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-st-albert-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> St Albert Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_st_albert_transit_bus) 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-strathcona-county-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Strathcona County Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_strathcona_county_transit_bus) 
 
-## British Columbia
+## British Columbia 🏴󠁣󠁡󠁢󠁣󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-100-mile-house-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> 100 Mile House Transit buses 🚌 (BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_100_mile_house_transit_bus)
 * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-ashcroft-cache-creek-clinton-regional-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Ashcroft-Cache Creek-Clinton Regional Transit buses 🚌 (BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_ashcroft_cache_creek_clinton_regional_transit_bus) 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-campbell-river-transit-system-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Campbell River Transit Systems buses 🚌 (BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_campbell_river_transit_system_bus)
@@ -60,23 +60,23 @@
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-whistler-transit-system-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Whistler Transit Systems buses 🚌 (BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_whistler_transit_system_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-williams-lake-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Williams Lake Transit buses 🚌 (BC Transit) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_williams_lake_transit_bus)
 
-## Manitoba
+## Manitoba 🏴󠁣󠁡󠁭󠁢󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-brandon-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Brandon Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_brandon_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-winnipeg-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Winnipeg Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_winnipeg_transit_bus)
 
-## New Brunswick
+## New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-moncton-codiac-transpo-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Codiac Transpo buses 🚌 (Moncton) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_moncton_codiac_transpo_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-fredericton-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Fredericton Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_fredericton_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-saint-john-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Saint John Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_saint_john_transit_bus)
 
-## Newfoundland and Labrador
+## Newfoundland and Labrador 🏴󠁣󠁡󠁮󠁬󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-st-john-s-metrobus-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Metrobus Transit buses 🚌 (St John's) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_st_john_s_metrobus_transit_bus)
 
-## Nova Scotia
+## Nova Scotia 🏴󠁣󠁡󠁮󠁳󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-halifax-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Halifax Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_halifax_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-halifax-transit-ferry-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Halifax Transit ferries ⛵ [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_halifax_transit_ferry)
 
-## Ontario
+## Ontario 🏴󠁣󠁡󠁯󠁮󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-barrie-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Barrie Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_barrie_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-toronto-share-bike-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Bike Share Toronto 🚲 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_toronto_share_bike)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-brampton-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Brampton Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_brampton_transit_bus)
@@ -111,7 +111,7 @@
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-welland-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Welland Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_welland_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-york-region-yrt-viva-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> YRT Viva buses 🚌 (York Region) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_york_region_yrt_viva_bus)
 
-## Quebec
+## Quebec 🏴󠁣󠁡󠁱󠁣󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-quebec-a-velo-bike-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> àVélo Québec bkes 🚲 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_quebec_a_velo_bike)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-bixi-bike-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> BIXI Montréal bkes 🚲 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_bixi_bike)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-montreal-amt-train-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> exo trains 🚆 (Montréal) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_montreal_amt_train)
@@ -138,22 +138,23 @@
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-gatineau-sto-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> STO buses 🚌 (Gatineau) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_gatineau_sto_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-sherbrooke-sts-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> STS buses 🚌 (Sherbrooke) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_sherbrooke_sts_bus)
 
-## Saskatchewan
+## Saskatchewan 🏴󠁣󠁡󠁳󠁫󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-regina-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Regina Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_regina_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-saskatoon-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Saskatoon Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_saskatoon_transit_bus)
 
-## Yukon
+## Yukon 🏴󠁣󠁡󠁹󠁴󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-whitehorse-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Whitehorse Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_whitehorse_transit_bus)
 
 # United States 🇺🇸
 
-## Alaska
+## Alaska 🏴󠁵󠁳󠁡󠁫󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-juneau-capital-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Capital Transit buses 🚌 (Juneau) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.us_juneau_capital_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/us-anchorage-people-mover-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> People Mover buses 🚌 (Anchorage) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.us_anchorage_people_mover_bus)
 
 
-### BETA program
+### BETA program 🧪
 
-The goal of the BETA program is to let you try new transit agencies before they're publicly released and to receive app updates a little bit before the public release.
+The goal of the BETA program is to let you try new transit agencies before they're publicly released.
+<!-- and to receive app updates a little bit before the public release -->
 
 To learn more about the BETA program [here](BETA).
