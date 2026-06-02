@@ -2,13 +2,13 @@
 
 ## Git repository setup
 - Pick project directory ID: 
-> 2 letter country code + city/area name + agency name + transport mode 
-(ca-city-transit-agency-bus)
+> 2 letter country code + location + agency name + transport mode 
+(xx-location-transit-agency-bus)
 <!-- TODO: template git repo -->
 - _(Alternative: use an existing module repo code as a template/starting point)_
-- [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/ca-city-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README & LICENSE to have 1 commit on the default branch <!-- or use `git commit --allow-empty -m "First commit" & git push` after cloning --> ([gh repo create](https://cli.github.com/manual/gh_repo_create))
+- [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/xx-location-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README & LICENSE to have 1 commit on the default branch <!-- or use `git commit --allow-empty -m "First commit" & git push` after cloning --> ([gh repo create](https://cli.github.com/manual/gh_repo_create))
 ```
-gh repo create mtransitapps/ca-city-transit-agency-bus-android --public --add-readme --license=apache-2.0 --clone
+gh repo create mtransitapps/xx-location-transit-agency-bus-android --public --add-readme --license=apache-2.0 --clone
 ```
 <!-- TODO links to main wiki in repo wiki? -->
 <!-- AUTO: - Set repo description
@@ -17,9 +17,9 @@ gh repo edit --description "DSsdas" --homepage ""
 ```
 -->
 <!--
-- Clone the repo project (https://github.com/mtransitapps/ca-city-transit-agency-bus-android)
+- Clone the repo project (https://github.com/mtransitapps/xx-location-transit-agency-bus-android)
 ```
-git clone git@github.com:mtransitapps/ca-city-transit-agency-bus.git
+git clone git@github.com:mtransitapps/xx-location-transit-agency-bus.git
 ```
 -->
 <!--
@@ -38,7 +38,7 @@ git switch -C mmathieum
   - `input_url_next`: (optional) another GTFS static url for future schedule
   - `parent_agency_name`: (optional) all valid parent agency names (short -> long)
   - `parent_agency_color`: (optional) the parent agency color
-  - `pkg`: package name for Google Play Store like `org.mtransit.android.ca_city_transit_agency_bus`
+  - `pkg`: package name for Google Play Store like `org.mtransit.android.ca_location_transit_agency_bus`
   - `source_url`: web page URL where the GTFS static feed is shared
   - `state`: (optional) state/territories/provinces names (short -> long)
   - `gtfs`: 
