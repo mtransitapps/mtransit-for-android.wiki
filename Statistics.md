@@ -225,8 +225,8 @@ The statistics anonymously tracked and reported by the application.
 | January   |  165,735       | 1,163,708      | 4.78*          | 4,596         |
 | February  |  165,886       | 1,169,373      | 4.62           | 4,654         |
 | March     |  164,833       | 1,175,889      | 4.29           | 4,716         |
-| April     |  164,434       | 1,181,586      | 4.42           | 4,759         |
-<!-- TODO update April with up-to-date data -->
+| April     |  162,091       | 1,182,075      | 4.34           | 4,759         |
+| May       |  162,774       | 1,189,170      | 4.27           | 4,828         | <!-- TODO update Play Store data -->
 
 <!-- UPDATE HERE -->
 
@@ -456,6 +456,7 @@ The statistics anonymously tracked and reported by the application.
 | February  |     7,890 | 71,914 |   691,590 |  4,769,741   |
 | March     |     8,707 | 75,692 |   763,753 |  5,162,794   |
 | April     |     8,377 | 73,949 |   749,241 |  5,201,818   |
+| May       |     9,722 | 76,144 |   783,087 |  5,740,848   |
 
 <!-- UPDATE HERE -->
 
@@ -685,6 +686,7 @@ The statistics anonymously tracked and reported by the application.
 | February  | 3,259,078  | 2,601,189   |  8,717  | CA$1.43 |
 | March     | 3,115,344  | 2,327,263   |  8,966  | CA$1.78 |
 | April     | 4,138,191  | 2,766,108   | 10,862  | CA$1.56 |
+| May       | 4,368,558  | 2,967,057   | 13,520  | CA$1.75 |
 
 <!-- UPDATE HERE -->
 
@@ -801,7 +803,7 @@ The statistics anonymously tracked and reported by the application.
 | November  |    31,709  |        34   |     7   | CA$170.28 |
 | December  |    30,495  |        47   |     7   | CA$197.59 |
 
-`▶ 2025`
+`▶ 2026`
 
 | Month     | Requests   | Impressions | Clicks  | RPM       |
 |:--------- | ----------:| -----------:| -------:| ---------:|
@@ -809,6 +811,17 @@ The statistics anonymously tracked and reported by the application.
 | February  |    25,033  |        29   |    11   | CA$179.40 |
 | March     |    38,869  |        38   |     8   | CA$169.56 |
 | April     |    38,866  |        33   |     5   | CA$183.22 |
+| May       |    36,229  |        30   |     6   | CA$158.96 |
+
+<!-- UPDATE HERE -->
+
+## AdMob - App Open
+
+`▶ 2026`
+
+| Month     | Requests   | Impressions | Clicks  | RPM       |
+|:--------- | ----------:| -----------:| -------:| ---------:|
+| May       |       409  |        13   |     5   |  CA$56.18 |
 
 <!-- UPDATE HERE -->
 
@@ -1028,7 +1041,104 @@ The statistics anonymously tracked and reported by the application.
 | February  | 275,309  |   247,848   | 1,035  | US$0.95 |
 | March     | 314,196  |   268,271   | 1,212  | US$1.10 |
 | April     | 342,945  |   240,841   | 1,118  | US$1.07 |
+| May       | 311,334  |   250,306   | 1,164  | US$1.15 |
 
+<!-- UPDATE HERE -->
+
+## Liftoff (ex-Vungle) - Banner
+<!-- using AdMob report -->
+
+<details>
+  <summary>2024</summary>
+
+| Month     | Requests  | Impressions | Clicks | RPM     |
+|:--------- | ---------:| -----------:| ------:| -------:|
+| November  |   353,637 |     1,619   |    12  | CA$3.89 |
+| December  | 1,916,701 |    40,088   |   127  | CA$2.47 |
+
+</details>
+
+`▶ 2025`
+
+| Month     | Requests  | Impressions | Clicks | RPM     |
+|:--------- | ---------:| -----------:| ------:| -------:|
+| January   | 3,220,199 |   158,780   |   266  | CA$1.02 |
+| February  | 2,986,467 |   180,513   |   277  | CA$1.18 |
+| March     | 3,358,480 |   376,367   |   531  | CA$1.56 |
+| April     | 2,669,743 |    90,247   |   175  | CA$1.54 |
+| May       | 3,103,037 |    79,349   |   214  | CA$1.69 |
+| June      | 3,382,459 |   100,855   |   195  | CA$1.39 |
+| July      | 2,668,712 |    65,117   |   177  | CA$1.69 |
+| August    | 2,589,160 |    67,315   |   264  | CA$1.87 |
+| September | 3,835,827 |   105,258   |   245  | CA$1.52 |
+| October   | 3,827,998 |   110,449   |   253  | CA$1.19 |
+| November  | 3,630,585 |   125,096   |   329  | CA$1.27 |
+| December  | 3,494,635 |    98,159   |   305  | CA$1.63 |
+
+`▶ 2026`
+
+| Month     | Requests  | Impressions | Clicks | RPM     |
+|:--------- | ---------:| -----------:| ------:| -------:|
+| January   | 3,509,893 |   133,039   |   419  | CA$1.07 |
+| February  | 3,155,947 |   110,930   |   419  | CA$1.16 |
+| March     | 3,028,637 |   105,179   |   385  | CA$1.33 |
+| April     | 4,018,809 |   125,738   |   458  | CA$1.19 |
+| May       | 4,244,194 |   151,316   |   579  | CA$1.49 |
+
+<!-- UPDATE HERE -->
+
+## Liftoff (ex-Vungle) - Rewarded
+<!-- using AdMob report -->
+
+<details>
+  <summary>2024</summary>
+
+| Month     | Requests  | Impressions | Clicks | RPM       |
+|:--------- | ---------:| -----------:| ------:| ---------:|
+| November  |    5,893   |        0   |    0   |           |
+| December  |    23,301  |        2   |    2   | CA$121.75 |
+
+</details>
+
+`▶ 2025`
+
+| Month     | Requests  | Impressions | Clicks | RPM       |
+|:--------- | ---------:| -----------:| ------:| ---------:|
+| January   |    31,574 |         3   |     2  | CA$248.14 |
+| February  |    25,651 |         2   |     2  | CA$118.61 |
+| March     |    21,310 |         3   |     3  | CA$185.66 |
+| April     |    22,204 |         2   |     1  | CA$161.19 |
+| May       |    27,201 |         6   |     3  | CA$161.92 |
+| June      |    26,510 |        10   |     8  | CA$126.39 |
+| July      |    29,662 |         6   |     6  | CA$173.85 |
+| August    |    30,350 |        14   |    12  | CA$160.45 |
+| September |    37,235 |        25   |    20  | CA$247.06 |
+| October   |    26,572 |         9   |     4  | CA$188.35 |
+| November  |    23,382 |         8   |     6  | CA$263.17 |
+| December  |    22,833 |         3   |     2  | CA$176.90 |
+
+`▶ 2026`
+
+| Month     | Requests  | Impressions | Clicks | RPM       |
+|:--------- | ---------:| -----------:| ------:| ---------:|
+| January   |    22,934 |         5   |     5  | CA$285.54 |
+| February  |    18,901 |         3   |     1  | CA$295.45 |
+| March     |    27,838 |         5   |     2  | CA$285.94 |
+| April     |    27,423 |         8   |     4  | CA$159.75 |
+| May       |    25,842 |         3   |     3  | CA$280.22 |
+
+<!-- UPDATE HERE -->
+
+## Liftoff (ex-Vungle) - App Open
+<!-- using AdMob report -->
+
+`▶ 2026`
+
+| Month     | Requests  | Impressions | Clicks | RPM       |
+|:--------- | ---------:| -----------:| ------:| ---------:|
+| May       |      403  |        10   |     7  |  CA$43.91 |
+
+<!-- Request = Bid Request, Impressions = Views -->
 <!-- UPDATE HERE -->
 
 ## InMobi (disabled)
