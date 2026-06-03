@@ -312,9 +312,9 @@ gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEA
 - [ ] Updated [ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md)
 - [ ] [Published to store `Internal` channel](https://play.google.com/console/)
 - [ ] [Published to store `Production` channel](https://play.google.com/console/)
-- [ ] Updated [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
 - [ ] [Enabled store `Production` channel](../actions/workflows/mt-store-channels.yml) for the repo.
 - [ ] Updated recommended [modules](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json) & [version](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/values/modules_values.xml)
+- [ ] Updated [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
 ```
 <!--
 - [ ] [Enabled store `Internal` channel](../actions/workflows/mt-store-channels.yml) for the repo
