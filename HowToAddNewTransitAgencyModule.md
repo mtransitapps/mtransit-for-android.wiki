@@ -197,6 +197,8 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
       - `Testers`:
         - 🔘 Email lists: ☑️`MonTransit Alpha` & ☑️`MonTransit Team`
     -->
+  - `Advanced settings`
+    - `Inline Installs` > ☑️ `Enable Inline Installs`
   - `Testing`
     - `Internal testing`
       - `Testers`:
