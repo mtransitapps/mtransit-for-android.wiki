@@ -51,7 +51,7 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
     <!-- - [ ] Ville de Trois-Rivières GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf -->
     - [ ] [PLUmobile à Boischatel](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/209)
     - [ ] MRC du Haut-Saint-Laurent [GTFS](https://gtfs-rt.infra-hubup.fr/mrchsl/current/revision/gtfs) RT [VP](https://gtfs-rt.infra-hubup.fr/mrchsl/realtime) [TU](https://gtfs-rt.infra-hubup.fr/mrchsl/realtime)
-    - [ ] Saint-Hyacinthe [GTFS](https://gtfs-rt.infra-hubup.fr/lpdlestd/current/revision/gtfs) RT [VP](https://gtfs-rt.infra-hubup.fr/lpdlestd/realtime) [TU](https://gtfs-rt.infra-hubup.fr/toutenbus/realtime)
+    - [ ] [Saint-Hyacinthe](https://github.com/mtransitapps/ca-st-hyacinthe-transport-collectif-bus-android/issues/1) [GTFS](https://gtfs-rt.infra-hubup.fr/lpdlestd/current/revision/gtfs) RT [VP](https://gtfs-rt.infra-hubup.fr/lpdlestd/realtime) [TU](https://gtfs-rt.infra-hubup.fr/toutenbus/realtime)
     - [ ] ...
 - France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html)) ([starting](https://transport.data.gouv.fr/datasets/region/76?locale=fr&type=public-transit) [2](https://transport.data.gouv.fr/datasets/region/76?type=vehicles-sharing))
   - [ ] Réseau interurbain liO Occitanie 🇫🇷 GTFS https://transport.data.gouv.fr/datasets/reseau-lio-occitanie
