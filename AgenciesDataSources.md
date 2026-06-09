@@ -24,41 +24,41 @@
 Transit agencies data to be added ([project](https://github.com/orgs/mtransitapps/projects/9/views/1)):
 - Canada 🇨🇦
   - Alberta 🏴󠁣󠁡󠁡󠁢󠁿
-    - [ ] Medicine Hat Transit [GTFS](https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/) RT [TU](https://medicinehat.tmix.se/gtfs-realtime/tripupdates.pb) [V](https://medicinehat.tmix.se/gtfs-realtime/vehicleupdates.pb) [A](https://medicinehat.tmix.se/gtfs-realtime/alerts.pb)
-    - [ ] ...
+    - Medicine Hat Transit [GTFS](https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/) RT [TU](https://medicinehat.tmix.se/gtfs-realtime/tripupdates.pb) [V](https://medicinehat.tmix.se/gtfs-realtime/vehicleupdates.pb) [A](https://medicinehat.tmix.se/gtfs-realtime/alerts.pb)
+    - ...
   - Ontario 🏴󠁣󠁡󠁯󠁮󠁿
     <!-- - [x] [Orillia Transit](https://github.com/mtransitapps/ca-orillia-transit-bus-android/issues/1) GTFS+RT: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-orillia.zip) -->
-    - [ ] Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
-    - [ ] Sarnia Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-sarnia/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-sarnia/alerts.pb)
-    - [ ] Sault Ste. Marie Transit:[GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-saultstemarie/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-saultstemarie/alerts.pb)
-    - [ ] Simcoe County LINX Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-simcoe.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-simcoe/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-simcoe/alerts.pb)
-    - [ ] Kawartha Lindsay Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-kawartha.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-kawartha/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-kawartha/alerts.pb)
-    - [ ] Orangeville Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-orangeville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-orangeville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-orangeville/alerts.pb)
-    - [ ] Stratford Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stratford.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stratford/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stratford/alerts.pb)
-    - [ ] St Thomas Railway City Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stthomas/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stthomas/alerts.pb)
-    - [ ] Temiskaming Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
-    - [ ] Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
-    - [ ] ...
+    - Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
+    - Sarnia Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-sarnia/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-sarnia/alerts.pb)
+    - Sault Ste. Marie Transit:[GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-saultstemarie/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-saultstemarie/alerts.pb)
+    - Simcoe County LINX Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-simcoe.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-simcoe/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-simcoe/alerts.pb)
+    - Kawartha Lindsay Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-kawartha.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-kawartha/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-kawartha/alerts.pb)
+    - Orangeville Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-orangeville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-orangeville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-orangeville/alerts.pb)
+    - Stratford Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stratford.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stratford/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stratford/alerts.pb)
+    - St Thomas Railway City Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stthomas/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stthomas/alerts.pb)
+    - Temiskaming Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
+    - Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
+    - ...
   - Québec 🏴󠁣󠁡󠁱󠁣󠁿
-    - [ ] ⏸️ [Drummondville](https://github.com/mtransitapps/ca-drummondville-transport-en-commun-bus-android/issues/1) [GTFS](https://geomatique.drummondville.ca/GTFS/GTFS_DMV.zip) ([source](https://donnees-vdrummondville.opendata.arcgis.com/documents/6a28370c2cf949d5acfb1630d404b475/about))
+    - ⏸️ [Drummondville](https://github.com/mtransitapps/ca-drummondville-transport-en-commun-bus-android/issues/1) [GTFS](https://geomatique.drummondville.ca/GTFS/GTFS_DMV.zip) ([source](https://donnees-vdrummondville.opendata.arcgis.com/documents/6a28370c2cf949d5acfb1630d404b475/about))
     <!-- - [x] [Mont-Tremblant](https://github.com/mtransitapps/ca-mont-tremblant-bus-android/issues/1) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=tcmt6w8qbuxm) RT [VP](https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=tcmt6w8qbuxm) [TU](https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=tcmt6w8qbuxm) -->
-    - [ ] MRC de Montcalm [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=mrc-montcalm) RT [VP](https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=mrc-montcalm) [TU](https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=mrc-montcalm)
+    - MRC de Montcalm [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=mrc-montcalm) RT [VP](https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=mrc-montcalm) [TU](https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=mrc-montcalm)
     <!-- - [x] [St Jean sur Richelieu](https://github.com/mtransitapps/ca-st-jean-sur-richelieu-transport-collectif-bus-android/issues/1) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=saint-jean-sur-richelieu) RT [VP](https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=saint-jean-sur-richelieu) [TU](https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=saint-jean-sur-richelieu) -->
-    - [ ] [STC de Pierre-De Saurel](https://github.com/mtransitapps/mtransit-for-android/issues/46) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=pierre-de-saurel) RT [VP](https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=pierre-de-saurel) [TU](https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=pierre-de-saurel)
-    - [ ] [Rimouski](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/177) [GTFS](https://www.donneesquebec.ca/recherche/dataset/d2d92b84-4361-42f0-81eb-3c395bc54597/resource/bd4021ba-d3ae-4d3b-b8fd-016405166761/download/gtfsrimouskibus.zip) [source](https://www.donneesquebec.ca/recherche/dataset/transport-collectif)
+    - [STC de Pierre-De Saurel](https://github.com/mtransitapps/mtransit-for-android/issues/46) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=pierre-de-saurel) RT [VP](https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=pierre-de-saurel) [TU](https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=pierre-de-saurel)
+    - [Rimouski](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/177) [GTFS](https://www.donneesquebec.ca/recherche/dataset/d2d92b84-4361-42f0-81eb-3c395bc54597/resource/bd4021ba-d3ae-4d3b-b8fd-016405166761/download/gtfsrimouskibus.zip) [source](https://www.donneesquebec.ca/recherche/dataset/transport-collectif)
     <!-- - [x] [Transcolines](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/178) [issue](https://github.com/mtransitapps/ca-outaouais-transcollines-bus-android/issues/1) [FR+EN] [GTFS](https://github.com/transcollines/gtfs/raw/master/transcollines-qc-ca.zip) [SRC](https://transcollines.ca/en/open-data/) [SRC_FR](https://transcollines.ca/donnees-ouvertes/) [RSS](https://transcollines.ca/en/feed/) [RSS_FR](https://transcollines.ca/feed/) [X](https://x.com/Transcollines1) [IG](https://www.instagram.com/transcollines/) -->
-    - [ ] Société des traversiers du Québec [GTFS](https://gtfs.traversiers.com/api/gtfs.zip) ([source](https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses))
-    <!-- - [ ] Ville de Trois-Rivières GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf -->
-    - [ ] [PLUmobile à Boischatel](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/209)
-    - [ ] MRC du Haut-Saint-Laurent [GTFS](https://gtfs-rt.infra-hubup.fr/mrchsl/current/revision/gtfs) RT [VP](https://gtfs-rt.infra-hubup.fr/mrchsl/realtime) [TU](https://gtfs-rt.infra-hubup.fr/mrchsl/realtime)
-    - [ ] [Saint-Hyacinthe](https://github.com/mtransitapps/ca-st-hyacinthe-transport-collectif-bus-android/issues/1) [GTFS](https://gtfs-rt.infra-hubup.fr/lpdlestd/current/revision/gtfs) RT [VP](https://gtfs-rt.infra-hubup.fr/lpdlestd/realtime) [TU](https://gtfs-rt.infra-hubup.fr/toutenbus/realtime)
-    - [ ] ...
+    - Société des traversiers du Québec [GTFS](https://gtfs.traversiers.com/api/gtfs.zip) ([source](https://www.donneesquebec.ca/recherche/dataset/stq-gtfs-pour-les-traverses))
+    <!-- - Ville de Trois-Rivières GTFS https://www.donneesquebec.ca/recherche/dataset/gtsf -->
+    - [PLUmobile à Boischatel](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/209)
+    - MRC du Haut-Saint-Laurent [GTFS](https://gtfs-rt.infra-hubup.fr/mrchsl/current/revision/gtfs) RT [VP](https://gtfs-rt.infra-hubup.fr/mrchsl/realtime) [TU](https://gtfs-rt.infra-hubup.fr/mrchsl/realtime)
+    <!-- - [Saint-Hyacinthe](https://github.com/mtransitapps/ca-st-hyacinthe-transport-collectif-bus-android/issues/1) [GTFS](https://gtfs-rt.infra-hubup.fr/lpdlestd/current/revision/gtfs) RT [VP](https://gtfs-rt.infra-hubup.fr/lpdlestd/realtime) [TU](https://gtfs-rt.infra-hubup.fr/toutenbus/realtime) -->
+    - ...
 - France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html)) ([starting](https://transport.data.gouv.fr/datasets/region/76?locale=fr&type=public-transit) [2](https://transport.data.gouv.fr/datasets/region/76?type=vehicles-sharing))
-  - [ ] Réseau interurbain liO Occitanie 🇫🇷 GTFS https://transport.data.gouv.fr/datasets/reseau-lio-occitanie
-  - [ ] Pony Perpignan 🚲  🇫🇷 https://proxy.transport.data.gouv.fr/resource/pony-perpignan-gbfs/gbfs.json
-  - [ ] Tisséo Toulouse 🇫🇷 GTFS https://data.toulouse-metropole.fr/explore/dataset/tisseo-gtfs/information/ [gtfs](https://www.data.gouv.fr/api/1/datasets/r/64318177-f5b5-4144-a6be-2d0f22d26c77) [gtfs-rt](https://api.tisseo.fr/opendata/gtfsrt/GtfsRt.pb)
-  - [ ] VélÔToulouse 🚲 🇫🇷 GBFS https://api.cyclocity.fr/contracts/toulouse/gbfs/v3/gbfs.json
-  - [ ] ...
+  - Réseau interurbain liO Occitanie 🇫🇷 GTFS https://transport.data.gouv.fr/datasets/reseau-lio-occitanie
+  - Pony Perpignan 🚲  🇫🇷 https://proxy.transport.data.gouv.fr/resource/pony-perpignan-gbfs/gbfs.json
+  - Tisséo Toulouse 🇫🇷 GTFS https://data.toulouse-metropole.fr/explore/dataset/tisseo-gtfs/information/ [gtfs](https://www.data.gouv.fr/api/1/datasets/r/64318177-f5b5-4144-a6be-2d0f22d26c77) [gtfs-rt](https://api.tisseo.fr/opendata/gtfsrt/GtfsRt.pb)
+  - VélÔToulouse 🚲 🇫🇷 GBFS https://api.cyclocity.fr/contracts/toulouse/gbfs/v3/gbfs.json
+  - ...
 
 -----
 
