@@ -1,23 +1,23 @@
 # Agencies data sources
 
-- Mobility Database (fka TransitFeeds) by MobilityData: https://mobilitydatabase.org/
-- Transitand by Interline: https://www.transit.land/ [github.com/transitland/transitland-atlas](https://github.com/transitland/transitland-atlas/tree/main/feeds)
+- [Mobility Database](https://mobilitydatabase.org/) (fka TransitFeeds) [🗃️](https://github.com/MobilityData/mobility-database-catalogs/tree/main/catalogs/sources/gtfs)
+- [Transitand](https://www.transit.land/) by Interline [🗃️](https://github.com/transitland/transitland-atlas/tree/main/feeds)
 
 -----
 
-- Données Québec 🏴󠁣󠁡󠁱󠁣󠁿🇨🇦: https://www.donneesquebec.ca/recherche/group/transport?tags=Transport+en+commun
-- Open Gov Portal 🇨🇦: https://open.canada.ca/data/en/dataset/b8241e15-2872-4a63-9d36-3083d03e8474 [XLSx](https://ftp.maps.canada.ca/pub/infc/Public-transit_Transport-en-commun/canadian_public_transit_systems/gtfs_sources.xlsx)
-- JCDecaux 🇪🇺 🚲 GBFS: https://developer.jcdecaux.com/#/gbfs?page=usage
-- PAN 🇫🇷 by French Gov: https://transport.data.gouv.fr/
+- [Données Québec](https://www.donneesquebec.ca/recherche/group/transport?tags=Transport+en+commun) 🏴󠁣󠁡󠁱󠁣󠁿🇨🇦 
+- [Open Gov Portal](https://open.canada.ca/data/en/dataset/b8241e15-2872-4a63-9d36-3083d03e8474) 🇨🇦 [XLSx](https://ftp.maps.canada.ca/pub/infc/Public-transit_Transport-en-commun/canadian_public_transit_systems/gtfs_sources.xlsx)
+- [JCDecaux](https://developer.jcdecaux.com/#/gbfs?page=usage) 🇪🇺 🚲 GBFS
+- [PAN](https://transport.data.gouv.fr/) 🇫🇷 by French Gov
 
 -----
 
-- Chrono SAEIV 🏴󠁣󠁡󠁱󠁣󠁿🇨🇦: https://portail-developpeur.chrono-saeiv.com/
-- STM 🏴󠁣󠁡󠁱󠁣󠁿🇨🇦: https://portail.developpeurs.stm.info/
-- TTC 🏴󠁣󠁡󠁯󠁮󠁿🇨🇦: https://gtfsrt.ttc.ca/
-- TransLink 🏴󠁣󠁡󠁢󠁣󠁿🇨🇦: https://www.translink.ca/developer
-- OCTranspo 🏴󠁣󠁡󠁯󠁮󠁿🇨🇦: https://nextrip-public-api.developer.azure-api.net/
-- [BC Transit](https://github.com/mtransitapps/mtransit-for-android/issues/225) 🏴󠁣󠁡󠁢󠁣󠁿🇨🇦: https://www.bctransit.com/open-data/
+- [Chrono SAEIV](https://portail-developpeur.chrono-saeiv.com/) 🏴󠁣󠁡󠁱󠁣󠁿🇨🇦
+- [STM](https://portail.developpeurs.stm.info/) 🏴󠁣󠁡󠁱󠁣󠁿🇨🇦
+- [TTC](https://gtfsrt.ttc.ca/) 🏴󠁣󠁡󠁯󠁮󠁿🇨🇦
+- [TransLink](https://www.translink.ca/developer) 🏴󠁣󠁡󠁢󠁣󠁿🇨🇦
+- [OCTranspo](https://nextrip-public-api.developer.azure-api.net/) 🏴󠁣󠁡󠁯󠁮󠁿🇨🇦
+- [BC Transit](https://www.bctransit.com/open-data/) 🏴󠁣󠁡󠁢󠁣󠁿🇨🇦
 
 -----
 
