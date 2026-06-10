@@ -4,6 +4,7 @@
 - Pick project directory ID: 
 > 2 letter country code + location + agency name + transport mode 
 (xx-location-transit-agency-bus)
+- Template repository: https://github.com/mtransitapps/xx-location-transit-agency-type-android
 <!-- TODO: template git repo -->
 - _(Alternative: use an existing module repo code as a template/starting point)_
 - [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/xx-location-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README & LICENSE to have 1 commit on the default branch <!-- or use `git commit --allow-empty -m "First commit" & git push` after cloning --> ([gh repo create](https://cli.github.com/manual/gh_repo_create))
