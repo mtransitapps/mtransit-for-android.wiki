@@ -304,6 +304,8 @@ gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEA
 
 ## `Setup` issue template
 
+- [xx-location-transit-agency-type-android/ISSUE_TEMPLATE/module-setup.yml](https://github.com/mtransitapps/xx-location-transit-agency-type-android/blob/master/.github/ISSUE_TEMPLATE/module-setup.yml)
+
 ```
 - [ ] Created initial `Setup` PR with agency module configuration [ℹ️](https://github.com/mtransitapps/mtransit-for-android/wiki/HowToAddNewTransitAgencyModule#agency-config-setup)
 - [ ] [Generated screenshots](../actions/workflows/mt-record-screenshots.yml) _during service hours_
