@@ -23,9 +23,13 @@
 
 Transit agencies data to be added ([project](https://github.com/orgs/mtransitapps/projects/9/views/1)):
 - Canada 🇨🇦
+  - Maritime Bus [back](https://github.com/mtransitapps/ca-maritime-bus-android) [GTFS](https://data.trilliumtransit.com/gtfs/maritimebus-ca/maritimebus-ca.zip)
   - Alberta 🏴󠁣󠁡󠁡󠁢󠁿
     - Medicine Hat Transit [GTFS](https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/) RT [TU](https://medicinehat.tmix.se/gtfs-realtime/tripupdates.pb) [V](https://medicinehat.tmix.se/gtfs-realtime/vehicleupdates.pb) [A](https://medicinehat.tmix.se/gtfs-realtime/alerts.pb)
     - ...
+  - British Columbia 🏴󠁣󠁡󠁢󠁣󠁿 :
+    - BC Ferries [GTFS](http://data.trilliumtransit.com/gtfs/bcferries-bc-ca/bcferries-bc-ca.zip)
+    - Hullo Ferries [GTFS](https://hullo.com/gtfs/gtfs-hullo.zip)
   - Ontario 🏴󠁣󠁡󠁯󠁮󠁿
     <!-- - [x] [Orillia Transit](https://github.com/mtransitapps/ca-orillia-transit-bus-android/issues/1) GTFS+RT: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-orillia.zip) -->
     - Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
@@ -39,6 +43,10 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
     - Temiskaming Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
     - Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
     - ...
+  - New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
+    - Miramichi Transit [GTFS](http://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip) [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
+  - Prince Edward Island 🏴󠁣󠁡󠁰󠁥󠁿
+    - Charlottetown T3 Transit [GTFS](https://data.trilliumtransit.com/gtfs/coachatlantic-pe-ca/coachatlantic-pe-ca.zip)
   - Québec 🏴󠁣󠁡󠁱󠁣󠁿
     <!-- - [Drummondville](https://github.com/mtransitapps/ca-drummondville-transport-en-commun-bus-android/issues/1) [GTFS](https://geomatique.drummondville.ca/GTFS/GTFS_DMV.zip) ([source](https://donnees-vdrummondville.opendata.arcgis.com/documents/6a28370c2cf949d5acfb1630d404b475/about)) -->
     <!-- - [x] [Mont-Tremblant](https://github.com/mtransitapps/ca-mont-tremblant-bus-android/issues/1) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=tcmt6w8qbuxm) RT [VP](https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=tcmt6w8qbuxm) [TU](https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=tcmt6w8qbuxm) -->
