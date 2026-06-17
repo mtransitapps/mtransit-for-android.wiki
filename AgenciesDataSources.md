@@ -47,7 +47,6 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
   - Québec 🏴󠁣󠁡󠁱󠁣󠁿
     - 🛑 [MRC de Joliette](https://github.com/mtransitapps/mtransit-for-android/issues/247) [SOURCE](https://mrcjoliette.qc.ca/transport-mrc-joliette/gtfs/) [GTFS](https://mrcjoliette-my.sharepoint.com/:u:/r/personal/direction_mrcjoliette_qc_ca/Documents/TERMINUS%20CIRCUIT%20SITE%20WEB/gtfs_MRCJoliette.zip?csf=1&web=1&e=YWuITp) 🔐
     - 🛑 [STTR Trois-Rivières](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/210) GTFS🕸️ [source](https://www.donneesquebec.ca/recherche/dataset/gtsf) [fare](https://sttr.qc.ca/tarifs-et-depositaires/) [contact](https://sttr.qc.ca/nous-joindre/)
-    - Ville de Rouyn-Noranda [source](https://www.donneesquebec.ca/recherche/dataset/transport-en-commun-gtfs) [gtfs](https://www.donneesquebec.ca/recherche/dataset/41ae2192-51ec-4e20-9a1a-6dd1ffd43777/resource/c08636e0-5ce0-4bcf-9fb3-e3be76665c84/download/gtfs.zip) 
     - 🛑 Saguenay STS
     - Saguenay Accès Vélo [GBFS](https://saguenay.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json)
     - [PLUmobile à Boischatel](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/209) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=boischatel)
