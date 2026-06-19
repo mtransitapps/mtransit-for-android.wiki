@@ -26,6 +26,7 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
   - Maritime Bus [back](https://github.com/mtransitapps/ca-maritime-bus-android) [GTFS](https://data.trilliumtransit.com/gtfs/maritimebus-ca/maritimebus-ca.zip)
   - Alberta 🏴󠁣󠁡󠁡󠁢󠁿
     - Medicine Hat Transit [GTFS](https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/) RT [TU](https://medicinehat.tmix.se/gtfs-realtime/tripupdates.pb) [V](https://medicinehat.tmix.se/gtfs-realtime/vehicleupdates.pb) [A](https://medicinehat.tmix.se/gtfs-realtime/alerts.pb)
+    - RMWB Transit [GTFS](https://rmwb-gtfsrt.civilia.ca/gtfs) RT [VP](https://rmwb-gtfsrt.civilia.ca/pb/vehiclePositions.pb) [TU](https://rmwb-gtfsrt.civilia.ca/pb/tripUpdates.pb) [fares](https://www.rmwb.ca/programs-and-services/transit/fares-and-passes/)
   - British Columbia 🏴󠁣󠁡󠁢󠁣󠁿 :
     - BC Ferries [GTFS](http://data.trilliumtransit.com/gtfs/bcferries-bc-ca/bcferries-bc-ca.zip)
     - Hullo Ferries [GTFS](https://hullo.com/gtfs/gtfs-hullo.zip)
