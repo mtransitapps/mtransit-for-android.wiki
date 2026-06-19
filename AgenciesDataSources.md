@@ -21,7 +21,8 @@
 
 -----
 
-Transit agencies data to be added ([project](https://github.com/orgs/mtransitapps/projects/9/views/1)):
+# Add new agencies ([project](https://github.com/orgs/mtransitapps/projects/9/views/1)):
+
 ## Canada 🇨🇦
 - Maritime Bus [back](https://github.com/mtransitapps/ca-maritime-bus-android) [GTFS](https://data.trilliumtransit.com/gtfs/maritimebus-ca/maritimebus-ca.zip)
 - Rider Express bus [GTFS](https://riderexpress.ticpoi.com/public/routes/gtfs) [contact](https://riderexpress.ca/contact-us/) [RSS](view-source:https://riderexpress.ca/feed/)
@@ -29,15 +30,20 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
 #### Alberta 🏴󠁣󠁡󠁡󠁢󠁿
 - Medicine Hat Transit [GTFS](https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/) RT [TU](https://medicinehat.tmix.se/gtfs-realtime/tripupdates.pb) [V](https://medicinehat.tmix.se/gtfs-realtime/vehicleupdates.pb) [A](https://medicinehat.tmix.se/gtfs-realtime/alerts.pb)
 - RMWB Transit [GTFS](https://rmwb-gtfsrt.civilia.ca/gtfs) RT [VP](https://rmwb-gtfsrt.civilia.ca/pb/vehiclePositions.pb) [TU](https://rmwb-gtfsrt.civilia.ca/pb/tripUpdates.pb) [fares](https://www.rmwb.ca/programs-and-services/transit/fares-and-passes/)
+
 #### British Columbia 🏴󠁣󠁡󠁢󠁣󠁿
 - BC Ferries [GTFS](http://data.trilliumtransit.com/gtfs/bcferries-bc-ca/bcferries-bc-ca.zip)
 - Hullo Ferries [GTFS](https://hullo.com/gtfs/gtfs-hullo.zip)
+
 #### New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
 - Miramichi Transit [GTFS](http://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip) [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
+
 #### Northwest Territories 🏴󠁣󠁡󠁮󠁴󠁿
 - Yellowknife Transit [GTFS](https://passio3.com/yellowknife/passioTransit/gtfs/google_transit.zip) RT [VP](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/vehiclePositions) [TU](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/tripUpdates) [A](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/serviceAlerts) [fares](https://www.yellowknife.ca/transit/fares) [contact](https://www.yellowknife.ca/transit#:~:text=Contact%20Us)
+
 #### Nova Scotia
 - Tidal Transit (fka Kings Transit) [fares](https://kbus.ca/buy-tickets/) [contact](https://kbus.ca/contact-us/) [bluesky](https://bsky.app/profile/tidaltransit.bsky.social) [IG](https://www.instagram.com/kingstransit/)
+
 #### Ontario 🏴󠁣󠁡󠁯󠁮󠁿
 - Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
 - Midland Penetanguishene Transit Service (Mid-Pen Transit) [GTFS](https://midland.usetransit.com/api/1/public/gtfs/2/gtfs.zip?token=64186b9ee7bea60d7638268206162c0c9c1a3f49e)
@@ -57,16 +63,19 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
 - St Thomas Railway City Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stthomas/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stthomas/alerts.pb)
 - Temiskaming Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
 - Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
+
 #### Prince Edward Island 🏴󠁣󠁡󠁰󠁥󠁿
 - Charlottetown T3 Transit [GTFS](https://data.trilliumtransit.com/gtfs/coachatlantic-pe-ca/coachatlantic-pe-ca.zip)
+
 #### Québec 🏴󠁣󠁡󠁱󠁣󠁿
 - 🛑 [MRC de Joliette](https://github.com/mtransitapps/mtransit-for-android/issues/247) [SOURCE](https://mrcjoliette.qc.ca/transport-mrc-joliette/gtfs/) [GTFS](https://mrcjoliette-my.sharepoint.com/:u:/r/personal/direction_mrcjoliette_qc_ca/Documents/TERMINUS%20CIRCUIT%20SITE%20WEB/gtfs_MRCJoliette.zip?csf=1&web=1&e=YWuITp) 🔐
 - 🛑 [STTR Trois-Rivières](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/210) GTFS🕸️ [source](https://www.donneesquebec.ca/recherche/dataset/gtsf) [fare](https://sttr.qc.ca/tarifs-et-depositaires/) [contact](https://sttr.qc.ca/nous-joindre/)
 - 🛑 Saguenay STS
 - MRC Nicolet Yamaska Bili [GTFS](https://avecbili.ca/wp/wp-content/uploads/2024/04/BILI_GTFS.zip)
 - Intercar [GTFS](https://gtfs.keolis.ca/gtfs.zip) [contact-fr](https://intercar.ca/fr/contact)
-- Saguenay Accès Vélo [GBFS](https://saguenay.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json)
 - [PLUmobile à Boischatel](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/209) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=boischatel)
+- Saguenay Accès Vélo [GBFS](https://saguenay.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json)
+
 #### Saskatchewan 🏴󠁣󠁡󠁳󠁫󠁿
 - Moose Jaw Transit [GTFS](https://moosejaw.ca/wp-content/uploads/2023/11/moosejaw-GTFS.zip)
 - Prince Albert Transit [GTFS](https://www.citypa.ca/en/parking-streets-and-transportation/resources/Transit/2025-01-02-Google-Transit-GTFS.zip) [fares](https://www.citypa.ca/parking-streets-and-transportation/transit/fares-and-passes/)
