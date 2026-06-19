@@ -50,7 +50,6 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
     - 🛑 Saguenay STS
     - Saguenay Accès Vélo [GBFS](https://saguenay.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json)
     - [PLUmobile à Boischatel](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/209) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=boischatel)
-    - [MRC du Haut-Saint-Laurent](https://github.com/mtransitapps/mtransit-for-android/issues/248) [GTFS](https://gtfs-rt.infra-hubup.fr/mrchsl/current/revision/gtfs) RT [VP](https://gtfs-rt.infra-hubup.fr/mrchsl/realtime) [TU](https://gtfs-rt.infra-hubup.fr/mrchsl/realtime)
   - Saskatchewan 🏴󠁣󠁡󠁳󠁫󠁿
     - Moose Jaw Transit [GTFS](https://moosejaw.ca/wp-content/uploads/2023/11/moosejaw-GTFS.zip)
 - France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html)) ([starting](https://transport.data.gouv.fr/datasets/region/76?locale=fr&type=public-transit) [2](https://transport.data.gouv.fr/datasets/region/76?type=vehicles-sharing))
