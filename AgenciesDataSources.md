@@ -53,7 +53,6 @@
 - Simcoe County LINX Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-simcoe.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-simcoe/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-simcoe/alerts.pb)
 - Kawartha Lindsay Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-kawartha.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-kawartha/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-kawartha/alerts.pb)
 - Middlesex County Connect [GTFS](https://drive.google.com/drive/folders/1iz7wrnSoWXY_mwAVFVJdL_I0Rv6Ui5Mm) [source](https://www.middlesex.ca/faq#:~:text=GTFS%20Feed)
-- 🔴 Perth County - PC Connect Transit System [GTFS](https://www.perthcounty.ca/en/living-here/resources/files/Transportation/PCConnect_GTFS.zip)🕸️
 - North Bay Transit [GTFS](https://northbay.tmix.se/gtfs/gtfs.zip) RT [VP](https://northbay.tmix.se/gtfs-realtime/vehicleupdates.pb) [TU](https://northbay.tmix.se/gtfs-realtime/tripupdates.pb) [A](https://northbay.tmix.se/gtfs-realtime/alerts.pb) [fares](https://northbay.ca/services-payments/north-bay-transit/transit-fares-passes/) [contact](https://northbay.ca/services-payments/north-bay-transit/transit-routes-schedules/#:~:text=Contact)
 - Orangeville Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-orangeville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-orangeville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-orangeville/alerts.pb)
 - Ontario Northland [GTFS](https://ontarionorthland.tmix.se/gtfs/gtfs.zip) RT [VP](https://ontarionorthland.tmix.se/gtfs-realtime/vehicleupdates.pb) [TU](https://ontarionorthland.tmix.se/gtfs-realtime/tripupdates.pb) [A](https://ontarionorthland.tmix.se/gtfs-realtime/alerts.pb)
@@ -63,18 +62,19 @@
 - St Thomas Railway City Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stthomas/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stthomas/alerts.pb)
 - Temiskaming Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
 - Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
+- 🔴 Perth County - PC Connect Transit System [GTFS](https://www.perthcounty.ca/en/living-here/resources/files/Transportation/PCConnect_GTFS.zip)🕸️
 
 #### Prince Edward Island 🏴󠁣󠁡󠁰󠁥󠁿
 - Charlottetown T3 Transit [GTFS](https://data.trilliumtransit.com/gtfs/coachatlantic-pe-ca/coachatlantic-pe-ca.zip)
 
 #### Québec 🏴󠁣󠁡󠁱󠁣󠁿
-- 🛑 [MRC de Joliette](https://github.com/mtransitapps/mtransit-for-android/issues/247) [SOURCE](https://mrcjoliette.qc.ca/transport-mrc-joliette/gtfs/) [GTFS](https://mrcjoliette-my.sharepoint.com/:u:/r/personal/direction_mrcjoliette_qc_ca/Documents/TERMINUS%20CIRCUIT%20SITE%20WEB/gtfs_MRCJoliette.zip?csf=1&web=1&e=YWuITp) 🔐
-- 🛑 [STTR Trois-Rivières](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/210) GTFS🕸️ [source](https://www.donneesquebec.ca/recherche/dataset/gtsf) [fare](https://sttr.qc.ca/tarifs-et-depositaires/) [contact](https://sttr.qc.ca/nous-joindre/)
-- 🛑 Saguenay STS
 - MRC Nicolet Yamaska Bili [GTFS](https://avecbili.ca/wp/wp-content/uploads/2024/04/BILI_GTFS.zip)
 - Intercar [GTFS](https://gtfs.keolis.ca/gtfs.zip) [contact-fr](https://intercar.ca/fr/contact)
 - [PLUmobile à Boischatel](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/209) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=boischatel)
 - Saguenay Accès Vélo [GBFS](https://saguenay.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json)
+- 🛑 [MRC de Joliette](https://github.com/mtransitapps/mtransit-for-android/issues/247) [SOURCE](https://mrcjoliette.qc.ca/transport-mrc-joliette/gtfs/) [GTFS](https://mrcjoliette-my.sharepoint.com/:u:/r/personal/direction_mrcjoliette_qc_ca/Documents/TERMINUS%20CIRCUIT%20SITE%20WEB/gtfs_MRCJoliette.zip?csf=1&web=1&e=YWuITp) 🔐
+- 🛑 [STTR Trois-Rivières](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/210) GTFS🕸️ [source](https://www.donneesquebec.ca/recherche/dataset/gtsf) [fare](https://sttr.qc.ca/tarifs-et-depositaires/) [contact](https://sttr.qc.ca/nous-joindre/)
+- 🛑 Saguenay STS
 
 #### Saskatchewan 🏴󠁣󠁡󠁳󠁫󠁿
 - Moose Jaw Transit [GTFS](https://moosejaw.ca/wp-content/uploads/2023/11/moosejaw-GTFS.zip)
