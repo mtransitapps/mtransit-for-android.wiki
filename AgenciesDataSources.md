@@ -21,9 +21,9 @@
 
 -----
 
-# Add new agencies ([project](https://github.com/orgs/mtransitapps/projects/9/views/1)):
+## Add new agencies ([project](https://github.com/orgs/mtransitapps/projects/9/views/1)):
 
-## Canada 🇨🇦
+### Canada 🇨🇦
 - Maritime Bus [back](https://github.com/mtransitapps/ca-maritime-bus-android) [GTFS](https://data.trilliumtransit.com/gtfs/maritimebus-ca/maritimebus-ca.zip)
 - Rider Express bus [GTFS](https://riderexpress.ticpoi.com/public/routes/gtfs) [contact](https://riderexpress.ca/contact-us/) [RSS](view-source:https://riderexpress.ca/feed/)
 
