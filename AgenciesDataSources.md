@@ -34,6 +34,8 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
     - Miramichi Transit [GTFS](http://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip) [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
   - Northwest Territories 🏴󠁣󠁡󠁮󠁴󠁿
     - Yellowknife Transit [GTFS](https://passio3.com/yellowknife/passioTransit/gtfs/google_transit.zip) RT [VP](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/vehiclePositions) [TU](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/tripUpdates) [A](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/serviceAlerts) [fares](https://www.yellowknife.ca/transit/fares) [contact](https://www.yellowknife.ca/transit#:~:text=Contact%20Us)
+  - Nova Scotia
+    - Tidal Transit (fka Kings Transit) [fares](https://kbus.ca/buy-tickets/) [contact](https://kbus.ca/contact-us/) [bluesky](https://bsky.app/profile/tidaltransit.bsky.social) [IG](https://www.instagram.com/kingstransit/)
   - Ontario 🏴󠁣󠁡󠁯󠁮󠁿
     - Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
     - Sarnia Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-sarnia/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-sarnia/alerts.pb)
