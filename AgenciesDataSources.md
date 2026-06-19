@@ -24,6 +24,7 @@
 Transit agencies data to be added ([project](https://github.com/orgs/mtransitapps/projects/9/views/1)):
 - Canada 🇨🇦
   - Maritime Bus [back](https://github.com/mtransitapps/ca-maritime-bus-android) [GTFS](https://data.trilliumtransit.com/gtfs/maritimebus-ca/maritimebus-ca.zip)
+  - Rider Express bus [GTFS](https://riderexpress.ticpoi.com/public/routes/gtfs) [contact](https://riderexpress.ca/contact-us/) [RSS](view-source:https://riderexpress.ca/feed/)
   - Alberta 🏴󠁣󠁡󠁡󠁢󠁿
     - Medicine Hat Transit [GTFS](https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/) RT [TU](https://medicinehat.tmix.se/gtfs-realtime/tripupdates.pb) [V](https://medicinehat.tmix.se/gtfs-realtime/vehicleupdates.pb) [A](https://medicinehat.tmix.se/gtfs-realtime/alerts.pb)
     - RMWB Transit [GTFS](https://rmwb-gtfsrt.civilia.ca/gtfs) RT [VP](https://rmwb-gtfsrt.civilia.ca/pb/vehiclePositions.pb) [TU](https://rmwb-gtfsrt.civilia.ca/pb/tripUpdates.pb) [fares](https://www.rmwb.ca/programs-and-services/transit/fares-and-passes/)
@@ -53,10 +54,14 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
     - 🛑 [MRC de Joliette](https://github.com/mtransitapps/mtransit-for-android/issues/247) [SOURCE](https://mrcjoliette.qc.ca/transport-mrc-joliette/gtfs/) [GTFS](https://mrcjoliette-my.sharepoint.com/:u:/r/personal/direction_mrcjoliette_qc_ca/Documents/TERMINUS%20CIRCUIT%20SITE%20WEB/gtfs_MRCJoliette.zip?csf=1&web=1&e=YWuITp) 🔐
     - 🛑 [STTR Trois-Rivières](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/210) GTFS🕸️ [source](https://www.donneesquebec.ca/recherche/dataset/gtsf) [fare](https://sttr.qc.ca/tarifs-et-depositaires/) [contact](https://sttr.qc.ca/nous-joindre/)
     - 🛑 Saguenay STS
+    - MRC Nicolet Yamaska Bili [GTFS](https://avecbili.ca/wp/wp-content/uploads/2024/04/BILI_GTFS.zip)
+    - Intercar [GTFS](https://gtfs.keolis.ca/gtfs.zip) [contact-fr](https://intercar.ca/fr/contact)
     - Saguenay Accès Vélo [GBFS](https://saguenay.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json)
     - [PLUmobile à Boischatel](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/209) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=boischatel)
   - Saskatchewan 🏴󠁣󠁡󠁳󠁫󠁿
     - Moose Jaw Transit [GTFS](https://moosejaw.ca/wp-content/uploads/2023/11/moosejaw-GTFS.zip)
+    - Prince Albert Transit [GTFS](https://www.citypa.ca/en/parking-streets-and-transportation/resources/Transit/2025-01-02-Google-Transit-GTFS.zip) [fares](https://www.citypa.ca/parking-streets-and-transportation/transit/fares-and-passes/)
+
 - France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html)) ([starting](https://transport.data.gouv.fr/datasets/region/76?locale=fr&type=public-transit) [2](https://transport.data.gouv.fr/datasets/region/76?type=vehicles-sharing))
   - Réseau interurbain liO Occitanie 🇫🇷 GTFS https://transport.data.gouv.fr/datasets/reseau-lio-occitanie
   - Pony Perpignan 🚲  🇫🇷 https://proxy.transport.data.gouv.fr/resource/pony-perpignan-gbfs/gbfs.json
