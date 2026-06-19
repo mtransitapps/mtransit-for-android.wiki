@@ -81,10 +81,10 @@
 - Prince Albert Transit [GTFS](https://www.citypa.ca/en/parking-streets-and-transportation/resources/Transit/2025-01-02-Google-Transit-GTFS.zip) [fares](https://www.citypa.ca/parking-streets-and-transportation/transit/fares-and-passes/)
 
 ### France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html)) ([starting](https://transport.data.gouv.fr/datasets/region/76?locale=fr&type=public-transit) [2](https://transport.data.gouv.fr/datasets/region/76?type=vehicles-sharing))
-  - Réseau interurbain liO Occitanie 🇫🇷 GTFS https://transport.data.gouv.fr/datasets/reseau-lio-occitanie
-  - Pony Perpignan 🚲  🇫🇷 https://proxy.transport.data.gouv.fr/resource/pony-perpignan-gbfs/gbfs.json
-  - Tisséo Toulouse 🇫🇷 GTFS https://data.toulouse-metropole.fr/explore/dataset/tisseo-gtfs/information/ [gtfs](https://www.data.gouv.fr/api/1/datasets/r/64318177-f5b5-4144-a6be-2d0f22d26c77) [gtfs-rt](https://api.tisseo.fr/opendata/gtfsrt/GtfsRt.pb)
-  - VélÔToulouse 🚲 🇫🇷 GBFS https://api.cyclocity.fr/contracts/toulouse/gbfs/v3/gbfs.json
+  - Réseau interurbain liO Occitanie 🇫🇷 [GTFS](https://app.mecatran.com/utw/ws/gtfsfeed/static/lio?apiKey=2b160d626f783808095373766f18714901325e45&type=gtfs_lio) [source](https://transport.data.gouv.fr/datasets/reseau-lio-occitanie)
+  - Pony Perpignan 🚲  🇫🇷 [GBFS](https://proxy.transport.data.gouv.fr/resource/pony-perpignan-gbfs/gbfs.json)
+  - Tisséo Toulouse 🇫🇷 [source](https://data.toulouse-metropole.fr/explore/dataset/tisseo-gtfs/information/) [GTFS](https://www.data.gouv.fr/api/1/datasets/r/64318177-f5b5-4144-a6be-2d0f22d26c77) [RT](https://api.tisseo.fr/opendata/gtfsrt/GtfsRt.pb)
+  - VélÔToulouse 🚲 🇫🇷 [GBFS](https://api.cyclocity.fr/contracts/toulouse/gbfs/v3/gbfs.json)
   - ...
 
 -----
