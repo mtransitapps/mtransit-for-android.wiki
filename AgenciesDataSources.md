@@ -30,7 +30,9 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
   - British Columbia 🏴󠁣󠁡󠁢󠁣󠁿 :
     - BC Ferries [GTFS](http://data.trilliumtransit.com/gtfs/bcferries-bc-ca/bcferries-bc-ca.zip)
     - Hullo Ferries [GTFS](https://hullo.com/gtfs/gtfs-hullo.zip)
-  - Northwest Territories
+  - New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
+    - Miramichi Transit [GTFS](http://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip) [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
+  - Northwest Territories 🏴󠁣󠁡󠁮󠁴󠁿
     - Yellowknife Transit [GTFS](https://passio3.com/yellowknife/passioTransit/gtfs/google_transit.zip) RT [VP](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/vehiclePositions) [TU](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/tripUpdates) [A](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/serviceAlerts) [fares](https://www.yellowknife.ca/transit/fares) [contact](https://www.yellowknife.ca/transit#:~:text=Contact%20Us)
   - Ontario 🏴󠁣󠁡󠁯󠁮󠁿
     - Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
@@ -43,8 +45,6 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
     - St Thomas Railway City Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stthomas/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stthomas/alerts.pb)
     - Temiskaming Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
     - Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
-  - New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
-    - Miramichi Transit [GTFS](http://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip) [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
   - Prince Edward Island 🏴󠁣󠁡󠁰󠁥󠁿
     - Charlottetown T3 Transit [GTFS](https://data.trilliumtransit.com/gtfs/coachatlantic-pe-ca/coachatlantic-pe-ca.zip)
   - Québec 🏴󠁣󠁡󠁱󠁣󠁿
