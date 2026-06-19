@@ -30,6 +30,8 @@ Transit agencies data to be added ([project](https://github.com/orgs/mtransitapp
   - British Columbia 🏴󠁣󠁡󠁢󠁣󠁿 :
     - BC Ferries [GTFS](http://data.trilliumtransit.com/gtfs/bcferries-bc-ca/bcferries-bc-ca.zip)
     - Hullo Ferries [GTFS](https://hullo.com/gtfs/gtfs-hullo.zip)
+  - Northwest Territories
+    - Yellowknife Transit [GTFS](https://passio3.com/yellowknife/passioTransit/gtfs/google_transit.zip) RT [VP](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/vehiclePositions) [TU](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/tripUpdates) [A](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/serviceAlerts) [fares](https://www.yellowknife.ca/transit/fares) [contact](https://www.yellowknife.ca/transit#:~:text=Contact%20Us)
   - Ontario 🏴󠁣󠁡󠁯󠁮󠁿
     - Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
     - Sarnia Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-sarnia/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-sarnia/alerts.pb)
