@@ -70,7 +70,7 @@
 #### Québec 🏴󠁣󠁡󠁱󠁣󠁿
 - MRC Nicolet Yamaska Bili [GTFS](https://avecbili.ca/wp/wp-content/uploads/2024/04/BILI_GTFS.zip)
 - Intercar [GTFS](https://gtfs.keolis.ca/gtfs.zip) [contact-fr](https://intercar.ca/fr/contact)
-- [PLUmobile à Boischatel](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/209) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=boischatel)
+- [PLUmobile](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/209) [GTFS](https://zenbus.net/gtfs/static/download.zip?dataset=boischatel) RT [VP](https://zenbus.net/gtfs/rt/poll.proto?file=vp&dataset=boischatel) [TU](https://zenbus.net/gtfs/rt/poll.proto?file=tu&dataset=boischatel)
 - Saguenay Accès Vélo [GBFS](https://saguenay.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json)
 - 🛑 [MRC de Joliette](https://github.com/mtransitapps/mtransit-for-android/issues/247) [SOURCE](https://mrcjoliette.qc.ca/transport-mrc-joliette/gtfs/) [GTFS](https://mrcjoliette-my.sharepoint.com/:u:/r/personal/direction_mrcjoliette_qc_ca/Documents/TERMINUS%20CIRCUIT%20SITE%20WEB/gtfs_MRCJoliette.zip?csf=1&web=1&e=YWuITp) 🔐
 - 🛑 [STTR Trois-Rivières](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/210) GTFS🕸️ [source](https://www.donneesquebec.ca/recherche/dataset/gtsf) [fare](https://sttr.qc.ca/tarifs-et-depositaires/) [contact](https://sttr.qc.ca/nous-joindre/)
