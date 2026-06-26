@@ -111,6 +111,9 @@
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-welland-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Welland Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_welland_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-york-region-yrt-viva-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> YRT Viva buses 🚌 (York Region) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_york_region_yrt_viva_bus)
 
+## Prince Edward Island 🏴󠁣󠁡󠁰󠁥󠁿
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-charlottetown-t3-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> T3 Transit buses 🚌 (Charlottetown) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_charlottetown_t3_transit_bus)
+
 ## Quebec 🏴󠁣󠁡󠁱󠁣󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-quebec-a-velo-bike-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> àVélo Québec bkes 🚲 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_quebec_a_velo_bike)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-mrc-nicolet-yamaska-bili-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Bili (MRC Nicolet-Yamaska) buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_mrc_nicolet_yamaska_bili_bus)
