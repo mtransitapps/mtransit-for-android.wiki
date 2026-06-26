@@ -64,8 +64,10 @@
 - Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
 - 🔴 Perth County - PC Connect Transit System [GTFS](https://www.perthcounty.ca/en/living-here/resources/files/Transportation/PCConnect_GTFS.zip)🕸️
 
+<!--
 #### Prince Edward Island 🏴󠁣󠁡󠁰󠁥󠁿
-- Charlottetown T3 Transit [GTFS](https://data.trilliumtransit.com/gtfs/coachatlantic-pe-ca/coachatlantic-pe-ca.zip)
+- ...
+-->
 
 #### Québec 🏴󠁣󠁡󠁱󠁣󠁿
 - Saguenay Accès Vélo [GBFS](https://saguenay.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json)
