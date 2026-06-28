@@ -75,6 +75,7 @@
 ## Nova Scotia 🏴󠁣󠁡󠁮󠁳󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-halifax-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Halifax Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_halifax_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-halifax-transit-ferry-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Halifax Transit ferries 🛥️ [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_halifax_transit_ferry)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-annapolis-valley-tidal-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Tidal Transit buses 🚌 (Annapolis Valley) [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_annapolis_valley_tidal_transit_bus)
 
 ## Ontario 🏴󠁣󠁡󠁯󠁮󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-barrie-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Barrie Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_barrie_transit_bus)
