@@ -78,7 +78,6 @@
 - 🛑 Saguenay STS
 
 #### Saskatchewan 🏴󠁣󠁡󠁳󠁫󠁿
-- Moose Jaw Transit [GTFS](https://moosejaw.ca/wp-content/uploads/2023/11/moosejaw-GTFS.zip)
 - Prince Albert Transit [GTFS](https://www.citypa.ca/en/parking-streets-and-transportation/resources/Transit/2025-01-02-Google-Transit-GTFS.zip) [fares](https://www.citypa.ca/parking-streets-and-transportation/transit/fares-and-passes/)
 
 ### France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html)) ([starting](https://transport.data.gouv.fr/datasets/region/76?locale=fr&type=public-transit) [2](https://transport.data.gouv.fr/datasets/region/76?type=vehicles-sharing))
