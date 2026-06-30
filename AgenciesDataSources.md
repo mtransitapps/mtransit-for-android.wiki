@@ -77,8 +77,10 @@
 - 🛑 [STTR Trois-Rivières](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/210) GTFS🕸️ [source](https://www.donneesquebec.ca/recherche/dataset/gtsf) [fare](https://sttr.qc.ca/tarifs-et-depositaires/) [contact](https://sttr.qc.ca/nous-joindre/)
 - 🛑 Saguenay STS
 
+<!--
 #### Saskatchewan 🏴󠁣󠁡󠁳󠁫󠁿
-- Prince Albert Transit [GTFS](https://www.citypa.ca/en/parking-streets-and-transportation/resources/Transit/2025-01-02-Google-Transit-GTFS.zip) [fares](https://www.citypa.ca/parking-streets-and-transportation/transit/fares-and-passes/)
+- ...
+-->
 
 ### France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html)) ([starting](https://transport.data.gouv.fr/datasets/region/76?locale=fr&type=public-transit) [2](https://transport.data.gouv.fr/datasets/region/76?type=vehicles-sharing))
   - Réseau interurbain liO Occitanie 🇫🇷 [GTFS](https://app.mecatran.com/utw/ws/gtfsfeed/static/lio?apiKey=2b160d626f783808095373766f18714901325e45&type=gtfs_lio) [source](https://transport.data.gouv.fr/datasets/reseau-lio-occitanie)
