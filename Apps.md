@@ -159,6 +159,7 @@
 
 ## Saskatchewan 🏴󠁣󠁡󠁳󠁫󠁿
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-moose-jaw-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Moose Jaw Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_moose_jaw_transit_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-prince-albert-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Prince Albert Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_prince_albert_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-regina-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Regina Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_regina_transit_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/ca-saskatoon-transit-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Saskatoon Transit buses 🚌 [Download on Google Play](https://play.google.com/store/apps/details?id=org.mtransit.android.ca_saskatoon_transit_bus)
 
