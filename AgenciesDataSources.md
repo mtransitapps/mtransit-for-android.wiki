@@ -38,8 +38,10 @@
 #### New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
 - Miramichi Transit [GTFS](http://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip) [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
 
+<!--
 #### Northwest Territories 🏴󠁣󠁡󠁮󠁴󠁿
-- Yellowknife Transit [GTFS](https://passio3.com/yellowknife/passioTransit/gtfs/google_transit.zip) RT [VP](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/vehiclePositions) [TU](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/tripUpdates) [A](https://passio3.com/yellowknife/passioTransit/gtfs/realtime/serviceAlerts) [fares](https://www.yellowknife.ca/transit/fares) [contact](https://www.yellowknife.ca/transit#:~:text=Contact%20Us)
+- ...
+-->
 
 <!--
 #### Nova Scotia 🏴󠁣󠁡󠁮󠁳󠁿
