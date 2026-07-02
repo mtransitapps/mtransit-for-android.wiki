@@ -226,7 +226,8 @@ The statistics anonymously tracked and reported by the application.
 | February  |  165,886       | 1,169,373      | 4.62           | 4,654         |
 | March     |  164,833       | 1,175,889      | 4.29           | 4,716         |
 | April     |  162,091       | 1,182,075      | 4.34           | 4,759         |
-| May       |  162,774       | 1,189,170      | 4.27           | 4,828         | <!-- TODO update Play Store data -->
+| May       |  161,991       | 1,189,170      | 4.33           | 4,828         |
+| June      |  162,547       | 1,194,877      | 4.36           | 4,887         | <!-- TODO update Play Store data -->
 
 <!-- UPDATE HERE -->
 
@@ -457,6 +458,7 @@ The statistics anonymously tracked and reported by the application.
 | March     |     8,707 | 75,692 |   763,753 |  5,162,794   |
 | April     |     8,377 | 73,949 |   749,241 |  5,201,818   |
 | May       |     9,722 | 76,144 |   783,087 |  5,740,848   |
+| June      |     9,611 | 75,514 |   758,708 |  5,621,166   |
 
 <!-- UPDATE HERE -->
 
@@ -687,6 +689,7 @@ The statistics anonymously tracked and reported by the application.
 | March     | 3,115,344  | 2,327,263   |  8,966  | CA$1.78 |
 | April     | 4,138,191  | 2,766,108   | 10,862  | CA$1.56 |
 | May       | 4,368,558  | 2,967,057   | 13,520  | CA$1.75 |
+| June      | 4,068,184  | 2,620,912   | 11,435  | CA$1.58 |
 
 <!-- UPDATE HERE -->
 
@@ -812,6 +815,7 @@ The statistics anonymously tracked and reported by the application.
 | March     |    38,869  |        38   |     8   | CA$169.56 |
 | April     |    38,866  |        33   |     5   | CA$183.22 |
 | May       |    36,229  |        30   |     6   | CA$158.96 |
+| June      |   462,665* |        43   |    11   | CA$147.09 |
 
 <!-- UPDATE HERE -->
 
@@ -822,6 +826,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | Requests   | Impressions | Clicks  | RPM       |
 |:--------- | ----------:| -----------:| -------:| ---------:|
 | May       |       409  |        13   |     5   |  CA$56.18 |
+| June      |     2,823  |        64   |    34   | CA$118.26 |
 
 <!-- UPDATE HERE -->
 
@@ -1042,6 +1047,7 @@ The statistics anonymously tracked and reported by the application.
 | March     | 314,196  |   268,271   | 1,212  | US$1.10 |
 | April     | 342,945  |   240,841   | 1,118  | US$1.07 |
 | May       | 311,334  |   250,306   | 1,164  | US$1.15 |
+| June      | 505,120  |   417,552   | 2,196  | US$1.14 |
 
 <!-- UPDATE HERE -->
 
@@ -1084,6 +1090,7 @@ The statistics anonymously tracked and reported by the application.
 | March     | 3,028,637 |   105,179   |   385  | CA$1.33 |
 | April     | 4,018,809 |   125,738   |   458  | CA$1.19 |
 | May       | 4,244,194 |   151,316   |   579  | CA$1.49 |
+| June      | 3,954,428 |   132,072   |   524  | CA$1.47 |
 
 <!-- UPDATE HERE -->
 
@@ -1126,6 +1133,7 @@ The statistics anonymously tracked and reported by the application.
 | March     |    27,838 |         5   |     2  | CA$285.94 |
 | April     |    27,423 |         8   |     4  | CA$159.75 |
 | May       |    25,842 |         3   |     3  | CA$280.22 |
+| June      |  *439,274 |        10   |     7  | CA$225.20 |
 
 <!-- UPDATE HERE -->
 
@@ -1137,6 +1145,7 @@ The statistics anonymously tracked and reported by the application.
 | Month     | Requests  | Impressions | Clicks | RPM       |
 |:--------- | ---------:| -----------:| ------:| ---------:|
 | May       |      403  |        10   |     7  |  CA$43.91 |
+| June      |    2,737  |        39   |    29  | CA$178.52 |
 
 <!-- Request = Bid Request, Impressions = Views -->
 <!-- UPDATE HERE -->
