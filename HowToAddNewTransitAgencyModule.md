@@ -179,11 +179,13 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
       https://mtransitapps.github.io/privacy
       ```
 - `Test and release`
+  - `Advanced settings`
+    - `Inline Installs` > ☑️ `Enable Inline Installs`
   - `Production`
     - 🗺️ `Countries/regions`: target All countries/regions
-  <!-- INTERNAL ONLY NOW
-  - `Testing` > `Closed testing`:
-    - `Create track` with name:
+  - `Testing`
+    - `Closed testing`: _(optional, only if not intended for immediate `Production` release)_
+      - `Create track` with name:
       ```
       Beta (Private)
       ```
@@ -196,13 +198,11 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
           ```
           https://groups.google.com/g/montransit-beta
           ```
+    <!-- INTERNAL trak is enough for team testing
     - `Alpha` > `Manage track`
       - `Testers`:
         - 🔘 Email lists: ☑️`MonTransit Alpha` & ☑️`MonTransit Team`
     -->
-  - `Advanced settings`
-    - `Inline Installs` > ☑️ `Enable Inline Installs`
-  - `Testing`
     - `Internal testing`
       - `Testers`:
         - 🔘 Email lists: ☑️`MonTransit Team`
