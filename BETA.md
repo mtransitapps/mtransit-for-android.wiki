@@ -24,6 +24,7 @@ _all available publicly_
 ### Pyrénées-Orientales
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-perpignan-sankeo-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Perpignan Sankéo buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.fr_perpignan_sankeo_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-pyrenees-orientales-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Pyrénées-Orientales liO 66 buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.fr_pyrenees_orientales_lio_bus)
 
 # United States 🇺🇸 
 
