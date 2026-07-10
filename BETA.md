@@ -21,6 +21,10 @@ _all available publicly_
 
 ## Occitanie
 
+### Haute-Garonne
+
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-haute-garonne-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Haute-Garonne liO 31 buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.fr_haute_garonne_lio_bus)
+
 ### Pyrénées-Orientales
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-perpignan-sankeo-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Perpignan Sankéo buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.fr_perpignan_sankeo_bus)
