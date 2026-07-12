@@ -21,6 +21,10 @@ _all available publicly_
 
 ## Occitanie
 
+## Ariège
+
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-ariege-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Ariège liO 09 buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.fr_ariege_lio_bus)
+
 ### Haute-Garonne
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-haute-garonne-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Haute-Garonne liO 31 buses 🚌 [Join the Google Play test](https://play.google.com/apps/testing/org.mtransit.android.fr_haute_garonne_lio_bus)
