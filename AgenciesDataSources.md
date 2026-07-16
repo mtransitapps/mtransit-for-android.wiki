@@ -64,7 +64,6 @@
 - Stratford Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stratford.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stratford/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stratford/alerts.pb)
 - St Thomas Railway City Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stthomas/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stthomas/alerts.pb)
 - Temiskaming Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
-- Timmins Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-timmins.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-timmins/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-timmins/alerts.pb)
 - 🔴 Perth County - PC Connect Transit System [GTFS](https://www.perthcounty.ca/en/living-here/resources/files/Transportation/PCConnect_GTFS.zip)🕸️
 
 <!--
