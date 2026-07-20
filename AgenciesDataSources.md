@@ -49,7 +49,6 @@
 -->
 
 #### Ontario 🏴󠁣󠁡󠁯󠁮󠁿
-- Belleville Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-belleville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-belleville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-belleville/alerts.pb) [V](https://metrolinx.tmix.se/gtfs-realtime-belleville/vehiclepositions.pb)
 - Midland Penetanguishene Transit Service (Mid-Pen Transit) [GTFS](https://midland.usetransit.com/api/1/public/gtfs/2/gtfs.zip?token=64186b9ee7bea60d7638268206162c0c9c1a3f49e)
 - Chatham Kent Transit (RideCK) [GTFS](https://ck.usetransit.com/api/1/public/gtfs/5/gtfs.zip?token=eddbcb1b954b64461!!9687922751$-$@9cc77671a2df2f^)
 - Sarnia Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-sarnia/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-sarnia/alerts.pb)
