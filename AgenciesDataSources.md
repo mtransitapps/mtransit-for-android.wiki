@@ -55,7 +55,6 @@
 - Simcoe County LINX Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-simcoe.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-simcoe/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-simcoe/alerts.pb)
 - Kawartha Lindsay Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-kawartha.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-kawartha/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-kawartha/alerts.pb)
 - Middlesex County Connect [GTFS](https://drive.google.com/drive/folders/1iz7wrnSoWXY_mwAVFVJdL_I0Rv6Ui5Mm) [source](https://www.middlesex.ca/faq#:~:text=GTFS%20Feed)
-- Orangeville Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-orangeville.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-orangeville/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-orangeville/alerts.pb)
 - Ontario Northland [GTFS](https://ontarionorthland.tmix.se/gtfs/gtfs.zip) RT [VP](https://ontarionorthland.tmix.se/gtfs-realtime/vehicleupdates.pb) [TU](https://ontarionorthland.tmix.se/gtfs-realtime/tripupdates.pb) [A](https://ontarionorthland.tmix.se/gtfs-realtime/alerts.pb)
 - Quinte Transit [GTFS](https://myride.quintetransit.ca/gtfs/google_transit.zip)
 - Ride Norfolk [GTFS](https://www.arcgis.com/sharing/rest/content/items/a0a9b1046f9e4d79a6aa0ccf7be081d9/data) [source](https://opendata.norfolkcounty.ca/datasets/a0a9b1046f9e4d79a6aa0ccf7be081d9)
