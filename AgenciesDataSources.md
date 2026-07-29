@@ -32,11 +32,11 @@
 - RMWB Transit [GTFS](https://rmwb-gtfsrt.civilia.ca/gtfs) RT [VP](https://rmwb-gtfsrt.civilia.ca/pb/vehiclePositions.pb) [TU](https://rmwb-gtfsrt.civilia.ca/pb/tripUpdates.pb) [fares](https://www.rmwb.ca/programs-and-services/transit/fares-and-passes/)
 
 #### British Columbia 🏴󠁣󠁡󠁢󠁣󠁿
-- BC Ferries [GTFS](http://data.trilliumtransit.com/gtfs/bcferries-bc-ca/bcferries-bc-ca.zip)
+- BC Ferries [GTFS](https://data.trilliumtransit.com/gtfs/bcferries-bc-ca/bcferries-bc-ca.zip)
 - Hullo Ferries [GTFS](https://hullo.com/gtfs/gtfs-hullo.zip)
 
 #### New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
-- Miramichi Transit [GTFS](http://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip) [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
+- Miramichi Transit [GTFS](https://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip) [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
 
 <!--
 #### Northwest Territories 🏴󠁣󠁡󠁮󠁴󠁿
@@ -51,16 +51,15 @@
 #### Ontario 🏴󠁣󠁡󠁯󠁮󠁿
 - Midland Penetanguishene Transit Service (Mid-Pen Transit) [GTFS](https://midland.usetransit.com/api/1/public/gtfs/2/gtfs.zip?token=64186b9ee7bea60d7638268206162c0c9c1a3f49e)
 - Chatham Kent Transit (RideCK) [GTFS](https://ck.usetransit.com/api/1/public/gtfs/5/gtfs.zip?token=eddbcb1b954b64461!!9687922751$-$@9cc77671a2df2f^)
-- Sault Ste. Marie Transit:[GTFS](https://metrolinx.tmix.se/gtfs/gtfs-sarnia.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-saultstemarie/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-saultstemarie/alerts.pb)
-- Simcoe County LINX Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-simcoe.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-simcoe/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-simcoe/alerts.pb)
-- Kawartha Lindsay Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-kawartha.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-kawartha/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-kawartha/alerts.pb)
+- Simcoe County LINX Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-simcoe.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-simcoe/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-simcoe/alerts.pb)
+- Kawartha Lindsay Transit [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-kawartha.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-kawartha/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-kawartha/alerts.pb)
 - Middlesex County Connect [GTFS](https://drive.google.com/drive/folders/1iz7wrnSoWXY_mwAVFVJdL_I0Rv6Ui5Mm) [source](https://www.middlesex.ca/faq#:~:text=GTFS%20Feed)
 - Ontario Northland [GTFS](https://ontarionorthland.tmix.se/gtfs/gtfs.zip) RT [VP](https://ontarionorthland.tmix.se/gtfs-realtime/vehicleupdates.pb) [TU](https://ontarionorthland.tmix.se/gtfs-realtime/tripupdates.pb) [A](https://ontarionorthland.tmix.se/gtfs-realtime/alerts.pb)
 - Quinte Transit [GTFS](https://myride.quintetransit.ca/gtfs/google_transit.zip)
 - Ride Norfolk [GTFS](https://www.arcgis.com/sharing/rest/content/items/a0a9b1046f9e4d79a6aa0ccf7be081d9/data) [source](https://opendata.norfolkcounty.ca/datasets/a0a9b1046f9e4d79a6aa0ccf7be081d9)
-- Stratford Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stratford.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stratford/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stratford/alerts.pb)
-- St Thomas Railway City Transit: [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stthomas/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stthomas/alerts.pb)
-- Temiskaming Transit [GTFS](http://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
+- Stratford Transit [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-stratford.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stratford/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stratford/alerts.pb)
+- St Thomas Railway City Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stthomas/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stthomas/alerts.pb)
+- Temiskaming Transit [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
 - 🔴 Perth County - PC Connect Transit System [GTFS](https://www.perthcounty.ca/en/living-here/resources/files/Transportation/PCConnect_GTFS.zip)🕸️
 
 <!--
