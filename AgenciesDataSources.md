@@ -36,7 +36,7 @@
 - Hullo Ferries [GTFS](https://hullo.com/gtfs/gtfs-hullo.zip)
 
 #### New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
-- Miramichi Transit [GTFS](https://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip) [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
+- 🔴 Miramichi Transit [GTFS](https://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip)🕸️ [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
 
 <!--
 #### Northwest Territories 🏴󠁣󠁡󠁮󠁴󠁿
