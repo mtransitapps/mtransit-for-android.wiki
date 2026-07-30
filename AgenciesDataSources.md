@@ -55,7 +55,6 @@
 - Kawartha Lindsay Transit [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-kawartha.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-kawartha/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-kawartha/alerts.pb)
 - Middlesex County Connect [GTFS](https://drive.google.com/drive/folders/1iz7wrnSoWXY_mwAVFVJdL_I0Rv6Ui5Mm) [source](https://www.middlesex.ca/faq#:~:text=GTFS%20Feed)
 - Ontario Northland [GTFS](https://ontarionorthland.tmix.se/gtfs/gtfs.zip) RT [VP](https://ontarionorthland.tmix.se/gtfs-realtime/vehicleupdates.pb) [TU](https://ontarionorthland.tmix.se/gtfs-realtime/tripupdates.pb) [A](https://ontarionorthland.tmix.se/gtfs-realtime/alerts.pb)
-- Quinte Transit [GTFS](https://myride.quintetransit.ca/gtfs/google_transit.zip)
 - Ride Norfolk [GTFS](https://www.arcgis.com/sharing/rest/content/items/a0a9b1046f9e4d79a6aa0ccf7be081d9/data) [source](https://opendata.norfolkcounty.ca/datasets/a0a9b1046f9e4d79a6aa0ccf7be081d9)
 - St Thomas Railway City Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-stthomas.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-stthomas/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-stthomas/alerts.pb)
 - Temiskaming Transit [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-temiskaming.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-temiskaming/alerts.pb)
