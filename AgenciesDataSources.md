@@ -49,7 +49,6 @@
 -->
 
 #### Ontario 🏴󠁣󠁡󠁯󠁮󠁿
-- [Brantford Transit](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/207) [GTFS](https://bt.mapstrat.com/current/google_transit.zip) RT [SA](https://bt.mapstrat.com/current/gtfrealtime_ServiceAlerts.bin) [VP](https://bt.mapstrat.com/current/gtfrealtime_VehiclePositions.bin) [TU](https://windsor.mapstrat.com/current/gtfrealtime_TripUpdates.bin) [fares](https://www.brantford.ca/transportation/brantford-transit/brantford-transit-rates/) [contact](https://www.brantford.ca/contacts-directory/#accordionGroup-sect105)
 - Midland Penetanguishene Transit Service (Mid-Pen Transit) [GTFS](https://midland.usetransit.com/api/1/public/gtfs/2/gtfs.zip?token=64186b9ee7bea60d7638268206162c0c9c1a3f49e)
 - Chatham Kent Transit (RideCK) [GTFS](https://ck.usetransit.com/api/1/public/gtfs/5/gtfs.zip?token=eddbcb1b954b64461!!9687922751$-$@9cc77671a2df2f^)
 - Simcoe County LINX Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-simcoe.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-simcoe/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-simcoe/alerts.pb)
