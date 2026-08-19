@@ -215,6 +215,10 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
               - `MD5 certificate fingerprint`: `6C:73...F0:D9`
               - `SHA-1 certificate fingerprint`: `EE:6B...F6:39`
               - `SHA-256 certificate fingerprint`: `F8:EA...DA:7A`
+            - `Upload key certificate`
+              - `MD5 certificate fingerprint`: `51:ED...43:BE`
+              - `SHA-1 certificate fingerprint`: `B7:86...75:52`
+              - `SHA-256 certificate fingerprint`: `60:3D...B4:3B`
         <!-- - Make an App bundle with (and _Upload_ it.): 
           ```
            gh workflow run mt-release.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true -f skipPublishRelease=true
