@@ -52,7 +52,6 @@
 - Midland Penetanguishene Transit Service (Mid-Pen Transit) [GTFS](https://midland.usetransit.com/api/1/public/gtfs/2/gtfs.zip?token=64186b9ee7bea60d7638268206162c0c9c1a3f49e)
 - Chatham Kent Transit (RideCK) [GTFS](https://ck.usetransit.com/api/1/public/gtfs/5/gtfs.zip?token=eddbcb1b954b64461!!9687922751$-$@9cc77671a2df2f^)
 - Simcoe County LINX Transit: [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-simcoe.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-simcoe/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-simcoe/alerts.pb)
-- Kawartha Lindsay Transit [GTFS](https://metrolinx.tmix.se/gtfs/gtfs-kawartha.zip) RT [TU](https://metrolinx.tmix.se/gtfs-realtime-kawartha/tripupdates.pb) [A](https://metrolinx.tmix.se/gtfs-realtime-kawartha/alerts.pb)
 - Middlesex County Connect [GTFS](https://drive.google.com/drive/folders/1iz7wrnSoWXY_mwAVFVJdL_I0Rv6Ui5Mm) [source](https://www.middlesex.ca/faq#:~:text=GTFS%20Feed)
 - Ontario Northland [GTFS](https://ontarionorthland.tmix.se/gtfs/gtfs.zip) RT [VP](https://ontarionorthland.tmix.se/gtfs-realtime/vehicleupdates.pb) [TU](https://ontarionorthland.tmix.se/gtfs-realtime/tripupdates.pb) [A](https://ontarionorthland.tmix.se/gtfs-realtime/alerts.pb)
 - Ride Norfolk [GTFS](https://www.arcgis.com/sharing/rest/content/items/a0a9b1046f9e4d79a6aa0ccf7be081d9/data) [source](https://opendata.norfolkcounty.ca/datasets/a0a9b1046f9e4d79a6aa0ccf7be081d9)
