@@ -41,7 +41,7 @@ git switch -C mmathieum
   - `input_url_next`: (optional) another GTFS static url for future schedule
   - `parent_agency_name`: (optional) all valid parent agency names (short -> long)
   - `parent_agency_color`: (optional) the parent agency color
-  - `pkg`: package name for Google Play Store like `org.mtransit.android.ca_location_transit_agency_bus`
+  - `pkg`: package name for Play Store like `org.mtransit.android.ca_location_transit_agency_bus`
   - `source_url`: web page URL where the GTFS static feed is shared
   - `state`: (optional) state/territories/provinces names (short -> long)
   - `gtfs`: 
