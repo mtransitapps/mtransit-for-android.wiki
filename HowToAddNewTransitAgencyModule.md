@@ -66,6 +66,8 @@ git switch -C mmathieum
       - ...
     - _(only set values when different from default)_
     - _(to add comments to the JSON config related to a field: append `_comment` the field name like `field_name_comment` for comments about `field_name`)_
+  - `lang`: (optional) language code for the agency (default: `en`)
+    - `fr`: file presence indicate that agency supports french language
   - `store`:
     - `internal`: empty file presence indicating to automation that this module is available in `Internal` channel
     <!--
@@ -302,10 +304,10 @@ gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEA
 
 ## Post production release tasks
 - Use `mt-store-channels.yml` to <!-- add an empty `/config/store/production` file to --> enable automatic app updates in `Production` channel
-- Update main app discovery:
-  - add agency inside [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json)
-  - bump version [modules_values.xml [module_db_version]](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/values/modules_values.xml) <!-- TODO: GH workflow to bump db version when modules.json is updated -->
-  - _(will be in next release, nice to have)_
+- Update [data/modules.json](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/data/modules.json) in [mtransitapps.github.io](https://github.com/mtransitapps/mtransitapps.github.io) to set `"store": "production"` for the agency module.
+<!--  - add agency inside [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json)
+  - bump version [modules_values.xml [module_db_version]](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/values/modules_values.xml)
+  -->
 - Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
 
 ## `Setup` issue template
@@ -317,12 +319,15 @@ gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEA
 - [ ] [Generated screenshots](../actions/workflows/mt-record-screenshots.yml) _during service hours_
 - [ ] [Generated images](../actions/workflows/mt-image-gen.yml)
 - [ ] [Created initial Store listing](https://play.google.com/console/developers/create-new-app) [ℹ️](https://github.com/mtransitapps/mtransit-for-android/wiki/HowToAddNewTransitAgencyModule#play-store-setup)
-- [ ] Updated [mtransitapps.github.io/data/modules.json](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/data/modules.json)
+- [ ] Added agency module to [mtransitapps.github.io/data/modules.json](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/data/modules.json)
 - [ ] [Published to store `Internal` channel](https://play.google.com/console/)
-- [ ] [Published to store `Production` channel](https://play.google.com/console/)
-- [ ] [Enabled store `Production` channel](../actions/workflows/mt-store-channels.yml) for the repo.
-- [ ] Updated recommended [modules](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json)
-- [ ] Updated [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
+- [ ] [Published to store `Production` or `Beta (Private)` channel](https://play.google.com/console/)
+- [ ] [Enabled store `Production` or `Beta (Private)` channel](../actions/workflows/mt-store-channels.yml) for the repo.
+- [ ] Updated agency module `"store"` to `"production"` or `"beta-private"` to [mtransitapps.github.io/data/modules.json](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/data/modules.json)
+- [ ] Updated [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps) or [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA)
+
+[More info](https://github.com/mtransitapps/mtransit-for-android/wiki/HowToAddNewTransitAgencyModule)
+
 ```
 <!--
 - [ ] Updated [ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md)
@@ -332,6 +337,7 @@ gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEA
 - [ ] [Enabled store `Alpha` channel](../actions/workflows/mt-store-channels.yml) for the repo
 - [ ] [Published to store `Beta (private)` channel](https://play.google.com/console/)
 - [ ] [Enabled store `Beta (private)` channel](../actions/workflows/mt-store-channels.yml) for the repo.
+- [ ] Updated recommended [modules](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json)
 - [ ] Updates [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA)
 -->
 
