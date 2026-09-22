@@ -32,7 +32,6 @@
 - RMWB Transit [GTFS](https://rmwb-gtfsrt.civilia.ca/gtfs) RT [VP](https://rmwb-gtfsrt.civilia.ca/pb/vehiclePositions.pb) [TU](https://rmwb-gtfsrt.civilia.ca/pb/tripUpdates.pb) [fares](https://www.rmwb.ca/programs-and-services/transit/fares-and-passes/)
 
 #### British Columbia 🏴󠁣󠁡󠁢󠁣󠁿
-- BC Ferries [GTFS](https://data.trilliumtransit.com/gtfs/bcferries-bc-ca/bcferries-bc-ca.zip)
 - Hullo Ferries [GTFS](https://hullo.com/gtfs/gtfs-hullo.zip)
 
 #### New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
