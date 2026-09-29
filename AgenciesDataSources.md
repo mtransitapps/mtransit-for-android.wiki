@@ -31,8 +31,10 @@
 - Medicine Hat Transit [GTFS](https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/) RT [TU](https://medicinehat.tmix.se/gtfs-realtime/tripupdates.pb) [V](https://medicinehat.tmix.se/gtfs-realtime/vehicleupdates.pb) [A](https://medicinehat.tmix.se/gtfs-realtime/alerts.pb)
 - RMWB Transit [GTFS](https://rmwb-gtfsrt.civilia.ca/gtfs) RT [VP](https://rmwb-gtfsrt.civilia.ca/pb/vehiclePositions.pb) [TU](https://rmwb-gtfsrt.civilia.ca/pb/tripUpdates.pb) [fares](https://www.rmwb.ca/programs-and-services/transit/fares-and-passes/)
 
+<!--
 #### British Columbia 🏴󠁣󠁡󠁢󠁣󠁿
-- Hullo Ferries [GTFS](https://hullo.com/gtfs/gtfs-hullo.zip)
+- ...
+-->
 
 #### New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
 - 🔴 Miramichi Transit [GTFS](https://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip)🕸️ [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
