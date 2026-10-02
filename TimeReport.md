@@ -243,3 +243,4 @@ The time spent working on this project.
 | June      |    137:45   |
 | July      |    159:45   |
 | August    |     52:15   |
+| September |     99:45   |

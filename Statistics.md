@@ -229,7 +229,8 @@ The statistics anonymously tracked and reported by the application.
 | May       |  161,991       | 1,189,170      | 4.33           | 4,828         |
 | June      |  162,256       | 1,196,361      | 4.36           | 4,887         |
 | July      |  161,216       | 1,203,929      | 4.30           | 4,941         |
-| August    |  159,056       | 1,211,835      | 4.32           | 4,975         | <!-- TODO update Play Store data -->
+| August    |  159,587       | 1,212,708      | 4.35           | 4,975         |
+| September |  159,096       | 1,220,972      | 4.40           | 5,015         | <!-- TODO update Play Store data -->
 
 <!-- UPDATE HERE -->
 
@@ -463,6 +464,7 @@ The statistics anonymously tracked and reported by the application.
 | June      |     9,611 | 75,514 |   758,708 |  5,621,166   |
 | July      |     9,963 | 75,426 |   732,699 |  5,443,767   |
 | August    |    11,283 | 77,453 |   715,131 |  5,387,797   |
+| September |    11,332 | 75,678 |   777,788 |  5,838,862   |
 
 <!-- UPDATE HERE -->
 
@@ -696,6 +698,7 @@ The statistics anonymously tracked and reported by the application.
 | June      | 4,068,184  | 2,620,912   | 11,435  | CA$1.58 |
 | July      | 4,543,600  | 2,690,605   | 11,192  | CA$1.34 |
 | August    | 4,654,830  | 2,713,589   | 10,782  | CA$1.40 |
+| September | 4,650,773  | 3,078,883   | 13,959  | CA$1.59 |
 
 <!-- UPDATE HERE -->
 
@@ -824,6 +827,7 @@ The statistics anonymously tracked and reported by the application.
 | June      |   462,665* |        43   |    11   | CA$147.09 |
 | July      | 1,224,216* |        63   |    34   | CA$143.79 |
 | August    |   922,157  |        90   |    40   | CA$158.16 |
+| September |   810,629  |        56   |    27   | CA$128.81 |
 
 <!-- UPDATE HERE -->
 
@@ -837,6 +841,7 @@ The statistics anonymously tracked and reported by the application.
 | June      |     2,823  |        64   |    34   | CA$118.26 |
 | July      |    11,426  |       336   |   224   | CA$105.48 |
 | August    |    11,232  |       529   |   365   |  CA$94.87 |
+| September |    10,931  |       686   |   323   |  CA$79.10 |
 
 <!-- UPDATE HERE -->
 
@@ -1060,6 +1065,7 @@ The statistics anonymously tracked and reported by the application.
 | June      | 505,120  |   417,552   | 2,196  | US$1.14 |
 | July      | 597,589  |   470,517   | 2,179  | US$1.00 |
 | August    | 627,588  |   481,573   | 2,151  | US$1.07 |
+| September | 559,746  |   445,176   | 1,527  | US$1.14 |
 
 <!-- UPDATE HERE -->
 
@@ -1105,6 +1111,7 @@ The statistics anonymously tracked and reported by the application.
 | June      | 3,954,428 |   132,072   |   524  | CA$1.47 |
 | July      | 4,439,597 |   164,899   |   499  | CA$1.15 |
 | August    | 4,551,783 |   123,528   |   331  | CA$1.13 |
+| September | 4,516,158 |   128,354   |   204  | CA$1.22 |
 
 <!-- UPDATE HERE -->
 
@@ -1150,6 +1157,7 @@ The statistics anonymously tracked and reported by the application.
 | June      |  *439,274 |        10   |     7  | CA$225.20 |
 | July      | 1,183,059 |         7   |     5  | CA$216.59 |
 | August    |   888,092 |        10   |     5  | CA$130.91 |
+| September |   768,665 |        17   |    14  | CA$119.92 |
 
 <!-- UPDATE HERE -->
 
@@ -1164,6 +1172,7 @@ The statistics anonymously tracked and reported by the application.
 | June      |    2,737  |        39   |    29  | CA$178.52 |
 | July      |   11,045  |       194   |   143  | CA$139.36 |
 | August    |   10,957  |       348   |   270  | CA$114.07 |
+| September |   10,574  |       512   |   396  |  CA$99.98 |
 
 <!-- Request = Bid Request, Impressions = Views -->
 <!-- UPDATE HERE -->
