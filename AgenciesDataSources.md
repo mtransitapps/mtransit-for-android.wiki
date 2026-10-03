@@ -28,7 +28,6 @@
 - Rider Express bus [GTFS](https://riderexpress.ticpoi.com/public/routes/gtfs) [contact](https://riderexpress.ca/contact-us/) [RSS](view-source:https://riderexpress.ca/feed/)
 
 #### Alberta 🏴󠁣󠁡󠁡󠁢󠁿
-- Medicine Hat Transit [GTFS](https://medicinehat.tmix.se/Tmix.Cap.TdExport.WebApi/gtfs/) RT [TU](https://medicinehat.tmix.se/gtfs-realtime/tripupdates.pb) [V](https://medicinehat.tmix.se/gtfs-realtime/vehicleupdates.pb) [A](https://medicinehat.tmix.se/gtfs-realtime/alerts.pb)
 - RMWB Transit [GTFS](https://rmwb-gtfsrt.civilia.ca/gtfs) RT [VP](https://rmwb-gtfsrt.civilia.ca/pb/vehiclePositions.pb) [TU](https://rmwb-gtfsrt.civilia.ca/pb/tripUpdates.pb) [fares](https://www.rmwb.ca/programs-and-services/transit/fares-and-passes/)
 
 <!--
