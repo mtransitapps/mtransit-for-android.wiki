@@ -24,7 +24,7 @@ By using the app, users are agreeing to be bound by the YouTube Terms of Service
  - Google Privacy Policy: https://policies.google.com/privacy
 
 ## 5. Privacy
-More information about the app's privacy policy here: https://github.com/mtransitapps/mtransit-for-android/wiki/PrivacyPolicy
+More information about the app's privacy policy here: https://mtransitapps.github.io/privacy
 
 ## 3. Changes
 
