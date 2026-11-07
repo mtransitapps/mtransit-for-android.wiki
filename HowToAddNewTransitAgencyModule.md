@@ -187,10 +187,12 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
     - 🗺️ `Countries/regions`: target All countries/regions
   - `Testing`
     - `Closed testing`: _(optional, only if not intended for immediate `Production` release)_
+      <details>
+
       - `Create track` with name:
-      ```
-      Beta (Private)
-      ```
+        ```
+        Beta (Private)
+        ```
       - `Testers`:
         - 🔘 Google Groups:
           ```
@@ -200,6 +202,8 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
           ```
           https://groups.google.com/g/montransit-beta
           ```
+
+      </details>
     <!-- INTERNAL trak is enough for team testing
     - `Alpha` > `Manage track`
       - `Testers`:
