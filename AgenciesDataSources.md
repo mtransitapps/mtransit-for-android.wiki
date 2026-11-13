@@ -27,8 +27,10 @@
 - Maritime Bus [back](https://github.com/mtransitapps/ca-maritime-bus-android) [GTFS](https://data.trilliumtransit.com/gtfs/maritimebus-ca/maritimebus-ca.zip)
 - Rider Express bus [GTFS](https://riderexpress.ticpoi.com/public/routes/gtfs) [contact](https://riderexpress.ca/contact-us/) [RSS](view-source:https://riderexpress.ca/feed/)
 
+<!--
 #### Alberta 🏴󠁣󠁡󠁡󠁢󠁿
-- RMWB Transit [GTFS](https://rmwb-gtfsrt.civilia.ca/gtfs) RT [VP](https://rmwb-gtfsrt.civilia.ca/pb/vehiclePositions.pb) [TU](https://rmwb-gtfsrt.civilia.ca/pb/tripUpdates.pb) [fares](https://www.rmwb.ca/programs-and-services/transit/fares-and-passes/)
+- ...
+-->
 
 <!--
 #### British Columbia 🏴󠁣󠁡󠁢󠁣󠁿
