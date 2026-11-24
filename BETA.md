@@ -29,6 +29,7 @@ _all available publicly_
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-haute-garonne-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Haute-Garonne liO 31 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_haute_garonne_lio_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-toulouse-tisseo-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Toulouse Tisséo buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_toulouse_tisseo_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-toulouse-tisseo-subway-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Toulouse Tisséo subways 🚇 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_toulouse_tisseo_subway)
 
 ### Hautes-Pyrénées
 
