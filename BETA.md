@@ -25,6 +25,10 @@ _all available publicly_
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-ariege-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Ariège liO 09 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_ariege_lio_bus)
 
+### Aude
+
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-aude-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Aude liO 11 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_aude_lio_bus)
+
 ### Aveyron
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-aveyron-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Aveyron liO 12 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_aveyron_lio_bus)
 
