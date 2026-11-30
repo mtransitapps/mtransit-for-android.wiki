@@ -32,6 +32,10 @@ _all available publicly_
 ### Aveyron
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-aveyron-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Aveyron liO 12 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_aveyron_lio_bus)
 
+### Gers
+
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-gers-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Gers liO 32 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_gers_lio_bus)
+
 ### Haute-Garonne
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-haute-garonne-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Haute-Garonne liO 31 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_haute_garonne_lio_bus)
