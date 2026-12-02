@@ -21,37 +21,37 @@ _all available publicly_
 
 ## Occitanie
 
-### Ariège
+### Ariège (09)
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-ariege-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Ariège liO 09 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_ariege_lio_bus)
 
-### Aude
+### Aude (11)
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-aude-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Aude liO 11 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_aude_lio_bus)
 
-### Aveyron
+### Aveyron (12)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-aveyron-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Aveyron liO 12 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_aveyron_lio_bus)
 
-### Gard
+### Gard (30)
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-gard-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Gard liO 30 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_gard_lio_bus)
 
-### Gers
-
- * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-gers-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Gers liO 32 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_gers_lio_bus)
-
-### Haute-Garonne
+### Haute-Garonne (31)
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-haute-garonne-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Haute-Garonne liO 31 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_haute_garonne_lio_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-toulouse-tisseo-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Toulouse Tisséo buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_toulouse_tisseo_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-toulouse-tisseo-subway-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Toulouse Tisséo subways 🚇 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_toulouse_tisseo_subway)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-toulouse-tisseo-light-rail-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Toulouse Tisséo tram 🚋 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.org.mtransit.android.fr_toulouse_tisseo_light_rail)
 
-### Hautes-Pyrénées
+### Gers (32)
+
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-gers-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Gers liO 32 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_gers_lio_bus)
+
+### Hautes-Pyrénées (65)
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-hautes-pyrenees-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Hautes-Pyrénées liO 65 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_hautes_pyrenees_lio_bus)
 
-### Pyrénées-Orientales
+### Pyrénées-Orientales (66)
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-perpignan-sankeo-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Perpignan Sankéo buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_perpignan_sankeo_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-pyrenees-orientales-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Pyrénées-Orientales liO 66 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_pyrenees_orientales_lio_bus)
