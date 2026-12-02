@@ -5,7 +5,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 ### ▶ 2014
 <details>
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Septembre |        CA$0.00    |         CA$0.00   |                  CA$0.00   |        **CA$0.00**                                 |
 | Octobre   |        CA$0.00    |         CA$0.00   |                  CA$0.00   |        **CA$0.00**                                 |
@@ -17,7 +17,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 ### ▶ 2015
 <details>
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |        CA$0.00    |         CA$0.00   |                  CA$0.00   |        **CA$0.00**                                 |
 | Février   |        CA$0.00    |        CA$12.67   |                  CA$0.00   |       **CA$12.67**                                 |
@@ -37,7 +37,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 ### ▶ 2016
 <details>
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |       CA$18.20    |       CA$454.15   |                CA$123.60   |      **CA$595.95**                                 |
 | Février   |       CA$32.46    |       CA$436.13   |                CA$114.54   |      **CA$583.13** ($`\color{green}+4502\%`$ 📈)   |
@@ -57,7 +57,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 ### ▶ 2017
 <details>
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |       CA$20.57    |     CA$1,309.01   |                CA$107.89   |    **CA$1,437.47** ($`\color{green}+141\%`$ 📈)    |
 | Février   |       CA$36.84    |     CA$1,085.90   |                CA$177.08   |    **CA$1,299.82** ($`\color{green}+123\%`$ 📈)    |
@@ -77,7 +77,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 ### ▶ 2018
 <details>
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |       CA$24.92    |     CA$1,725.78   |                 CA$15.68   |    **CA$1,766.38** ($`\color{green}+23\%`$ 📈)     |
 | Février   |       CA$39.95    |     CA$1,776.44   |                  CA$9.05   |    **CA$1,825.44** ($`\color{green}+40\%`$ 📈)     |
@@ -97,7 +97,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 ### ▶ 2019
 <details>
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |       CA$33.03    |     CA$3,755.97   |                CA$120.53   |    **CA$3,909.53** ($`\color{green}+121\%`$ 📈)    |
 | Février   |       CA$50.78    |     CA$3,804.53   |                 CA$50.02   |    **CA$3,905.33** ($`\color{green}+114\%`$ 📈)    |
@@ -117,7 +117,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 ### ▶ 2020
 <details>
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |       CA$36.02    |     CA$2,749.32   |                CA$470.33   |    **CA$3,255.67** ($`\color{red}-17\%`$ 📉)       |
 | Février   |       CA$44.32    |     CA$2,843.58   |                CA$455.15   |    **CA$3,343.05** ($`\color{red}-14\%`$ 📉)       |
@@ -137,7 +137,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 ### ▶ 2021
 <details>
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |       CA$41.04    |     CA$1,685.97   |                 CA$71.35   |    **CA$1,798.36** ($`\color{red}-45\%`$ 📉)       |
 | Février   |       CA$41.51    |     CA$2,064.29   |                 CA$39.54   |    **CA$2,145.34** ($`\color{red}-36\%`$ 📉)       |
@@ -157,7 +157,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 ### ▶ 2022
 <details>
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |       CA$46.06    |     CA$2,263.98   |                CA$491.27   |    **CA$2,801.31** ($`\color{green}+56\%`$ 📈)     |
 | Février   |       CA$41.14    |     CA$2,655.14   |                CA$409.98   |    **CA$3,106.26** ($`\color{green}+45\%`$ 📈)     |
@@ -177,7 +177,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 ### ▶ 2023
 <details>
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |       CA$65.56    |     CA$3,756.04   |                CA$462.69   |    **CA$4,284.29** ($`\color{green}+53\%`$ 📈)     |
 | Février   |       CA$52.33    |     CA$4,203.89   |                CA$349.58   |    **CA$4,605.80** ($`\color{green}+48\%`$ 📈)     |
@@ -197,7 +197,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 ### ▶ 2024
 <details>
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |       CA$58.33    |     CA$3,876.82   |                CA$674.84   |    **CA$4,609.99** ($`\color{green}+8\%`$ 📈)      |
 | Février   |       CA$56.04    |     CA$3,827.23   |                CA$730.92   |    **CA$4,614.19** ($`\color{green}+0\%`$ 📈)      |
@@ -216,7 +216,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 
 ### ▶ 2025
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |       CA$48.82    |     CA$3,784.21   |                CA$369.33   |    **CA$4,202.36** ($`\color{red}-9\%`$ 📉)        |
 | Février   |       CA$50.87    |     CA$3,993.25   |                CA$479.56   |    **CA$4,523.68** ($`\color{red}-2\%`$ 📉)        |
@@ -233,7 +233,7 @@ Ce tableau montre **tous** les revenus générés par l'application.
 
 ### ▶ 2026
 
-| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (variation annuelle en %)                    |
+| Mois      | Play Store (abos) | AdMob (pubs)      |  Audience Network (pubs)   | TOTAL (A/A%)                                       |
 |:--------- | -----------------:| -----------------:| --------------------------:| --------------------------------------------------:|
 | Janvier   |       CA$48.02    |     CA$3,710.40   |                CA$276.73   |    **CA$4,035.15** ($`\color{red}-4\%`$ 📉)        |
 | Février   |       CA$60.48    |     CA$3,722.12   |                CA$313.58   |    **CA$4,096.18** ($`\color{red}-9\%`$ 📉)        |
