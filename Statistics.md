@@ -264,17 +264,17 @@ The statistics anonymously tracked and reported by the application.
 | Month     | New Users (YoY%)                         | Users (YoY%)                             | Sessions (YoY%)                             | Screen Views (YoY%)                         |
 |:--------- | ----------------------------------------:| ----------------------------------------:| -------------------------------------------:| -------------------------------------------:|
 | January   |   15,286                                 |   27,783                                 |     245,088                                 |   2,880,387                                 |
-| February  |   10,181 ($`\color{green}{+1417\%}`$ 📈) |   26,664 ($`\color{green}{+3787\%}`$ 📈) |     253,496 ($`\color{green}{+8717\%}`$ 📈) |   2,841,116 ($`\color{green}{+6663\%}`$ 📈) |
-| March     |   10,463 ($`\color{green}{+1080\%}`$ 📈) |   28,552 ($`\color{green}{+2340\%}`$ 📈) |     283,064 ($`\color{green}{+4102\%}`$ 📈) |   3,153,482 ($`\color{green}{+3583\%}`$ 📈) |
-| April     |    8,999 ($`\color{green}{+183\%}`$ 📈)  |   27,979 ($`\color{green}{+641\%}`$ 📈)  |     274,744 ($`\color{green}{+1134\%}`$ 📈) |   3,078,380 ($`\color{green}{+1011\%}`$ 📈) |
-| May       |    8,655 ($`\color{green}{+250\%}`$ 📈)  |   27,331 ($`\color{green}{+539\%}`$ 📈)  |     265,368 ($`\color{green}{+775\%}`$ 📈)  |   3,003,376 ($`\color{green}{+734\%}`$ 📈)  |
-| June      |    8,651 ($`\color{green}{+114\%}`$ 📈)  |   27,431 ($`\color{green}{+319\%}`$ 📈)  |     259,369 ($`\color{green}{+491\%}`$ 📈)  |   3,004,438 ($`\color{green}{+472\%}`$ 📈)  |
-| July      |   10,702 ($`\color{green}{+104\%}`$ 📈)  |   29,029 ($`\color{green}{+224\%}`$ 📈)  |     263,484 ($`\color{green}{+301\%}`$ 📈)  |   3,088,016 ($`\color{green}{+289\%}`$ 📈)  |
-| August    |   13,516 ($`\color{green}{+91\%}`$ 📈)   |   32,452 ($`\color{green}{+168\%}`$ 📈)  |     290,899 ($`\color{green}{+230\%}`$ 📈)  |   3,467,289 ($`\color{green}{+217\%}`$ 📈)  |
-| September |   15,693 ($`\color{green}{+72\%}`$ 📈)   |   37,325 ($`\color{green}{+131\%}`$ 📈)  |     405,165 ($`\color{green}{+175\%}`$ 📈)  |   4,811,708 ($`\color{green}{+169\%}`$ 📈)  |
-| October   |   11,742 ($`\color{green}{+77\%}`$ 📈)   |   35,855 ($`\color{green}{+125\%}`$ 📈)  |     401,894 ($`\color{green}{+147\%}`$ 📈)  |   4,575,568 ($`\color{green}{+144\%}`$ 📈)  |
-| November  |   11,349 ($`\color{green}{+72\%}`$ 📈)   |   36,465 ($`\color{green}{+115\%}`$ 📈)  |     434,120 ($`\color{green}{+146\%}`$ 📈)  |   4,905,462 ($`\color{green}{+143\%}`$ 📈)  |
-| December  |   10,610 ($`\color{green}{+49\%}`$ 📈)   |   36,479 ($`\color{green}{+98\%}`$ 📈)   |     396,292 ($`\color{green}{+126\%}`$ 📈)  |   4,523,187 ($`\color{green}{+129\%}`$ 📈)  |
+| February  |   10,181 ($`\color{green}+1417\%`$ 📈)   |   26,664 ($`\color{green}+3787\%`$ 📈)   |     253,496 ($`\color{green}+8717\%`$ 📈)   |   2,841,116 ($`\color{green}+6663\%`$ 📈)   |
+| March     |   10,463 ($`\color{green}+1080\%`$ 📈)   |   28,552 ($`\color{green}+2340\%`$ 📈)   |     283,064 ($`\color{green}+4102\%`$ 📈)   |   3,153,482 ($`\color{green}+3583\%`$ 📈)   |
+| April     |    8,999 ($`\color{green}+183\%`$ 📈)    |   27,979 ($`\color{green}+641\%`$ 📈)    |     274,744 ($`\color{green}+1134\%`$ 📈)   |   3,078,380 ($`\color{green}+1011\%`$ 📈)   |
+| May       |    8,655 ($`\color{green}+250\%`$ 📈)    |   27,331 ($`\color{green}+539\%`$ 📈)    |     265,368 ($`\color{green}+775\%`$ 📈)    |   3,003,376 ($`\color{green}+734\%`$ 📈)    |
+| June      |    8,651 ($`\color{green}+114\%`$ 📈)    |   27,431 ($`\color{green}+319\%`$ 📈)    |     259,369 ($`\color{green}+491\%`$ 📈)    |   3,004,438 ($`\color{green}+472\%`$ 📈)    |
+| July      |   10,702 ($`\color{green}+104\%`$ 📈)    |   29,029 ($`\color{green}+224\%`$ 📈)    |     263,484 ($`\color{green}+301\%`$ 📈)    |   3,088,016 ($`\color{green}+289\%`$ 📈)    |
+| August    |   13,516 ($`\color{green}+91\%`$ 📈)     |   32,452 ($`\color{green}+168\%`$ 📈)    |     290,899 ($`\color{green}+230\%`$ 📈)    |   3,467,289 ($`\color{green}+217\%`$ 📈)    |
+| September |   15,693 ($`\color{green}+72\%`$ 📈)     |   37,325 ($`\color{green}+131\%`$ 📈)    |     405,165 ($`\color{green}+175\%`$ 📈)    |   4,811,708 ($`\color{green}+169\%`$ 📈)    |
+| October   |   11,742 ($`\color{green}+77\%`$ 📈)     |   35,855 ($`\color{green}+125\%`$ 📈)    |     401,894 ($`\color{green}+147\%`$ 📈)    |   4,575,568 ($`\color{green}+144\%`$ 📈)    |
+| November  |   11,349 ($`\color{green}+72\%`$ 📈)     |   36,465 ($`\color{green}+115\%`$ 📈)    |     434,120 ($`\color{green}+146\%`$ 📈)    |   4,905,462 ($`\color{green}+143\%`$ 📈)    |
+| December  |   10,610 ($`\color{green}+49\%`$ 📈)     |   36,479 ($`\color{green}+98\%`$ 📈)     |     396,292 ($`\color{green}+126\%`$ 📈)    |   4,523,187 ($`\color{green}+129\%`$ 📈)    |
 
 </details>
 
@@ -283,18 +283,18 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | New Users (YoY%)                         | Users (YoY%)                             | Sessions (YoY%)                             | Screen Views (YoY%)                         |
 |:--------- | ----------------------------------------:| ----------------------------------------:| -------------------------------------------:| -------------------------------------------:|
-| January   |   13,391 ($`\color{red}{-12\%}`$ 📉)     |   39,372 ($`\color{green}{+42\%}`$ 📈)   |     449,073 ($`\color{green}{+83\%}`$ 📈)   |   5,156,636 ($`\color{green}{+79\%}`$ 📈)   |
-| February  |    8,990 ($`\color{red}{-12\%}`$ 📉)     |   35,894 ($`\color{green}{+35\%}`$ 📈)   |     423,874 ($`\color{green}{+67\%}`$ 📈)   |   4,763,141 ($`\color{green}{+68\%}`$ 📈)   |
-| March     |    8,737 ($`\color{red}{-16\%}`$ 📉)     |   36,144 ($`\color{green}{+27\%}`$ 📈)   |     468,106 ($`\color{green}{+65\%}`$ 📈)   |   5,198,559 ($`\color{green}{+65\%}`$ 📈)   |
-| April     |    8,219 ($`\color{red}{-9\%}`$ 📉)      |   34,975 ($`\color{green}{+25\%}`$ 📈)   |     419,624 ($`\color{green}{+53\%}`$ 📈)   |   4,697,398 ($`\color{green}{+53\%}`$ 📈)   |
-| May       |    9,033 ($`\color{green}{+4\%}`$ 📈)    |   34,626 ($`\color{green}{+27\%}`$ 📈)   |     412,660 ($`\color{green}{+56\%}`$ 📈)   |   4,659,848 ($`\color{green}{+55\%}`$ 📈)   |
-| June      |   10,021 ($`\color{green}{+16\%}`$ 📈)   |   35,404 ($`\color{green}{+29\%}`$ 📈)   |     393,639 ($`\color{green}{+52\%}`$ 📈)   |   4,531,582 ($`\color{green}{+51\%}`$ 📈)   |
-| July      |   11,382 ($`\color{green}{+6\%}`$ 📈)    |   36,504 ($`\color{green}{+26\%}`$ 📈)   |     391,178 ($`\color{green}{+48\%}`$ 📈)   |   4,528,081 ($`\color{green}{+47\%}`$ 📈)   |
-| August    |   13,492 ($`\color{red}{-0\%}`$ 📉)      |   39,363 ($`\color{green}{+21\%}`$ 📈)   |     412,860 ($`\color{green}{+42\%}`$ 📈)   |   4,817,612 ($`\color{green}{+39\%}`$ 📈)   |
-| September |   15,797 ($`\color{green}{+1\%}`$ 📈)    |   44,008 ($`\color{green}{+18\%}`$ 📈)   |     520,811 ($`\color{green}{+29\%}`$ 📈)   |   6,093,543 ($`\color{green}{+27\%}`$ 📈)   |
-| October   |   11,342 ($`\color{red}{-3\%}`$ 📉)      |   41,190 ($`\color{green}{+15\%}`$ 📈)   |     504,364 ($`\color{green}{+25\%}`$ 📈)   |   5,683,482 ($`\color{green}{+24\%}`$ 📈)   |
-| November  |   11,359 ($`\color{green}{+0\%}`$ 📈)    |   41,506 ($`\color{green}{+14\%}`$ 📈)   |     505,079 ($`\color{green}{+16\%}`$ 📈)   |   5,632,817 ($`\color{green}{+15\%}`$ 📈)   |
-| December  |   12,962 ($`\color{green}{+22\%}`$ 📈)   |   43,174 ($`\color{green}{+18\%}`$ 📈)   |     470,401 ($`\color{green}{+19\%}`$ 📈)   |   5,267,033 ($`\color{green}{+16\%}`$ 📈)   |
+| January   |   13,391 ($`\color{red}-12\%`$ 📉)       |   39,372 ($`\color{green}+42\%`$ 📈)     |     449,073 ($`\color{green}+83\%`$ 📈)     |   5,156,636 ($`\color{green}+79\%`$ 📈)     |
+| February  |    8,990 ($`\color{red}-12\%`$ 📉)       |   35,894 ($`\color{green}+35\%`$ 📈)     |     423,874 ($`\color{green}+67\%`$ 📈)     |   4,763,141 ($`\color{green}+68\%`$ 📈)     |
+| March     |    8,737 ($`\color{red}-16\%`$ 📉)       |   36,144 ($`\color{green}+27\%`$ 📈)     |     468,106 ($`\color{green}+65\%`$ 📈)     |   5,198,559 ($`\color{green}+65\%`$ 📈)     |
+| April     |    8,219 ($`\color{red}-9\%`$ 📉)        |   34,975 ($`\color{green}+25\%`$ 📈)     |     419,624 ($`\color{green}+53\%`$ 📈)     |   4,697,398 ($`\color{green}+53\%`$ 📈)     |
+| May       |    9,033 ($`\color{green}+4\%`$ 📈)      |   34,626 ($`\color{green}+27\%`$ 📈)     |     412,660 ($`\color{green}+56\%`$ 📈)     |   4,659,848 ($`\color{green}+55\%`$ 📈)     |
+| June      |   10,021 ($`\color{green}+16\%`$ 📈)     |   35,404 ($`\color{green}+29\%`$ 📈)     |     393,639 ($`\color{green}+52\%`$ 📈)     |   4,531,582 ($`\color{green}+51\%`$ 📈)     |
+| July      |   11,382 ($`\color{green}+6\%`$ 📈)      |   36,504 ($`\color{green}+26\%`$ 📈)     |     391,178 ($`\color{green}+48\%`$ 📈)     |   4,528,081 ($`\color{green}+47\%`$ 📈)     |
+| August    |   13,492 ($`\color{red}-0\%`$ 📉)        |   39,363 ($`\color{green}+21\%`$ 📈)     |     412,860 ($`\color{green}+42\%`$ 📈)     |   4,817,612 ($`\color{green}+39\%`$ 📈)     |
+| September |   15,797 ($`\color{green}+1\%`$ 📈)      |   44,008 ($`\color{green}+18\%`$ 📈)     |     520,811 ($`\color{green}+29\%`$ 📈)     |   6,093,543 ($`\color{green}+27\%`$ 📈)     |
+| October   |   11,342 ($`\color{red}-3\%`$ 📉)        |   41,190 ($`\color{green}+15\%`$ 📈)     |     504,364 ($`\color{green}+25\%`$ 📈)     |   5,683,482 ($`\color{green}+24\%`$ 📈)     |
+| November  |   11,359 ($`\color{green}+0\%`$ 📈)      |   41,506 ($`\color{green}+14\%`$ 📈)     |     505,079 ($`\color{green}+16\%`$ 📈)     |   5,632,817 ($`\color{green}+15\%`$ 📈)     |
+| December  |   12,962 ($`\color{green}+22\%`$ 📈)     |   43,174 ($`\color{green}+18\%`$ 📈)     |     470,401 ($`\color{green}+19\%`$ 📈)     |   5,267,033 ($`\color{green}+16\%`$ 📈)     |
 
 </details>
 
@@ -303,18 +303,18 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | New Users (YoY%)                         | Users (YoY%)                             | Sessions (YoY%)                             | Screen Views (YoY%)                         |
 |:--------- | ----------------------------------------:| ----------------------------------------:| -------------------------------------------:| -------------------------------------------:|
-| January   |   12,962 ($`\color{red}{-3\%}`$ 📉)      |   47,060 ($`\color{green}{+20\%}`$ 📈)   |     540,668 ($`\color{green}{+20\%}`$ 📈)   |   6,105,106 ($`\color{green}{+18\%}`$ 📈)   |
-| February  |   12,386 ($`\color{green}{+38\%}`$ 📈)   |   44,731 ($`\color{green}{+25\%}`$ 📈)   |     516,826 ($`\color{green}{+22\%}`$ 📈)   |   5,750,650 ($`\color{green}{+21\%}`$ 📈)   |
-| March     |   18,493 ($`\color{green}{+112\%}`$ 📈)  |   51,852 ($`\color{green}{+43\%}`$ 📈)   |     627,888 ($`\color{green}{+34\%}`$ 📈)   |   7,030,723 ($`\color{green}{+35\%}`$ 📈)   |
-| April     |   17,507 ($`\color{green}{+113\%}`$ 📈)  |   55,138 ($`\color{green}{+58\%}`$ 📈)   |     703,904 ($`\color{green}{+68\%}`$ 📈)   |   7,838,671 ($`\color{green}{+67\%}`$ 📈)   |
-| May       |   16,005 ($`\color{green}{+77\%}`$ 📈)   |   56,591 ($`\color{green}{+63\%}`$ 📈)   |     729,283 ($`\color{green}{+77\%}`$ 📈)   |   8,213,901 ($`\color{green}{+76\%}`$ 📈)   |
-| June      |   16,608 ($`\color{green}{+66\%}`$ 📈)   |   57,874 ($`\color{green}{+63\%}`$ 📈)   |     707,313 ($`\color{green}{+80\%}`$ 📈)   |   8,046,045 ($`\color{green}{+78\%}`$ 📈)   |
-| July      |   17,913 ($`\color{green}{+57\%}`$ 📈)   |   60,181 ($`\color{green}{+65\%}`$ 📈)   |     730,296 ($`\color{green}{+87\%}`$ 📈)   |   8,323,160 ($`\color{green}{+84\%}`$ 📈)   |
-| August    |   23,138 ($`\color{green}{+71\%}`$ 📈)   |   67,394 ($`\color{green}{+71\%}`$ 📈)   |     784,933 ($`\color{green}{+90\%}`$ 📈)   |   9,082,097 ($`\color{green}{+89\%}`$ 📈)   |
-| September |   25,056 ($`\color{green}{+59\%}`$ 📈)   |   74,152 ($`\color{green}{+68\%}`$ 📈)   |     933,988 ($`\color{green}{+79\%}`$ 📈)   |  10,871,065 ($`\color{green}{+78\%}`$ 📈)   |
-| October   |   18,085 ($`\color{green}{+59\%}`$ 📈)   |   70,649 ($`\color{green}{+72\%}`$ 📈)   |     958,181 ($`\color{green}{+90\%}`$ 📈)   |  10,708,244 ($`\color{green}{+88\%}`$ 📈)   |
-| November  |   17,412 ($`\color{green}{+53\%}`$ 📈)   |   71,635 ($`\color{green}{+73\%}`$ 📈)   |     968,019 ($`\color{green}{+92\%}`$ 📈)   |  10,754,699 ($`\color{green}{+91\%}`$ 📈)   |
-| December  |   15,563 ($`\color{green}{+20\%}`$ 📈)   |   69,494 ($`\color{green}{+61\%}`$ 📈)   |     877,525 ($`\color{green}{+87\%}`$ 📈)   |   9,811,988 ($`\color{green}{+86\%}`$ 📈)   |
+| January   |   12,962 ($`\color{red}-3\%`$ 📉)        |   47,060 ($`\color{green}+20\%`$ 📈)     |     540,668 ($`\color{green}+20\%`$ 📈)     |   6,105,106 ($`\color{green}+18\%`$ 📈)     |
+| February  |   12,386 ($`\color{green}+38\%`$ 📈)     |   44,731 ($`\color{green}+25\%`$ 📈)     |     516,826 ($`\color{green}+22\%`$ 📈)     |   5,750,650 ($`\color{green}+21\%`$ 📈)     |
+| March     |   18,493 ($`\color{green}+112\%`$ 📈)    |   51,852 ($`\color{green}+43\%`$ 📈)     |     627,888 ($`\color{green}+34\%`$ 📈)     |   7,030,723 ($`\color{green}+35\%`$ 📈)     |
+| April     |   17,507 ($`\color{green}+113\%`$ 📈)    |   55,138 ($`\color{green}+58\%`$ 📈)     |     703,904 ($`\color{green}+68\%`$ 📈)     |   7,838,671 ($`\color{green}+67\%`$ 📈)     |
+| May       |   16,005 ($`\color{green}+77\%`$ 📈)     |   56,591 ($`\color{green}+63\%`$ 📈)     |     729,283 ($`\color{green}+77\%`$ 📈)     |   8,213,901 ($`\color{green}+76\%`$ 📈)     |
+| June      |   16,608 ($`\color{green}+66\%`$ 📈)     |   57,874 ($`\color{green}+63\%`$ 📈)     |     707,313 ($`\color{green}+80\%`$ 📈)     |   8,046,045 ($`\color{green}+78\%`$ 📈)     |
+| July      |   17,913 ($`\color{green}+57\%`$ 📈)     |   60,181 ($`\color{green}+65\%`$ 📈)     |     730,296 ($`\color{green}+87\%`$ 📈)     |   8,323,160 ($`\color{green}+84\%`$ 📈)     |
+| August    |   23,138 ($`\color{green}+71\%`$ 📈)     |   67,394 ($`\color{green}+71\%`$ 📈)     |     784,933 ($`\color{green}+90\%`$ 📈)     |   9,082,097 ($`\color{green}+89\%`$ 📈)     |
+| September |   25,056 ($`\color{green}+59\%`$ 📈)     |   74,152 ($`\color{green}+68\%`$ 📈)     |     933,988 ($`\color{green}+79\%`$ 📈)     |  10,871,065 ($`\color{green}+78\%`$ 📈)     |
+| October   |   18,085 ($`\color{green}+59\%`$ 📈)     |   70,649 ($`\color{green}+72\%`$ 📈)     |     958,181 ($`\color{green}+90\%`$ 📈)     |  10,708,244 ($`\color{green}+88\%`$ 📈)     |
+| November  |   17,412 ($`\color{green}+53\%`$ 📈)     |   71,635 ($`\color{green}+73\%`$ 📈)     |     968,019 ($`\color{green}+92\%`$ 📈)     |  10,754,699 ($`\color{green}+91\%`$ 📈)     |
+| December  |   15,563 ($`\color{green}+20\%`$ 📈)     |   69,494 ($`\color{green}+61\%`$ 📈)     |     877,525 ($`\color{green}+87\%`$ 📈)     |   9,811,988 ($`\color{green}+86\%`$ 📈)     |
 
 </details>
 
@@ -323,18 +323,18 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | New Users (YoY%)                         | Users (YoY%)                             | Sessions (YoY%)                             | Screen Views (YoY%)                         |
 |:--------- | ----------------------------------------:| ----------------------------------------:| -------------------------------------------:| -------------------------------------------:|
-| January   |   20,092 ($`\color{green}{+55\%}`$ 📈)   |   75,219 ($`\color{green}{+60\%}`$ 📈)   |   1,003,651 ($`\color{green}{+86\%}`$ 📈)   |  11,396,736 ($`\color{green}{+87\%}`$ 📈)   |
-| February  |   16,331 ($`\color{green}{+32\%}`$ 📈)   |   72,759 ($`\color{green}{+63\%}`$ 📈)   |     950,357 ($`\color{green}{+84\%}`$ 📈)   |  10,741,198 ($`\color{green}{+87\%}`$ 📈)   |
-| March     |   15,812 ($`\color{red}{-14\%}`$ 📉)     |   73,985 ($`\color{green}{+43\%}`$ 📈)   |   1,025,309 ($`\color{green}{+63\%}`$ 📈)   |  11,453,111 ($`\color{green}{+63\%}`$ 📈)   |
-| April     |   14,923 ($`\color{red}{-15\%}`$ 📉)     |   73,816 ($`\color{green}{+34\%}`$ 📈)   |     990,114 ($`\color{green}{+41\%}`$ 📈)   |  11,145,483 ($`\color{green}{+42\%}`$ 📈)   |
-| May       |   16,481 ($`\color{green}{+3\%}`$ 📈)    |   73,610 ($`\color{green}{+30\%}`$ 📈)   |     982,334 ($`\color{green}{+35\%}`$ 📈)   |  11,016,043 ($`\color{green}{+34\%}`$ 📈)   |
-| June      |   16,418 ($`\color{red}{-1\%}`$ 📉)      |   72,424 ($`\color{green}{+25\%}`$ 📈)   |     904,628 ($`\color{green}{+28\%}`$ 📈)   |  10,380,594 ($`\color{green}{+29\%}`$ 📈)   |
-| July      |   17,497 ($`\color{red}{-2\%}`$ 📉)      |   72,714 ($`\color{green}{+21\%}`$ 📈)   |     910,547 ($`\color{green}{+25\%}`$ 📈)   |  10,461,550 ($`\color{green}{+26\%}`$ 📈)   |
-| August    |   15,387 ($`\color{red}{-33\%}`$ 📉)     |   72,200 ($`\color{green}{+7\%}`$ 📈)    |     897,018 ($`\color{green}{+14\%}`$ 📈)   |  10,324,217 ($`\color{green}{+14\%}`$ 📈)   |
-| September |   23,086 ($`\color{red}{-8\%}`$ 📉)      |   80,074 ($`\color{green}{+8\%}`$ 📈)    |   1,014,674 ($`\color{green}{+9\%}`$ 📈)    |  11,660,797 ($`\color{green}{+7\%}`$ 📈)    |
-| October   |   18,170 ($`\color{green}{+0\%}`$ 📈)    |   84,437 ($`\color{green}{+20\%}`$ 📈)   |   1,144,094 ($`\color{green}{+19\%}`$ 📈)   |  11,795,852 ($`\color{green}{+10\%}`$ 📈)   |
-| November  |   18,329 ($`\color{green}{+5\%}`$ 📈)    |   86,140 ($`\color{green}{+20\%}`$ 📈)   |   1,152,998 ($`\color{green}{+19\%}`$ 📈)   |  11,788,356 ($`\color{green}{+10\%}`$ 📈)   |
-| December  |   18,656 ($`\color{green}{+20\%}`$ 📈)   |   87,685 ($`\color{green}{+26\%}`$ 📈)   |   1,048,365 ($`\color{green}{+19\%}`$ 📈)   |  10,602,707 ($`\color{green}{+8\%}`$ 📈)    |
+| January   |   20,092 ($`\color{green}+55\%`$ 📈)     |   75,219 ($`\color{green}+60\%`$ 📈)     |   1,003,651 ($`\color{green}+86\%`$ 📈)     |  11,396,736 ($`\color{green}+87\%`$ 📈)     |
+| February  |   16,331 ($`\color{green}+32\%`$ 📈)     |   72,759 ($`\color{green}+63\%`$ 📈)     |     950,357 ($`\color{green}+84\%`$ 📈)     |  10,741,198 ($`\color{green}+87\%`$ 📈)     |
+| March     |   15,812 ($`\color{red}-14\%`$ 📉)       |   73,985 ($`\color{green}+43\%`$ 📈)     |   1,025,309 ($`\color{green}+63\%`$ 📈)     |  11,453,111 ($`\color{green}+63\%`$ 📈)     |
+| April     |   14,923 ($`\color{red}-15\%`$ 📉)       |   73,816 ($`\color{green}+34\%`$ 📈)     |     990,114 ($`\color{green}+41\%`$ 📈)     |  11,145,483 ($`\color{green}+42\%`$ 📈)     |
+| May       |   16,481 ($`\color{green}+3\%`$ 📈)      |   73,610 ($`\color{green}+30\%`$ 📈)     |     982,334 ($`\color{green}+35\%`$ 📈)     |  11,016,043 ($`\color{green}+34\%`$ 📈)     |
+| June      |   16,418 ($`\color{red}-1\%`$ 📉)        |   72,424 ($`\color{green}+25\%`$ 📈)     |     904,628 ($`\color{green}+28\%`$ 📈)     |  10,380,594 ($`\color{green}+29\%`$ 📈)     |
+| July      |   17,497 ($`\color{red}-2\%`$ 📉)        |   72,714 ($`\color{green}+21\%`$ 📈)     |     910,547 ($`\color{green}+25\%`$ 📈)     |  10,461,550 ($`\color{green}+26\%`$ 📈)     |
+| August    |   15,387 ($`\color{red}-33\%`$ 📉)       |   72,200 ($`\color{green}+7\%`$ 📈)      |     897,018 ($`\color{green}+14\%`$ 📈)     |  10,324,217 ($`\color{green}+14\%`$ 📈)     |
+| September |   23,086 ($`\color{red}-8\%`$ 📉)        |   80,074 ($`\color{green}+8\%`$ 📈)      |   1,014,674 ($`\color{green}+9\%`$ 📈)      |  11,660,797 ($`\color{green}+7\%`$ 📈)      |
+| October   |   18,170 ($`\color{green}+0\%`$ 📈)      |   84,437 ($`\color{green}+20\%`$ 📈)     |   1,144,094 ($`\color{green}+19\%`$ 📈)     |  11,795,852 ($`\color{green}+10\%`$ 📈)     |
+| November  |   18,329 ($`\color{green}+5\%`$ 📈)      |   86,140 ($`\color{green}+20\%`$ 📈)     |   1,152,998 ($`\color{green}+19\%`$ 📈)     |  11,788,356 ($`\color{green}+10\%`$ 📈)     |
+| December  |   18,656 ($`\color{green}+20\%`$ 📈)     |   87,685 ($`\color{green}+26\%`$ 📈)     |   1,048,365 ($`\color{green}+19\%`$ 📈)     |  10,602,707 ($`\color{green}+8\%`$ 📈)      |
 
 </details>
 
@@ -343,18 +343,18 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | New Users (YoY%)                         | Users (YoY%)                             | Sessions (YoY%)                             | Screen Views (YoY%)                         |
 |:--------- | ----------------------------------------:| ----------------------------------------:| -------------------------------------------:| -------------------------------------------:|
-| January   |   21,325 ($`\color{green}{+6\%}`$ 📈)    |   91,653 ($`\color{green}{+22\%}`$ 📈)   |   1,140,773 ($`\color{green}{+14\%}`$ 📈)   |  11,669,610 ($`\color{green}{+2\%}`$ 📈)    |
-| February  |   16,565 ($`\color{green}{+1\%}`$ 📈)    |   78,374 ($`\color{green}{+8\%}`$ 📈)    |   1,064,085 ($`\color{green}{+12\%}`$ 📈)   |  10,852,363 ($`\color{green}{+1\%}`$ 📈)    |
-| March     |   11,459 ($`\color{red}{-28\%}`$ 📉)     |   68,221 ($`\color{red}{-8\%}`$ 📉)      |     779,396 ($`\color{red}{-24\%}`$ 📉)     |   7,408,731 ($`\color{red}{-35\%}`$ 📉)     |
-| April     |    6,041 ($`\color{red}{-60\%}`$ 📉)     |   48,523 ($`\color{red}{-34\%}`$ 📉)     |     392,961 ($`\color{red}{-60\%}`$ 📉)     |   3,212,218 ($`\color{red}{-71\%}`$ 📉)     |
-| May       |    6,797 ($`\color{red}{-59\%}`$ 📉)     |   50,838 ($`\color{red}{-31\%}`$ 📉)     |     435,774 ($`\color{red}{-56\%}`$ 📉)     |   3,839,436 ($`\color{red}{-65\%}`$ 📉)     |
-| June      |    9,015 ($`\color{red}{-45\%}`$ 📉)     |   54,385 ($`\color{red}{-25\%}`$ 📉)     |     519,159 ($`\color{red}{-43\%}`$ 📉)     |   5,125,904 ($`\color{red}{-51\%}`$ 📉)     |
-| July      |    9,758 ($`\color{red}{-44\%}`$ 📉)     |   56,496 ($`\color{red}{-22\%}`$ 📉)     |     576,195 ($`\color{red}{-37\%}`$ 📉)     |   5,876,457 ($`\color{red}{-44\%}`$ 📉)     |
-| August    |   11,619 ($`\color{red}{-24\%}`$ 📉)     |   57,431 ($`\color{red}{-20\%}`$ 📉)     |     569,310 ($`\color{red}{-37\%}`$ 📉)     |   5,826,444 ($`\color{red}{-44\%}`$ 📉)     |
-| September |   12,470 ($`\color{red}{-46\%}`$ 📉)     |   61,128 ($`\color{red}{-24\%}`$ 📉)     |     689,963 ($`\color{red}{-32\%}`$ 📉)     | 6,279,414÷2 ($`\color{red}{-73\%}`$ 📉)     |
-| October   |   10,777 ($`\color{red}{-41\%}`$ 📉)     |   56,211 ($`\color{red}{-33\%}`$ 📉)     |     664,621 ($`\color{red}{-42\%}`$ 📉)     |   3,557,063 ($`\color{red}{-70\%}`$ 📉)     |
-| November  |   10,340 ($`\color{red}{-44\%}`$ 📉)     |   53,872 ($`\color{red}{-37\%}`$ 📉)     |     633,337 ($`\color{red}{-45\%}`$ 📉)     |   3,288,731 ($`\color{red}{-72\%}`$ 📉)     |
-| December  |    8,885 ($`\color{red}{-52\%}`$ 📉)     |   51,391 ($`\color{red}{-41\%}`$ 📉)     |     595,292 ($`\color{red}{-43\%}`$ 📉)     |   3,218,438 ($`\color{red}{-70\%}`$ 📉)     |
+| January   |   21,325 ($`\color{green}+6\%`$ 📈)      |   91,653 ($`\color{green}+22\%`$ 📈)     |   1,140,773 ($`\color{green}+14\%`$ 📈)     |  11,669,610 ($`\color{green}+2\%`$ 📈)      |
+| February  |   16,565 ($`\color{green}+1\%`$ 📈)      |   78,374 ($`\color{green}+8\%`$ 📈)      |   1,064,085 ($`\color{green}+12\%`$ 📈)     |  10,852,363 ($`\color{green}+1\%`$ 📈)      |
+| March     |   11,459 ($`\color{red}-28\%`$ 📉)       |   68,221 ($`\color{red}-8\%`$ 📉)        |     779,396 ($`\color{red}-24\%`$ 📉)       |   7,408,731 ($`\color{red}-35\%`$ 📉)       |
+| April     |    6,041 ($`\color{red}-60\%`$ 📉)       |   48,523 ($`\color{red}-34\%`$ 📉)       |     392,961 ($`\color{red}-60\%`$ 📉)       |   3,212,218 ($`\color{red}-71\%`$ 📉)       |
+| May       |    6,797 ($`\color{red}-59\%`$ 📉)       |   50,838 ($`\color{red}-31\%`$ 📉)       |     435,774 ($`\color{red}-56\%`$ 📉)       |   3,839,436 ($`\color{red}-65\%`$ 📉)       |
+| June      |    9,015 ($`\color{red}-45\%`$ 📉)       |   54,385 ($`\color{red}-25\%`$ 📉)       |     519,159 ($`\color{red}-43\%`$ 📉)       |   5,125,904 ($`\color{red}-51\%`$ 📉)       |
+| July      |    9,758 ($`\color{red}-44\%`$ 📉)       |   56,496 ($`\color{red}-22\%`$ 📉)       |     576,195 ($`\color{red}-37\%`$ 📉)       |   5,876,457 ($`\color{red}-44\%`$ 📉)       |
+| August    |   11,619 ($`\color{red}-24\%`$ 📉)       |   57,431 ($`\color{red}-20\%`$ 📉)       |     569,310 ($`\color{red}-37\%`$ 📉)       |   5,826,444 ($`\color{red}-44\%`$ 📉)       |
+| September |   12,470 ($`\color{red}-46\%`$ 📉)       |   61,128 ($`\color{red}-24\%`$ 📉)       |     689,963 ($`\color{red}-32\%`$ 📉)       | 6,279,414÷2 ($`\color{red}-73\%`$ 📉)       |
+| October   |   10,777 ($`\color{red}-41\%`$ 📉)       |   56,211 ($`\color{red}-33\%`$ 📉)       |     664,621 ($`\color{red}-42\%`$ 📉)       |   3,557,063 ($`\color{red}-70\%`$ 📉)       |
+| November  |   10,340 ($`\color{red}-44\%`$ 📉)       |   53,872 ($`\color{red}-37\%`$ 📉)       |     633,337 ($`\color{red}-45\%`$ 📉)       |   3,288,731 ($`\color{red}-72\%`$ 📉)       |
+| December  |    8,885 ($`\color{red}-52\%`$ 📉)       |   51,391 ($`\color{red}-41\%`$ 📉)       |     595,292 ($`\color{red}-43\%`$ 📉)       |   3,218,438 ($`\color{red}-70\%`$ 📉)       |
 
 </details>
 
@@ -363,18 +363,18 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | New Users (YoY%)                         | Users (YoY%)                             | Sessions (YoY%)                             | Screen Views (YoY%)                         |
 |:--------- | ----------------------------------------:| ----------------------------------------:| -------------------------------------------:| -------------------------------------------:|
-| January   |    8,084 ($`\color{red}{-62\%}`$ 📉)     |   49,219 ($`\color{red}{-46\%}`$ 📉)     |     543,976 ($`\color{red}{-52\%}`$ 📉)     |   2,957,578 ($`\color{red}{-75\%}`$ 📉)     |
-| February  |    7,859 ($`\color{red}{-53\%}`$ 📉)     |   53,168 ($`\color{red}{-32\%}`$ 📉)     |     521,819 ($`\color{red}{-51\%}`$ 📉)     |   2,845,345 ($`\color{red}{-74\%}`$ 📉)     |
-| March     |    9,176 ($`\color{red}{-20\%}`$ 📉)     |   52,472 ($`\color{red}{-23\%}`$ 📉)     |     550,912 ($`\color{red}{-29\%}`$ 📉)     |   3,025,939 ($`\color{red}{-59\%}`$ 📉)     |
-| April     |    7,484 ($`\color{green}{+24\%}`$ 📈)   |   49,855 ($`\color{green}{+3\%}`$ 📈)    |     487,946 ($`\color{green}{+24\%}`$ 📈)   |   3,107,320 ($`\color{red}{-3\%}`$ 📉)      |
-| May       |    8,505 ($`\color{green}{+25\%}`$ 📈)   |   49,536 ($`\color{red}{-3\%}`$ 📉)      |     478,466 ($`\color{green}{+10\%}`$ 📈)   |   3,196,052 ($`\color{red}{-17\%}`$ 📉)     |
-| June      |   10,175 ($`\color{green}{+13\%}`$ 📈)   |   50,837 ($`\color{red}{-7\%}`$ 📉)      |     513,800 ($`\color{red}{-1\%}`$ 📉)      |   3,593,195 ($`\color{red}{-30\%}`$ 📉)     |
-| July      |   12,073 ($`\color{green}{+24\%}`$ 📈)   |   53,920 ($`\color{red}{-5\%}`$ 📉)      |     553,278 ($`\color{red}{-4\%}`$ 📉)      |   3,983,632 ($`\color{red}{-32\%}`$ 📉)     |
-| August    |   15,741 ($`\color{green}{+35\%}`$ 📈)   |   60,218 ($`\color{green}{+5\%}`$ 📈)    |     581,072 ($`\color{green}{+2\%}`$ 📈)    |   4,279,086 ($`\color{red}{-27\%}`$ 📉)     |
-| September |   17,040 ($`\color{green}{+37\%}`$ 📈)   |   63,814 ($`\color{green}{+4\%}`$ 📈)    |     656,562 ($`\color{red}{-5\%}`$ 📉)      |   4,098,327 ($`\color{green}{+31\%}`$ 📈)   |
-| October   |   12,919 ($`\color{green}{+20\%}`$ 📈)   |   63,182 ($`\color{green}{+12\%}`$ 📈)   |     645,649 ($`\color{red}{-3\%}`$ 📉)      |   3,898,502 ($`\color{green}{+10\%}`$ 📈)   |
-| November  |   13,356 ($`\color{green}{+29\%}`$ 📈)   |   63,198 ($`\color{green}{+17\%}`$ 📈)   |     652,590 ($`\color{green}{+3\%}`$ 📈)    |   3,928,729 ($`\color{green}{+19\%}`$ 📈)   |
-| December  |   12,618 ($`\color{green}{+42\%}`$ 📈)   |   62,990 ($`\color{green}{+23\%}`$ 📈)   |     605,374 ($`\color{green}{+2\%}`$ 📈)    |   3,630,060 ($`\color{green}{+13\%}`$ 📈)   |
+| January   |    8,084 ($`\color{red}-62\%`$ 📉)       |   49,219 ($`\color{red}-46\%`$ 📉)       |     543,976 ($`\color{red}-52\%`$ 📉)       |   2,957,578 ($`\color{red}-75\%`$ 📉)       |
+| February  |    7,859 ($`\color{red}-53\%`$ 📉)       |   53,168 ($`\color{red}-32\%`$ 📉)       |     521,819 ($`\color{red}-51\%`$ 📉)       |   2,845,345 ($`\color{red}-74\%`$ 📉)       |
+| March     |    9,176 ($`\color{red}-20\%`$ 📉)       |   52,472 ($`\color{red}-23\%`$ 📉)       |     550,912 ($`\color{red}-29\%`$ 📉)       |   3,025,939 ($`\color{red}-59\%`$ 📉)       |
+| April     |    7,484 ($`\color{green}+24\%`$ 📈)     |   49,855 ($`\color{green}+3\%`$ 📈)      |     487,946 ($`\color{green}+24\%`$ 📈)     |   3,107,320 ($`\color{red}-3\%`$ 📉)        |
+| May       |    8,505 ($`\color{green}+25\%`$ 📈)     |   49,536 ($`\color{red}-3\%`$ 📉)        |     478,466 ($`\color{green}+10\%`$ 📈)     |   3,196,052 ($`\color{red}-17\%`$ 📉)       |
+| June      |   10,175 ($`\color{green}+13\%`$ 📈)     |   50,837 ($`\color{red}-7\%`$ 📉)        |     513,800 ($`\color{red}-1\%`$ 📉)        |   3,593,195 ($`\color{red}-30\%`$ 📉)       |
+| July      |   12,073 ($`\color{green}+24\%`$ 📈)     |   53,920 ($`\color{red}-5\%`$ 📉)        |     553,278 ($`\color{red}-4\%`$ 📉)        |   3,983,632 ($`\color{red}-32\%`$ 📉)       |
+| August    |   15,741 ($`\color{green}+35\%`$ 📈)     |   60,218 ($`\color{green}+5\%`$ 📈)      |     581,072 ($`\color{green}+2\%`$ 📈)      |   4,279,086 ($`\color{red}-27\%`$ 📉)       |
+| September |   17,040 ($`\color{green}+37\%`$ 📈)     |   63,814 ($`\color{green}+4\%`$ 📈)      |     656,562 ($`\color{red}-5\%`$ 📉)        |   4,098,327 ($`\color{green}+31\%`$ 📈)     |
+| October   |   12,919 ($`\color{green}+20\%`$ 📈)     |   63,182 ($`\color{green}+12\%`$ 📈)     |     645,649 ($`\color{red}-3\%`$ 📉)        |   3,898,502 ($`\color{green}+10\%`$ 📈)     |
+| November  |   13,356 ($`\color{green}+29\%`$ 📈)     |   63,198 ($`\color{green}+17\%`$ 📈)     |     652,590 ($`\color{green}+3\%`$ 📈)      |   3,928,729 ($`\color{green}+19\%`$ 📈)     |
+| December  |   12,618 ($`\color{green}+42\%`$ 📈)     |   62,990 ($`\color{green}+23\%`$ 📈)     |     605,374 ($`\color{green}+2\%`$ 📈)      |   3,630,060 ($`\color{green}+13\%`$ 📈)     |
 
 </details>
 
@@ -383,18 +383,18 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | New Users (YoY%)                         | Users (YoY%)                             | Sessions (YoY%)                             | Screen Views (YoY%)                         |
 |:--------- | ----------------------------------------:| ----------------------------------------:| -------------------------------------------:| -------------------------------------------:|
-| January   |   11,546 ($`\color{green}{+43\%}`$ 📈)   |   58,909 ($`\color{green}{+20\%}`$ 📈)   |     524,549 ($`\color{red}{-4\%}`$ 📉)      |   3,168,998 ($`\color{green}{+7\%}`$ 📈)    |
-| February  |   10,970 ($`\color{green}{+40\%}`$ 📈)   |   63,511 ($`\color{green}{+19\%}`$ 📈)   |     564,142 ($`\color{green}{+8\%}`$ 📈)    |   3,355,373 ($`\color{green}{+18\%}`$ 📈)   |
-| March     |   13,044 ($`\color{green}{+42\%}`$ 📈)   |   66,499 ($`\color{green}{+27\%}`$ 📈)   |     677,970 ($`\color{green}{+23\%}`$ 📈)   |   3,970,058 ($`\color{green}{+31\%}`$ 📈)   |
-| April     |   12,636 ($`\color{green}{+69\%}`$ 📈)   |   66,963 ($`\color{green}{+34\%}`$ 📈)   |     643,000 ($`\color{green}{+32\%}`$ 📈)   |   3,896,662 ($`\color{green}{+25\%}`$ 📈)   |
-| May       |   14,460 ($`\color{green}{+70\%}`$ 📈)   |   71,617 ($`\color{green}{+45\%}`$ 📈)   |     689,252 ($`\color{green}{+44\%}`$ 📈)   |   4,139,981 ($`\color{green}{+30\%}`$ 📈)   |
-| June      |   24,682 ($`\color{green}{+143\%}`$ 📈)  |   74,830 ($`\color{green}{+47\%}`$ 📈)   |     700,129 ($`\color{green}{+36\%}`$ 📈)   |   4,288,173 ($`\color{green}{+19\%}`$ 📈)   |
-| July      |   19,287 ($`\color{green}{+60\%}`$ 📈)   |   77,040 ($`\color{green}{+43\%}`$ 📈)   |     714,935 ($`\color{green}{+29\%}`$ 📈)   |   4,340,561 ($`\color{green}{+9\%}`$ 📈)    |
-| August    |   21,778 ($`\color{green}{+38\%}`$ 📈)   |   84,387 ($`\color{green}{+40\%}`$ 📈)   |     730,135 ($`\color{green}{+26\%}`$ 📈)   |   4,562,045 ($`\color{green}{+7\%}`$ 📈)    |
-| September |   23,893 ($`\color{green}{+40\%}`$ 📈)   |   90,725 ($`\color{green}{+42\%}`$ 📈)   |     832,340 ($`\color{green}{+27\%}`$ 📈)   |   5,153,330 ($`\color{green}{+26\%}`$ 📈)   |
-| October   |   18,156 ($`\color{green}{+41\%}`$ 📈)   |   84,725 ($`\color{green}{+34\%}`$ 📈)   |     822,730 ($`\color{green}{+27\%}`$ 📈)   |   4,907,900 ($`\color{green}{+26\%}`$ 📈)   |
-| November  |   17,713 ($`\color{green}{+33\%}`$ 📈)   |   80,328 ($`\color{green}{+27\%}`$ 📈)   |     816,428 ($`\color{green}{+25\%}`$ 📈)   |   4,761,928 ($`\color{green}{+21\%}`$ 📈)   |
-| December  |   17,477 ($`\color{green}{+39\%}`$ 📈)   |   81,823 ($`\color{green}{+30\%}`$ 📈)   |     763,632 ($`\color{green}{+26\%}`$ 📈)   |   4,538,400 ($`\color{green}{+25\%}`$ 📈)   |
+| January   |   11,546 ($`\color{green}+43\%`$ 📈)     |   58,909 ($`\color{green}+20\%`$ 📈)     |     524,549 ($`\color{red}-4\%`$ 📉)        |   3,168,998 ($`\color{green}+7\%`$ 📈)      |
+| February  |   10,970 ($`\color{green}+40\%`$ 📈)     |   63,511 ($`\color{green}+19\%`$ 📈)     |     564,142 ($`\color{green}+8\%`$ 📈)      |   3,355,373 ($`\color{green}+18\%`$ 📈)     |
+| March     |   13,044 ($`\color{green}+42\%`$ 📈)     |   66,499 ($`\color{green}+27\%`$ 📈)     |     677,970 ($`\color{green}+23\%`$ 📈)     |   3,970,058 ($`\color{green}+31\%`$ 📈)     |
+| April     |   12,636 ($`\color{green}+69\%`$ 📈)     |   66,963 ($`\color{green}+34\%`$ 📈)     |     643,000 ($`\color{green}+32\%`$ 📈)     |   3,896,662 ($`\color{green}+25\%`$ 📈)     |
+| May       |   14,460 ($`\color{green}+70\%`$ 📈)     |   71,617 ($`\color{green}+45\%`$ 📈)     |     689,252 ($`\color{green}+44\%`$ 📈)     |   4,139,981 ($`\color{green}+30\%`$ 📈)     |
+| June      |   24,682 ($`\color{green}+143\%`$ 📈)    |   74,830 ($`\color{green}+47\%`$ 📈)     |     700,129 ($`\color{green}+36\%`$ 📈)     |   4,288,173 ($`\color{green}+19\%`$ 📈)     |
+| July      |   19,287 ($`\color{green}+60\%`$ 📈)     |   77,040 ($`\color{green}+43\%`$ 📈)     |     714,935 ($`\color{green}+29\%`$ 📈)     |   4,340,561 ($`\color{green}+9\%`$ 📈)      |
+| August    |   21,778 ($`\color{green}+38\%`$ 📈)     |   84,387 ($`\color{green}+40\%`$ 📈)     |     730,135 ($`\color{green}+26\%`$ 📈)     |   4,562,045 ($`\color{green}+7\%`$ 📈)      |
+| September |   23,893 ($`\color{green}+40\%`$ 📈)     |   90,725 ($`\color{green}+42\%`$ 📈)     |     832,340 ($`\color{green}+27\%`$ 📈)     |   5,153,330 ($`\color{green}+26\%`$ 📈)     |
+| October   |   18,156 ($`\color{green}+41\%`$ 📈)     |   84,725 ($`\color{green}+34\%`$ 📈)     |     822,730 ($`\color{green}+27\%`$ 📈)     |   4,907,900 ($`\color{green}+26\%`$ 📈)     |
+| November  |   17,713 ($`\color{green}+33\%`$ 📈)     |   80,328 ($`\color{green}+27\%`$ 📈)     |     816,428 ($`\color{green}+25\%`$ 📈)     |   4,761,928 ($`\color{green}+21\%`$ 📈)     |
+| December  |   17,477 ($`\color{green}+39\%`$ 📈)     |   81,823 ($`\color{green}+30\%`$ 📈)     |     763,632 ($`\color{green}+26\%`$ 📈)     |   4,538,400 ($`\color{green}+25\%`$ 📈)     |
 
 </details>
 
@@ -403,18 +403,18 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | New Users (YoY%)                         | Users (YoY%)                             | Sessions (YoY%)                             | Screen Views (YoY%)                         |
 |:--------- | ----------------------------------------:| ----------------------------------------:| -------------------------------------------:| -------------------------------------------:|
-| January   |   18,891 ($`\color{green}{+64\%}`$ 📈)   |   82,468 ($`\color{green}{+40\%}`$ 📈)   |     814,134 ($`\color{green}{+55\%}`$ 📈)   |   4,939,413 ($`\color{green}{+56\%}`$ 📈)   |
-| February  |   15,159 ($`\color{green}{+38\%}`$ 📈)   |   75,991 ($`\color{green}{+20\%}`$ 📈)   |     759,286 ($`\color{green}{+35\%}`$ 📈)   |   4,414,348 ($`\color{green}{+32\%}`$ 📈)   |
-| March     |   16,752 ($`\color{green}{+28\%}`$ 📈)   |   79,768 ($`\color{green}{+20\%}`$ 📈)   |     858,292 ($`\color{green}{+27\%}`$ 📈)   |   4,923,818 ($`\color{green}{+24\%}`$ 📈)   |
-| April     |   17,060 ($`\color{green}{+35\%}`$ 📈)   |   80,339 ($`\color{green}{+20\%}`$ 📈)   |     816,675 ($`\color{green}{+27\%}`$ 📈)   |   4,887,877 ($`\color{green}{+25\%}`$ 📈)   |
-| May       |   18,719 ($`\color{green}{+29\%}`$ 📈)   |   82,160 ($`\color{green}{+15\%}`$ 📈)   |     821,631 ($`\color{green}{+19\%}`$ 📈)   |   5,195,073 ($`\color{green}{+25\%}`$ 📈)   |
-| June      |   18,518 ($`\color{red}{-25\%}`$ 📉)     |   83,533 ($`\color{green}{+12\%}`$ 📈)   |     811,600 ($`\color{green}{+16\%}`$ 📈)   |   5,083,067 ($`\color{green}{+19\%}`$ 📈)   |
-| July      |   20,819 ($`\color{green}{+8\%}`$ 📈)    |   86,065 ($`\color{green}{+12\%}`$ 📈)   |     839,948 ($`\color{green}{+17\%}`$ 📈)   |   5,232,790 ($`\color{green}{+21\%}`$ 📈)   |
-| August    |   24,802 ($`\color{green}{+14\%}`$ 📈)   |   91,317 ($`\color{green}{+8\%}`$ 📈)    |     871,812 ($`\color{green}{+19\%}`$ 📈)   |   5,504,947 ($`\color{green}{+21\%}`$ 📈)   |
-| September |   25,159 ($`\color{green}{+5\%}`$ 📈)    | _88,924_ ($`\color{red}{-2\%}`$ 📉)      |     949,366 ($`\color{green}{+14\%}`$ 📈)   |   6,039,768 ($`\color{green}{+17\%}`$ 📈)   |
-| October   |   19,132 ($`\color{green}{+5\%}`$ 📈)    |   92,890 ($`\color{green}{+10\%}`$ 📈)   |     927,582 ($`\color{green}{+13\%}`$ 📈)   |   5,693,990 ($`\color{green}{+16\%}`$ 📈)   |
-| November  |   17,142 ($`\color{red}{-3\%}`$ 📉)      |   86,164 ($`\color{green}{+7\%}`$ 📈)    |     901,244 ($`\color{green}{+10\%}`$ 📈)   |   5,365,193 ($`\color{green}{+13\%}`$ 📈)   |
-| December  |   16,198 ($`\color{red}{-7\%}`$ 📉)      |   85,721 ($`\color{green}{+5\%}`$ 📈)    |     865,447 ($`\color{green}{+13\%}`$ 📈)   |   5,016,678 ($`\color{green}{+11\%}`$ 📈)   |
+| January   |   18,891 ($`\color{green}+64\%`$ 📈)     |   82,468 ($`\color{green}+40\%`$ 📈)     |     814,134 ($`\color{green}+55\%`$ 📈)     |   4,939,413 ($`\color{green}+56\%`$ 📈)     |
+| February  |   15,159 ($`\color{green}+38\%`$ 📈)     |   75,991 ($`\color{green}+20\%`$ 📈)     |     759,286 ($`\color{green}+35\%`$ 📈)     |   4,414,348 ($`\color{green}+32\%`$ 📈)     |
+| March     |   16,752 ($`\color{green}+28\%`$ 📈)     |   79,768 ($`\color{green}+20\%`$ 📈)     |     858,292 ($`\color{green}+27\%`$ 📈)     |   4,923,818 ($`\color{green}+24\%`$ 📈)     |
+| April     |   17,060 ($`\color{green}+35\%`$ 📈)     |   80,339 ($`\color{green}+20\%`$ 📈)     |     816,675 ($`\color{green}+27\%`$ 📈)     |   4,887,877 ($`\color{green}+25\%`$ 📈)     |
+| May       |   18,719 ($`\color{green}+29\%`$ 📈)     |   82,160 ($`\color{green}+15\%`$ 📈)     |     821,631 ($`\color{green}+19\%`$ 📈)     |   5,195,073 ($`\color{green}+25\%`$ 📈)     |
+| June      |   18,518 ($`\color{red}-25\%`$ 📉)       |   83,533 ($`\color{green}+12\%`$ 📈)     |     811,600 ($`\color{green}+16\%`$ 📈)     |   5,083,067 ($`\color{green}+19\%`$ 📈)     |
+| July      |   20,819 ($`\color{green}+8\%`$ 📈)      |   86,065 ($`\color{green}+12\%`$ 📈)     |     839,948 ($`\color{green}+17\%`$ 📈)     |   5,232,790 ($`\color{green}+21\%`$ 📈)     |
+| August    |   24,802 ($`\color{green}+14\%`$ 📈)     |   91,317 ($`\color{green}+8\%`$ 📈)      |     871,812 ($`\color{green}+19\%`$ 📈)     |   5,504,947 ($`\color{green}+21\%`$ 📈)     |
+| September |   25,159 ($`\color{green}+5\%`$ 📈)      | _88,924_ ($`\color{red}-2\%`$ 📉)        |     949,366 ($`\color{green}+14\%`$ 📈)     |   6,039,768 ($`\color{green}+17\%`$ 📈)     |
+| October   |   19,132 ($`\color{green}+5\%`$ 📈)      |   92,890 ($`\color{green}+10\%`$ 📈)     |     927,582 ($`\color{green}+13\%`$ 📈)     |   5,693,990 ($`\color{green}+16\%`$ 📈)     |
+| November  |   17,142 ($`\color{red}-3\%`$ 📉)        |   86,164 ($`\color{green}+7\%`$ 📈)      |     901,244 ($`\color{green}+10\%`$ 📈)     |   5,365,193 ($`\color{green}+13\%`$ 📈)     |
+| December  |   16,198 ($`\color{red}-7\%`$ 📉)        |   85,721 ($`\color{green}+5\%`$ 📈)      |     865,447 ($`\color{green}+13\%`$ 📈)     |   5,016,678 ($`\color{green}+11\%`$ 📈)     |
 
 </details>
 
@@ -423,18 +423,18 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | New Users (YoY%)                         | Users (YoY%)                             | Sessions (YoY%)                             | Screen Views (YoY%)                         |
 |:--------- | ----------------------------------------:| ----------------------------------------:| -------------------------------------------:| -------------------------------------------:|
-| January   |   17,274 ($`\color{red}{-9\%}`$ 📉)      |   85,053 ($`\color{green}{+3\%}`$ 📈)    |     841,261 ($`\color{green}{+3\%}`$ 📈)    |   4,906,064 ($`\color{red}{-1\%}`$ 📉)      |
-| February  |   13,794 ($`\color{red}{-9\%}`$ 📉)      |   81,368 ($`\color{green}{+7\%}`$ 📈)    |     859,133 ($`\color{green}{+13\%}`$ 📈)   |   4,987,739 ($`\color{green}{+13\%}`$ 📈)   |
-| March     |   14,002 ($`\color{red}{-16\%}`$ 📉)     |   82,823 ($`\color{green}{+4\%}`$ 📈)    |     876,585 ($`\color{green}{+2\%}`$ 📈)    |   5,192,383 ($`\color{green}{+5\%}`$ 📈)    |
-| April     |   14,000 ($`\color{red}{-18\%}`$ 📉)     |   82,895 ($`\color{green}{+3\%}`$ 📈)    |     880,163 ($`\color{green}{+8\%}`$ 📈)    |   5,190,016 ($`\color{green}{+6\%}`$ 📈)    |
-| May       |   14,911 ($`\color{red}{-20\%}`$ 📉)     |   84,721 ($`\color{green}{+3\%}`$ 📈)    |     884,892 ($`\color{green}{+8\%}`$ 📈)    |   5,286,334 ($`\color{green}{+2\%}`$ 📈)    |
-| June      |   15,392 ($`\color{red}{-17\%}`$ 📉)     |   83,975 ($`\color{green}{+1\%}`$ 📈)    |     830,173 ($`\color{green}{+2\%}`$ 📈)    |   5,010,242 ($`\color{red}{-1\%}`$ 📉)      |
-| July      |   17,727 ($`\color{red}{-15\%}`$ 📉)     |   87,412 ($`\color{green}{+2\%}`$ 📈)    |     866,631 ($`\color{green}{+3\%}`$ 📈)    |   5,156,797 ($`\color{red}{-1\%}`$ 📉)      |
-| August    |   20,234 ($`\color{red}{-18\%}`$ 📉)     |   89,952 ($`\color{red}{-1\%}`$ 📉)      |     842,426 ($`\color{red}{-3\%}`$ 📉)      |   5,236,034 ($`\color{red}{-5\%}`$ 📉)      |
-| September |   20,418 ($`\color{red}{-19\%}`$ 📉)     |   91,749 ($`\color{green}{+3\%}`$ 📈)    |     925,101 ($`\color{red}{-3\%}`$ 📉)      |   5,711,423 ($`\color{red}{-5\%}`$ 📉)      |
-| October   |   15,170 ($`\color{red}{-21\%}`$ 📉)     |   88,219 ($`\color{red}{-5\%}`$ 📉)      |     923,945 ($`\color{red}{-0\%}`$ 📉)      |   5,394,491 ($`\color{red}{-5\%}`$ 📉)      |
-| November  |   12,268 ($`\color{red}{-28\%}`$ 📉)     |   85,297 ($`\color{red}{-1\%}`$ 📉)      |     824,799 ($`\color{red}{-8\%}`$ 📉)      |   4,967,513 ($`\color{red}{-7\%}`$ 📉)      |
-| December  |   11,933 ($`\color{red}{-26\%}`$ 📉)     |   83,343 ($`\color{red}{-3\%}`$ 📉)      |     830,501 ($`\color{red}{-4\%}`$ 📉)      |   4,697,978 ($`\color{red}{-6\%}`$ 📉)      |
+| January   |   17,274 ($`\color{red}-9\%`$ 📉)        |   85,053 ($`\color{green}+3\%`$ 📈)      |     841,261 ($`\color{green}+3\%`$ 📈)      |   4,906,064 ($`\color{red}-1\%`$ 📉)        |
+| February  |   13,794 ($`\color{red}-9\%`$ 📉)        |   81,368 ($`\color{green}+7\%`$ 📈)      |     859,133 ($`\color{green}+13\%`$ 📈)     |   4,987,739 ($`\color{green}+13\%`$ 📈)     |
+| March     |   14,002 ($`\color{red}-16\%`$ 📉)       |   82,823 ($`\color{green}+4\%`$ 📈)      |     876,585 ($`\color{green}+2\%`$ 📈)      |   5,192,383 ($`\color{green}+5\%`$ 📈)      |
+| April     |   14,000 ($`\color{red}-18\%`$ 📉)       |   82,895 ($`\color{green}+3\%`$ 📈)      |     880,163 ($`\color{green}+8\%`$ 📈)      |   5,190,016 ($`\color{green}+6\%`$ 📈)      |
+| May       |   14,911 ($`\color{red}-20\%`$ 📉)       |   84,721 ($`\color{green}+3\%`$ 📈)      |     884,892 ($`\color{green}+8\%`$ 📈)      |   5,286,334 ($`\color{green}+2\%`$ 📈)      |
+| June      |   15,392 ($`\color{red}-17\%`$ 📉)       |   83,975 ($`\color{green}+1\%`$ 📈)      |     830,173 ($`\color{green}+2\%`$ 📈)      |   5,010,242 ($`\color{red}-1\%`$ 📉)        |
+| July      |   17,727 ($`\color{red}-15\%`$ 📉)       |   87,412 ($`\color{green}+2\%`$ 📈)      |     866,631 ($`\color{green}+3\%`$ 📈)      |   5,156,797 ($`\color{red}-1\%`$ 📉)        |
+| August    |   20,234 ($`\color{red}-18\%`$ 📉)       |   89,952 ($`\color{red}-1\%`$ 📉)        |     842,426 ($`\color{red}-3\%`$ 📉)        |   5,236,034 ($`\color{red}-5\%`$ 📉)        |
+| September |   20,418 ($`\color{red}-19\%`$ 📉)       |   91,749 ($`\color{green}+3\%`$ 📈)      |     925,101 ($`\color{red}-3\%`$ 📉)        |   5,711,423 ($`\color{red}-5\%`$ 📉)        |
+| October   |   15,170 ($`\color{red}-21\%`$ 📉)       |   88,219 ($`\color{red}-5\%`$ 📉)        |     923,945 ($`\color{red}-0\%`$ 📉)        |   5,394,491 ($`\color{red}-5\%`$ 📉)        |
+| November  |   12,268 ($`\color{red}-28\%`$ 📉)       |   85,297 ($`\color{red}-1\%`$ 📉)        |     824,799 ($`\color{red}-8\%`$ 📉)        |   4,967,513 ($`\color{red}-7\%`$ 📉)        |
+| December  |   11,933 ($`\color{red}-26\%`$ 📉)       |   83,343 ($`\color{red}-3\%`$ 📉)        |     830,501 ($`\color{red}-4\%`$ 📉)        |   4,697,978 ($`\color{red}-6\%`$ 📉)        |
 
 </details>
 
@@ -442,34 +442,34 @@ The statistics anonymously tracked and reported by the application.
 
 | Month     | New Users (YoY%)                         | Users (YoY%)                             | Sessions (YoY%)                             | Screen Views (YoY%)                         |
 |:--------- | ----------------------------------------:| ----------------------------------------:| -------------------------------------------:| -------------------------------------------:|
-| January   |   12,061 ($`\color{red}{-30\%}`$ 📉)     |   82,517 ($`\color{red}{-3\%}`$ 📉)      |     834,461 ($`\color{red}{-1\%}`$ 📉)      |   4,721,333 ($`\color{red}{-4\%}`$ 📉)      |
-| February  |   11,148 ($`\color{red}{-19\%}`$ 📉)     |   79,765 ($`\color{red}{-2\%}`$ 📉)      |     783,834 ($`\color{red}{-9\%}`$ 📉)      |   4,934,473 ($`\color{red}{-1\%}`$ 📉)      |
-| March     |   10,648 ($`\color{red}{-24\%}`$ 📉)     |   81,244 ($`\color{red}{-2\%}`$ 📉)      |     819,037 ($`\color{red}{-7\%}`$ 📉)      |   5,357,757 ($`\color{green}{+3\%}`$ 📈)    |
-| April     |   10,792 ($`\color{red}{-23\%}`$ 📉)     |   79,937 ($`\color{red}{-4\%}`$ 📉)      |     828,522 ($`\color{red}{-6\%}`$ 📉)      |   5,585,265 ($`\color{green}{+8\%}`$ 📈)    |
-| May       |   12,058 ($`\color{red}{-19\%}`$ 📉)     |   83,405 ($`\color{red}{-2\%}`$ 📉)      |     868,349 ($`\color{red}{-2\%}`$ 📉)      |   5,915,222 ($`\color{green}{+12\%}`$ 📈)   |
-| June      |   13,018 ($`\color{red}{-15\%}`$ 📉)     |   84,909 ($`\color{green}{+1\%}`$ 📈)    |     820,956 ($`\color{red}{-1\%}`$ 📉)      |   5,883,732 ($`\color{green}{+17\%}`$ 📈)   |
-| July      |   14,451 ($`\color{red}{-18\%}`$ 📉)     |   85,828 ($`\color{red}{-2\%}`$ 📉)      |     806,774 ($`\color{red}{-7\%}`$ 📉)      |   5,527,556 ($`\color{green}{+7\%}`$ 📈)    |
-| August    |   15,097 ($`\color{red}{-25\%}`$ 📉)     |   85,922 ($`\color{red}{-4\%}`$ 📉)      |     768,228 ($`\color{red}{-9\%}`$ 📉)      |   5,750,337 ($`\color{green}{+10\%}`$ 📈)   |
-| September |   15,498 ($`\color{red}{-24\%}`$ 📉)     |   87,736 ($`\color{red}{-4\%}`$ 📉)      |     876,452 ($`\color{red}{-5\%}`$ 📉)      |   6,248,473 ($`\color{green}{+9\%}`$ 📈)    |
-| October   |   11,720 ($`\color{red}{-23\%}`$ 📉)     |   84,149 ($`\color{red}{-5\%}`$ 📉)      |     840,516 ($`\color{red}{-9\%}`$ 📉)      |   5,889,794 ($`\color{green}{+9\%}`$ 📈)    |
-| November  |   10,964 ($`\color{red}{-11\%}`$ 📉)     |   84,006 ($`\color{red}{-2\%}`$ 📉)      |     777,173 ($`\color{red}{-6\%}`$ 📉)      |   5,500,607 ($`\color{green}{+11\%}`$ 📈)   |
-| December  |   10,220 ($`\color{red}{-14\%}`$ 📉)     |   79,656 ($`\color{red}{-4\%}`$ 📉)      |     764,792 ($`\color{red}{-8\%}`$ 📉)      |   5,238,733 ($`\color{green}{+12\%}`$ 📈)   |
+| January   |   12,061 ($`\color{red}-30\%`$ 📉)       |   82,517 ($`\color{red}-3\%`$ 📉)        |     834,461 ($`\color{red}-1\%`$ 📉)        |   4,721,333 ($`\color{red}-4\%`$ 📉)        |
+| February  |   11,148 ($`\color{red}-19\%`$ 📉)       |   79,765 ($`\color{red}-2\%`$ 📉)        |     783,834 ($`\color{red}-9\%`$ 📉)        |   4,934,473 ($`\color{red}-1\%`$ 📉)        |
+| March     |   10,648 ($`\color{red}-24\%`$ 📉)       |   81,244 ($`\color{red}-2\%`$ 📉)        |     819,037 ($`\color{red}-7\%`$ 📉)        |   5,357,757 ($`\color{green}+3\%`$ 📈)      |
+| April     |   10,792 ($`\color{red}-23\%`$ 📉)       |   79,937 ($`\color{red}-4\%`$ 📉)        |     828,522 ($`\color{red}-6\%`$ 📉)        |   5,585,265 ($`\color{green}+8\%`$ 📈)      |
+| May       |   12,058 ($`\color{red}-19\%`$ 📉)       |   83,405 ($`\color{red}-2\%`$ 📉)        |     868,349 ($`\color{red}-2\%`$ 📉)        |   5,915,222 ($`\color{green}+12\%`$ 📈)     |
+| June      |   13,018 ($`\color{red}-15\%`$ 📉)       |   84,909 ($`\color{green}+1\%`$ 📈)      |     820,956 ($`\color{red}-1\%`$ 📉)        |   5,883,732 ($`\color{green}+17\%`$ 📈)     |
+| July      |   14,451 ($`\color{red}-18\%`$ 📉)       |   85,828 ($`\color{red}-2\%`$ 📉)        |     806,774 ($`\color{red}-7\%`$ 📉)        |   5,527,556 ($`\color{green}+7\%`$ 📈)      |
+| August    |   15,097 ($`\color{red}-25\%`$ 📉)       |   85,922 ($`\color{red}-4\%`$ 📉)        |     768,228 ($`\color{red}-9\%`$ 📉)        |   5,750,337 ($`\color{green}+10\%`$ 📈)     |
+| September |   15,498 ($`\color{red}-24\%`$ 📉)       |   87,736 ($`\color{red}-4\%`$ 📉)        |     876,452 ($`\color{red}-5\%`$ 📉)        |   6,248,473 ($`\color{green}+9\%`$ 📈)      |
+| October   |   11,720 ($`\color{red}-23\%`$ 📉)       |   84,149 ($`\color{red}-5\%`$ 📉)        |     840,516 ($`\color{red}-9\%`$ 📉)        |   5,889,794 ($`\color{green}+9\%`$ 📈)      |
+| November  |   10,964 ($`\color{red}-11\%`$ 📉)       |   84,006 ($`\color{red}-2\%`$ 📉)        |     777,173 ($`\color{red}-6\%`$ 📉)        |   5,500,607 ($`\color{green}+11\%`$ 📈)     |
+| December  |   10,220 ($`\color{red}-14\%`$ 📉)       |   79,656 ($`\color{red}-4\%`$ 📉)        |     764,792 ($`\color{red}-8\%`$ 📉)        |   5,238,733 ($`\color{green}+12\%`$ 📈)     |
 
 `▶ 2026`
 
 | Month     | New Users (YoY%)                         | Users (YoY%)                             | Sessions (YoY%)                             | Screen Views (YoY%)                         |
 |:--------- | ----------------------------------------:| ----------------------------------------:| -------------------------------------------:| -------------------------------------------:|
-| January   |    9,947 ($`\color{red}{-18\%}`$ 📉)     |   76,867 ($`\color{red}{-7\%}`$ 📉)      |     775,693 ($`\color{red}{-7\%}`$ 📉)      |   5,264,844 ($`\color{green}{+12\%}`$ 📈)   |
-| February  |    7,890 ($`\color{red}{-29\%}`$ 📉)     |   71,914 ($`\color{red}{-10\%}`$ 📉)     |     691,590 ($`\color{red}{-12\%}`$ 📉)     |   4,769,741 ($`\color{red}{-3\%}`$ 📉)      |
-| March     |    8,707 ($`\color{red}{-18\%}`$ 📉)     |   75,692 ($`\color{red}{-7\%}`$ 📉)      |     763,753 ($`\color{red}{-7\%}`$ 📉)      |   5,162,794 ($`\color{red}{-4\%}`$ 📉)      |
-| April     |    8,377 ($`\color{red}{-22\%}`$ 📉)     |   73,949 ($`\color{red}{-7\%}`$ 📉)      |     749,241 ($`\color{red}{-10\%}`$ 📉)     |   5,201,818 ($`\color{red}{-7\%}`$ 📉)      |
-| May       |    9,722 ($`\color{red}{-19\%}`$ 📉)     |   76,144 ($`\color{red}{-9\%}`$ 📉)      |     783,087 ($`\color{red}{-10\%}`$ 📉)     |   5,740,848 ($`\color{red}{-3\%}`$ 📉)      |
-| June      |    9,611 ($`\color{red}{-26\%}`$ 📉)     |   75,514 ($`\color{red}{-11\%}`$ 📉)     |     758,708 ($`\color{red}{-8\%}`$ 📉)      |   5,621,166 ($`\color{red}{-4\%}`$ 📉)      |
-| July      |    9,963 ($`\color{red}{-31\%}`$ 📉)     |   75,426 ($`\color{red}{-12\%}`$ 📉)     |     732,699 ($`\color{red}{-9\%}`$ 📉)      |   5,443,767 ($`\color{red}{-2\%}`$ 📉)      |
-| August    |   11,283 ($`\color{red}{-25\%}`$ 📉)     |   77,453 ($`\color{red}{-10\%}`$ 📉)     |     715,131 ($`\color{red}{-7\%}`$ 📉)      |   5,387,797 ($`\color{red}{-6\%}`$ 📉)      |
-| September |   11,332 ($`\color{red}{-27\%}`$ 📉)     |   75,678 ($`\color{red}{-14\%}`$ 📉)     |     777,788 ($`\color{red}{-11\%}`$ 📉)     |   5,838,862 ($`\color{red}{-7\%}`$ 📉)      |
-| October   |    8,956 ($`\color{red}{-24\%}`$ 📉)     |   73,925 ($`\color{red}{-12\%}`$ 📉)     |     752,721 ($`\color{red}{-10\%}`$ 📉)     |   5,684,251 ($`\color{red}{-3\%}`$ 📉)      |
-| November  |    7,277 ($`\color{red}{-34\%}`$ 📉)     |   72,137 ($`\color{red}{-14\%}`$ 📉)     |     716,377 ($`\color{red}{-8\%}`$ 📉)      |   5,284,172 ($`\color{red}{-4\%}`$ 📉)      |
+| January   |    9,947 ($`\color{red}-18\%`$ 📉)       |   76,867 ($`\color{red}-7\%`$ 📉)        |     775,693 ($`\color{red}-7\%`$ 📉)        |   5,264,844 ($`\color{green}+12\%`$ 📈)     |
+| February  |    7,890 ($`\color{red}-29\%`$ 📉)       |   71,914 ($`\color{red}-10\%`$ 📉)       |     691,590 ($`\color{red}-12\%`$ 📉)       |   4,769,741 ($`\color{red}-3\%`$ 📉)        |
+| March     |    8,707 ($`\color{red}-18\%`$ 📉)       |   75,692 ($`\color{red}-7\%`$ 📉)        |     763,753 ($`\color{red}-7\%`$ 📉)        |   5,162,794 ($`\color{red}-4\%`$ 📉)        |
+| April     |    8,377 ($`\color{red}-22\%`$ 📉)       |   73,949 ($`\color{red}-7\%`$ 📉)        |     749,241 ($`\color{red}-10\%`$ 📉)       |   5,201,818 ($`\color{red}-7\%`$ 📉)        |
+| May       |    9,722 ($`\color{red}-19\%`$ 📉)       |   76,144 ($`\color{red}-9\%`$ 📉)        |     783,087 ($`\color{red}-10\%`$ 📉)       |   5,740,848 ($`\color{red}-3\%`$ 📉)        |
+| June      |    9,611 ($`\color{red}-26\%`$ 📉)       |   75,514 ($`\color{red}-11\%`$ 📉)       |     758,708 ($`\color{red}-8\%`$ 📉)        |   5,621,166 ($`\color{red}-4\%`$ 📉)        |
+| July      |    9,963 ($`\color{red}-31\%`$ 📉)       |   75,426 ($`\color{red}-12\%`$ 📉)       |     732,699 ($`\color{red}-9\%`$ 📉)        |   5,443,767 ($`\color{red}-2\%`$ 📉)        |
+| August    |   11,283 ($`\color{red}-25\%`$ 📉)       |   77,453 ($`\color{red}-10\%`$ 📉)       |     715,131 ($`\color{red}-7\%`$ 📉)        |   5,387,797 ($`\color{red}-6\%`$ 📉)        |
+| September |   11,332 ($`\color{red}-27\%`$ 📉)       |   75,678 ($`\color{red}-14\%`$ 📉)       |     777,788 ($`\color{red}-11\%`$ 📉)       |   5,838,862 ($`\color{red}-7\%`$ 📉)        |
+| October   |    8,956 ($`\color{red}-24\%`$ 📉)       |   73,925 ($`\color{red}-12\%`$ 📉)       |     752,721 ($`\color{red}-10\%`$ 📉)       |   5,684,251 ($`\color{red}-3\%`$ 📉)        |
+| November  |    7,277 ($`\color{red}-34\%`$ 📉)       |   72,137 ($`\color{red}-14\%`$ 📉)       |     716,377 ($`\color{red}-8\%`$ 📉)        |   5,284,172 ($`\color{red}-4\%`$ 📉)        |
 
 <!-- UPDATE HERE -->
 
