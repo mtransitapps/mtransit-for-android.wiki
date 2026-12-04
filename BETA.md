@@ -47,6 +47,10 @@ _all available publicly_
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-gers-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Gers liO 32 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_gers_lio_bus)
 
+### Lot (46)
+
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-lot-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Lot liO 46 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_lot_lio_bus)
+
 ### Hautes-Pyrénées (65)
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-hautes-pyrenees-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Hautes-Pyrénées liO 65 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_hautes_pyrenees_lio_bus)
