@@ -1,15 +1,20 @@
 # How to add new transit agency module (WIP) ➕🆕
 
 ## Git repository setup
+
 - Pick project directory ID: 
 > 2 letter country code + location + agency name + transport mode 
 (xx-location-transit-agency-bus)
-- Template repository: https://github.com/mtransitapps/xx-location-transit-agency-type-android
+
+- [Use template repository](https://github.com/new?template_name=xx-location-transit-agency-type-android&template_owner=mtransitapps): https://github.com/mtransitapps/xx-location-transit-agency-type-android
 ```
-gh repo create mtransitapps/xx-location-transit-agency-bus-android --disable-wiki --public --template mtransitapps/xx-location-transit-agency-type-android --clone
+gh repo create mtransitapps/<countrycode-location-agency-name-type-android> --disable-wiki --public --template mtransitapps/xx-location-transit-agency-type-android --clone
 ```
+<!--
 - _(Alternative: use an existing module repository as a starting point)_
-- [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/xx-location-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README & LICENSE to have 1 commit on the default branch <!-- or use `git commit --allow-empty -m "First commit" & git push` after cloning --> ([gh repo create](https://cli.github.com/manual/gh_repo_create))
+--->
+
+- OR [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/xx-location-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README & LICENSE to have 1 commit on the default branch <!-- or use `git commit --allow-empty -m "First commit" & git push` after cloning --> ([gh repo create](https://cli.github.com/manual/gh_repo_create))
 ```
 gh repo create mtransitapps/xx-location-transit-agency-bus-android --disable-wiki --public --add-readme --license=apache-2.0 --clone
 ```
@@ -25,12 +30,19 @@ gh repo edit --description "DSsdas" --homepage ""
 git clone git@github.com:mtransitapps/xx-location-transit-agency-bus.git
 ```
 -->
-<!--
-- Create `mmathieum` branch (TO BE DEPRECATED LATER)
+- Create setup branch:
 ```
-git switch -C mmathieum
+git switch -c <username>/setup
 ```
--->
+- Create Setup issue from [template](https://github.com/mtransitapps/xx-location-transit-agency-type-android/blob/master/.github/ISSUE_TEMPLATE/module-setup.md):
+```
+gh issue create --template "Setup module" --assignee "@me"
+```
+Local git submodules setup:
+```
+./sh/git/submodules_init.sh`.
+```
+
 <!-- TODO: init repo values from GTFS/GBFS url -->
 ## Agency config setup
 
@@ -106,14 +118,20 @@ git switch -C mmathieum
     ```
 
 ## Initial pull request
-- Init repo with [code_setup.sh](https://github.com/mtransitapps/commons/blob/master/code_setup.sh) from [commons repo](https://github.com/mtransitapps/commons) in another directory (needed for CI workflows)
+- Deploy shared & generated files with [commons:sh/shared_setup.sh](https://github.com/mtransitapps/commons/blob/master/sh/shared_setup.sh)
 ```
-../other_directory/commons/code_setup.sh
+./commons/sh/shared_setup.sh
 ```
 - verify generated files (git submodules...) and stage all current changes with `git add .`
 - (RDS agencies only) <- this _should be_ done automatically when opening the PR <!-- TODO: check this for next agency -->
-  - download input data with `./download_only.sh`
-  - prepare downloaded input data with `./prepare_only.sh`
+  - download input data with [commons:shared-opt-dir/agency-parser/sh/download.sh](https://github.com/mtransitapps/commons/blob/master/shared-opt-dir/agency-parser/sh/download.sh):
+  ```
+  ./agency-parser/sh/download.sh
+  ```
+  - prepare downloaded input data with [commons:shared-opt-dir/agency-parser/sh/prepare_only.sh](https://github.com/mtransitapps/commons/blob/master/shared-opt-dir/agency-parser/sh/prepare_only.sh):
+  ```
+  ./agency-parser/sh/prepare_only.sh
+  ```
   - parse current data with `./parse_current.sh`
   <!-- - parse next data with `./parse_next.sh` DONE automatically in PR -->
   - verify and stage all new changes with with `git add .`
