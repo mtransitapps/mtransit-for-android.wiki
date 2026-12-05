@@ -12,9 +12,9 @@ gh repo create mtransitapps/<countrycode-location-agency-name-type-android> --di
 ```
 <!--
 - _(Alternative: use an existing module repository as a starting point)_
---->
+-->
 
-- OR [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/xx-location-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README & LICENSE to have 1 commit on the default branch <!-- or use `git commit --allow-empty -m "First commit" & git push` after cloning --> ([gh repo create](https://cli.github.com/manual/gh_repo_create))
+- _(OR [Create new git repository](https://github.com/organizations/mtransitapps/repositories/new) `https://github.com/mtransitapps/xx-location-transit-agency-bus-android` with default branch `master` (default for `mtransitapps` org) and a README & LICENSE to have 1 commit on the default branch <!-- or use `git commit --allow-empty -m "First commit" & git push` after cloning --> ([gh repo create](https://cli.github.com/manual/gh_repo_create)))_
 ```
 gh repo create mtransitapps/xx-location-transit-agency-bus-android --disable-wiki --public --add-readme --license=apache-2.0 --clone
 ```
@@ -40,7 +40,7 @@ gh issue create --template "Setup module" --assignee "@me"
 ```
 Local git submodules setup:
 ```
-./sh/git/submodules_init.sh`.
+./sh/git/submodules_init.sh
 ```
 
 <!-- TODO: init repo values from GTFS/GBFS url -->
@@ -111,11 +111,13 @@ Local git submodules setup:
       - `rss_values.xml`: RSS news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/rss_values.xml))
       - `twitter_values.xml`: Twitter/X news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/twitter_values.xml))
       - `youtube_values.xml`: YouTube news settings ([source](https://github.com/mtransitapps/commons-android/blob/master/src/main/res/values/youtube_values.xml))
-  - `src/play/listings/`
+  - `src/play/listings/` (automatically generated)
+  <!--
     - generate images with:
     ```
     gh workflow run mt-image-gen.yml --ref $(git rev-parse --abbrev-ref HEAD) -f commitDirectly=true
     ```
+  -->
 
 ## Initial pull request
 - Deploy shared & generated files with [commons:sh/shared_setup.sh](https://github.com/mtransitapps/commons/blob/master/sh/shared_setup.sh)
@@ -132,20 +134,26 @@ Local git submodules setup:
   ```
   ./agency-parser/sh/prepare_only.sh
   ```
-  - parse current data with `./parse_current.sh`
-  <!-- - parse next data with `./parse_next.sh` DONE automatically in PR -->
+  - parse current data with [commons:shared-opt-dir/agency-parser/sh/parse_current.sh](https://github.com/mtransitapps/commons/blob/master/shared-opt-dir/agency-parser/sh/parse_current.sh)
+  ```
+  ./agency-parser/sh/parse_current.sh
+  ```
+  <!-- - parse next data with [commons:shared-opt-dir/agency-parser/sh/parse_next.sh](https://github.com/mtransitapps/commons/blob/master/shared-opt-dir/agency-parser/sh/parse_next.sh) DONE automatically in PR -->
   - verify and stage all new changes with with `git add .`
-- Create "setup" branch with `git switch -C setup`
+<!-- - Create "setup" branch with `git switch -C setup` -->
 - Commit and push staged changes with `git commit -m "Setup" && git push`
 - Open pull request for this branch with `gh pr create --draft --assignee "@me" --fill-first`
-- _((?) Create [app screenshots](/#app-screenshots) now)_
-```
-gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEAD) -f buildFromSource=true
-```
+
 - Once PR looks good✨, it can be merged🔀.
 <!-- - (?) Then manually trigger `mt-sync-code-data.yml` workflow to generate 1st GitHub release with an release APK asset -->
 <!-- - (?) Can trigger `mt-release.yml` workflow to generate 1st AAB. -->
-- Add to **DEV build status** dashboard [data/modules.json](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/data/modules.json) in [mtransitapps.github.io](https://github.com/mtransitapps/mtransitapps.github.io)
+
+- Trigger [app screenshots](/#app-screenshots) workflow with:
+```
+gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEAD) -f buildFromSource=true
+```
+- Once app screenshots are captured, review them to ensure they are correct and can be merged🔀. (if not during service hours, plan to retake screenshot next business day during service hours)
+- Add to agency modules list [data/modules.json](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/data/modules.json) in [mtransitapps.github.io](https://github.com/mtransitapps/mtransitapps.github.io) with "internal" "store" channel
 <!-- - Update [ISSUE_TEMPLATE/modules-list.md](https://github.com/mtransitapps/mtransit-for-android/blob/master/.github/ISSUE_TEMPLATE/modules-list.md) -->
 <!--
 - ... (WIP)
@@ -156,7 +164,7 @@ gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEA
 <!-- TODO HERE NOW -->
 <!-- - After `MT sync code & data` workflow has run on PR, pull latest changes with `git pull` -->
 ## Play Store setup
-_(need Play Store console access)_
+_(need (Admin?) Play Store console access)_
 - Create new app on [Play Store console](https://play.google.com/console/developers/create-new-app)
   - `App name`: from `/app-android/src/main/play/listings/en-US/title.txt`
   - `Package name`: from `/config/pkg`
@@ -185,6 +193,7 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
     - `Advertising ID` > 🔘 `No`
     - `Ads` > 🔘 `No, my app does not contain ads`
     - `App access` > 🔘 `All functionality in my app is available without any access restrictions`
+    - `App-level trader status and Terms of Service` > 🔘 `No, my trader status does not apply to this app`
     - `Content ratings`
       - `Email address`, `All Other App Types`, ☑️ `I agree... IARC`
       - 🔘 `No` for all questions.
@@ -230,31 +239,33 @@ gh workflow run mt-store-listing-push.yml --ref $(git rev-parse --abbrev-ref HEA
     - `Internal testing`
       - `Testers`:
         - 🔘 Email lists: ☑️`MonTransit Team`
-        - Click on 🔗`Copy link` to get the testing URL
-      - `Create new release`
-        - **IMPORTANT** ⚠️ > `Change signing key` 🔐 > Confirm:
-          - `Use the same key as another app in this developer account` > select any app
-          - ☑️ Confirm change key is set in `Protected with Play` > `App signing` (`.../keymanagement` in URL)
-            - `App signing key certificate`
-              - `MD5 certificate fingerprint`: `6C:73...F0:D9`
-              - `SHA-1 certificate fingerprint`: `EE:6B...F6:39`
-              - `SHA-256 certificate fingerprint`: `F8:EA...DA:7A`
-            - `Upload key certificate`
-              - `MD5 certificate fingerprint`: `51:ED...43:BE`
-              - `SHA-1 certificate fingerprint`: `B7:86...75:52`
-              - `SHA-256 certificate fingerprint`: `60:3D...B4:3B`
-        <!-- - Make an App bundle with (and _Upload_ it.): 
-          ```
-           gh workflow run mt-release.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true -f skipPublishRelease=true
-           ```
-        - `Release name` should auto-fill (like: `YY.MM.DDr0000`)
-        - `Release notes` should come from `/app-android/src/main/play/release-notes/*/default.txt`
-        - `NEXT` > `Save` -->
-        - Use workflow to publish release to `Internal`
-        ```
-        gh workflow run mt-release.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true
-        ```
-        - ⬇️Install & 🧪test the app quickly
+        <!-- - Click on 🔗`Copy link` to get the testing URL (available after 1st bundle is uploaded) -->
+- `Protected with Play` > `Play Store protection` > `Manage Play app signing`
+  - **IMPORTANT** ⚠️ > `Change signing key` 🔐 > Confirm:
+    - `Use the same key as another app in this developer account` > select any app
+    - ☑️ Confirm change key is set in `Protected with Play` > `App signing` (`.../keymanagement` in URL)
+      - `App signing key certificate`
+        - `MD5 certificate fingerprint`: `6C:73...F0:D9`
+        - `SHA-1 certificate fingerprint`: `EE:6B...F6:39`
+        - `SHA-256 certificate fingerprint`: `F8:EA...DA:7A`
+      - `Upload key certificate`
+        - `MD5 certificate fingerprint`: `51:ED...43:BE`
+        - `SHA-1 certificate fingerprint`: `B7:86...75:52`
+        - `SHA-256 certificate fingerprint`: `60:3D...B4:3B`
+  <!-- - Make an App bundle with (and _Upload_ it.): 
+    ```
+      gh workflow run mt-release.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true -f skipPublishRelease=true
+      ```
+  - `Release name` should auto-fill (like: `YY.MM.DDr0000`)
+  - `Release notes` should come from `/app-android/src/main/play/release-notes/*/default.txt`
+  - `NEXT` > `Save` -->
+- Use workflow to publish release to `Internal`
+```
+gh workflow run mt-release.yml --ref $(git rev-parse --abbrev-ref HEAD) -f allowNonDefault=true
+```
+- `Test and release` > `Testing` > `Internal testing` > `Testers`
+  - 🔗`Copy link` to get the testing URL (available after 1st bundle is uploaded)
+-  ⬇️Install & 🧪test the app quickly
 <!-- - `Publishing overview`
   - `Sent X changes for review`
 -->
@@ -311,26 +322,47 @@ gh workflow run mt-record-screenshots.yml --ref $(git rev-parse --abbrev-ref HEA
 - Commit the app screenshots in `/app-android/src/main/play/listings/*/graphics/*-screenshots`
 -->
 
-## Production release
-<!-- - Check if the Play Store listing looks good -->
-- Publish in `Production` on the Play Store:
+<!-- >
+## Beta (private) release (optional)
+If app is not going directly to `Production`, you can release it to the `Beta (Private)` channel first:
 - `Test and release` > `Latest releases and bundles`
-  - Select the `Internal` track
-  <!-- - Select the `Beta (Private)` track -->
-  - Click on `Promote release` -> `Production`
+  - Select the `Internal testing` track
+  - Click on `Promote release` -> `Closed Testing` -> `Closed Testing - Beta (Private)`
   - Click on `Next` then `Save`
 - `Publishing overview`
   - `Sent X changes for review`
 
-**WAIT** 🔄 until `Production` channel is published.
+**WAIT** 🔄 until `Beta (Private)` channel is published.
+-->
+## Production or Beta (Private) release
+_(If the app is not going to `Production` directly, use the `Beta (Private)` channel)_
+<!-- - Check if the Play Store listing looks good -->
+Publish in `Production` or `Beta (Private)` on the Play Store:
+- `Test and release` > `Latest releases and bundles`
+  - Select the the latest release in `Internal` or `Beta (Private)` track
+  <!-- - Select the `Beta (Private)` track -->
+  - Click on `Promote release` -> `Production` or `Beta (Private)`
+  - Click on `Next` then `Save`
+- `Publishing overview`
+  - `Sent X changes for review`
 
-## Post production release tasks
-- Use `mt-store-channels.yml` to <!-- add an empty `/config/store/production` file to --> enable automatic app updates in `Production` channel
-- Update [data/modules.json](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/data/modules.json) in [mtransitapps.github.io](https://github.com/mtransitapps/mtransitapps.github.io) to set `"store": "production"` for the agency module.
-<!--  - add agency inside [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json)
+**WAIT** 🔄 until `Production` or `Beta (Private)` channel is published.
+
+## Post Production or Beta (Private) release tasks
+- Use `mt-store-channels.yml` to <!-- add an empty `/config/store/production` file to --> enable automatic app updates in `Production` or `Beta (Private)` channel
+```
+gh workflow run mt-store-channels.yml --ref $(git rev-parse --abbrev-ref HEAD) -f production=enable
+```
+```
+gh workflow run mt-store-channels.yml --ref $(git rev-parse --abbrev-ref HEAD) -f beta-private=enable
+```
+- Update [data/modules.json](https://github.com/mtransitapps/mtransitapps.github.io/blob/master/data/modules.json) in [mtransitapps.github.io](https://github.com/mtransitapps/mtransitapps.github.io) to set `"store": "production"` or `"store": "beta-private"` for the agency module.
+  <!--
+  - add agency inside [modules.json](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/raw/modules.json)
   - bump version [modules_values.xml [module_db_version]](https://github.com/mtransitapps/mtransit-for-android/blob/master/app-android/src/main/res/values/modules_values.xml)
   -->
-- Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps)
+- Update [wiki/Apps](https://github.com/mtransitapps/mtransit-for-android/wiki/Apps) or [wiki/BETA](https://github.com/mtransitapps/mtransit-for-android/wiki/BETA)
+- Close the `Setup` issue for the agency module 🎉
 
 ## `Setup` issue template
 
