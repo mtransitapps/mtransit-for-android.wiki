@@ -70,7 +70,7 @@
 -->
 
 ### France 🇫🇷 ([order?](https://www.letudiant.fr/classements/classement-des-villes-etudiantes.html)) ([starting](https://transport.data.gouv.fr/datasets/region/76?locale=fr&type=public-transit) [2](https://transport.data.gouv.fr/datasets/region/76?type=vehicles-sharing))
-  - Réseau interurbain liO Occitanie 🇫🇷 [GTFS](https://app.mecatran.com/utw/ws/gtfsfeed/static/lio?apiKey=2b160d626f783808095373766f18714901325e45&type=gtfs_lio) [source](https://transport.data.gouv.fr/datasets/reseau-lio-occitanie)
+  <!-- - Réseau interurbain liO Occitanie 🇫🇷 [GTFS](https://app.mecatran.com/utw/ws/gtfsfeed/static/lio?apiKey=2b160d626f783808095373766f18714901325e45&type=gtfs_lio) [source](https://transport.data.gouv.fr/datasets/reseau-lio-occitanie) -->
   - TER Occitanie (liO trains) (from SNCF France GTFS)
   - TaM Montpellier
   - Tango! Nîmes
