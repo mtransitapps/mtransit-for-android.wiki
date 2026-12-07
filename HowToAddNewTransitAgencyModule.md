@@ -36,7 +36,7 @@ git switch -c <username>/setup
 ```
 - Create Setup issue from [template](https://github.com/mtransitapps/xx-location-transit-agency-type-android/blob/master/.github/ISSUE_TEMPLATE/module-setup.md):
 ```
-gh issue create --template "Setup module" --assignee "@me"
+gh issue create --assignee "@me" --template "Setup module" --title "Setup" --type "Feature"
 ```
 Local git submodules setup:
 ```
