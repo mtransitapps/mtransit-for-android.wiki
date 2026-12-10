@@ -86,9 +86,9 @@
   - Nîmes — NemoVélo 🚲 
   - Alès — Ales'y
   - Bagnols-sur-Cèze — UGGO
-###### Haute-Garonne (31)
+<!-- ###### Haute-Garonne (31) -->
   <!-- - Tisséo Toulouse [source](https://data.toulouse-metropole.fr/explore/dataset/tisseo-gtfs/information/) [GTFS](https://www.data.gouv.fr/api/1/datasets/r/64318177-f5b5-4144-a6be-2d0f22d26c77) [RT](https://api.tisseo.fr/opendata/gtfsrt/GtfsRt.pb) -->
-  - VélÔToulouse 🚲 [GBFS](https://api.cyclocity.fr/contracts/toulouse/gbfs/v3/gbfs.json)
+  <!-- - VélÔToulouse 🚲 [GBFS](https://api.cyclocity.fr/contracts/toulouse/gbfs/v3/gbfs.json) -->
 <!-- ###### Gers (32) -->
 ###### Hérault (34)
   - TaM Montpellier
