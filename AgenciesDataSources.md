@@ -26,7 +26,7 @@
 ### Canada 🇨🇦
 - Maritime Bus [back](https://github.com/mtransitapps/ca-maritime-bus-android) [GTFS](https://data.trilliumtransit.com/gtfs/maritimebus-ca/maritimebus-ca.zip)
 - Rider Express bus [GTFS](https://riderexpress.ticpoi.com/public/routes/gtfs) [contact](https://riderexpress.ca/contact-us/) [RSS](view-source:https://riderexpress.ca/feed/)
-- Bird dock-less (free-floating)
+- 🔴  Bird dock-less (free-floating) 🛴
   - [Calgary](https://mds.bird.co/gbfs/v2/public/calgary/gbfs.json), [Edmonton](https://mds.bird.co/gbfs/v2/public/edmonton/gbfs.json), [Halifax](https://mds.bird.co/gbfs/v2/public/halifax/gbfs.json), [Hamilton](https://mds.bird.co/gbfs/v2/public/hamilton/gbfs.json), [Leduc](https://mds.bird.co/gbfs/v2/public/leduc/gbfs.json), [Ottawa](https://mds.bird.co/gbfs/v2/public/ottawa/gbfs.json), [Saskatoon](https://mds.bird.co/gbfs/v2/public/saskatoon/gbfs.json), [Vaughan](https://mds.bird.co/gbfs/v2/public/vaughan/gbfs.json)
 
 #### Alberta 🏴󠁣󠁡󠁡󠁢󠁿
