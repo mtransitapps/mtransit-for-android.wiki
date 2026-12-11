@@ -103,7 +103,7 @@
   - Tarbes TLP Mobilités
   - Tarbes — VLS TLP 🚲 
 ###### Pyrénées-Orientales (66)
-  - Pony Perpignan 🚲 [GBFS](https://proxy.transport.data.gouv.fr/resource/pony-perpignan-gbfs/gbfs.json)
+  - 🔴 Pony Perpignan 🚲 [GBFS](https://proxy.transport.data.gouv.fr/resource/pony-perpignan-gbfs/gbfs.json) (no docks 🚫🅿️) 
 ###### Tarn (81)
   - LibéA Albi
 ###### Tarn-et-Garonne (82)
