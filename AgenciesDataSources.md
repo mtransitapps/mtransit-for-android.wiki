@@ -27,15 +27,15 @@
 - Maritime Bus [back](https://github.com/mtransitapps/ca-maritime-bus-android) [GTFS](https://data.trilliumtransit.com/gtfs/maritimebus-ca/maritimebus-ca.zip)
 - Rider Express bus [GTFS](https://riderexpress.ticpoi.com/public/routes/gtfs) [contact](https://riderexpress.ca/contact-us/) [RSS](view-source:https://riderexpress.ca/feed/)
 
-<!--
-#### Alberta 🏴󠁣󠁡󠁡󠁢󠁿
-- ...
--->
 
-<!--
+#### Alberta 🏴󠁣󠁡󠁡󠁢󠁿
+- 🔴 Calgary Lime 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/calgary/gbfs.json) (no docks 🚫🅿️)
+- 🔴 Edmonton Lime 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/edmonton/gbfs.json) (no docks 🚫🅿️)
+
 #### British Columbia 🏴󠁣󠁡󠁢󠁣󠁿
-- ...
--->
+- 🔴 Kelowna Lime 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/kelowna/gbfs.json) (no docks 🚫🅿️)
+- 🔴 Vancouver Lime 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/vancouver_bc/gbfs.json) (no docks 🚫🅿️)
+- 🔴 Victoria Lime 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/victoria/gbfs.json) (no docks 🚫🅿️)
 
 #### New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
 - 🔴 Miramichi Transit [GTFS](https://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip)🕸️ [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
@@ -52,7 +52,9 @@
 
 #### Ontario 🏴󠁣󠁡󠁯󠁮󠁿
 - 🔴 Perth County - PC Connect Transit System [GTFS](https://www.perthcounty.ca/en/living-here/resources/files/Transportation/PCConnect_GTFS.zip)🕸️
-- [Hamilton Bike Share](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/24) 🚲 [GBFS](https://hamilton.socialbicycles.com/opendata/gbfs.json)
+- [Hamilton Sobi Bike Share](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/24) 🚲 [GBFS](https://hamilton.socialbicycles.com/opendata/gbfs.json)
+- 🔴 Mississauga Lime 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/mississauga/gbfs.json) (no docks 🚫🅿️)
+- 🔴 Ottawa Lime 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/ottawa/gbfs.json) (no docks 🚫🅿️)
 
 <!--
 #### Prince Edward Island 🏴󠁣󠁡󠁰󠁥󠁿
@@ -60,10 +62,14 @@
 -->
 
 #### Québec 🏴󠁣󠁡󠁱󠁣󠁿
-- [Navettes fluviales ARTM](https://www.artm.quebec/navettes-fluviales/) (summer only) [GTFS](https://exo.quebec/uploads/ressources-telechargeables/a-propos/donnees-ouvertes/artm/google_transit.zip) [fares](https://www.artm.quebec/navettes-fluviales/#titres-tarifs)
-- Saguenay Accès Vélo [GBFS](https://saguenay.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json)
+- 🟢 Saguenay Accès Vélo 🚲 [GBFS](https://saguenay.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json)
+- 🟠 🌞 [Navettes fluviales ARTM](https://www.artm.quebec/navettes-fluviales/) (summer only) [GTFS](https://exo.quebec/uploads/ressources-telechargeables/a-propos/donnees-ouvertes/artm/google_transit.zip) [fares](https://www.artm.quebec/navettes-fluviales/#titres-tarifs)
 - 🛑 [MRC de Joliette](https://github.com/mtransitapps/mtransit-for-android/issues/247) [SOURCE](https://mrcjoliette.qc.ca/transport-mrc-joliette/gtfs/) [GTFS](https://mrcjoliette-my.sharepoint.com/:u:/r/personal/direction_mrcjoliette_qc_ca/Documents/TERMINUS%20CIRCUIT%20SITE%20WEB/gtfs_MRCJoliette.zip?csf=1&web=1&e=YWuITp) 🔐
 - 🛑 Saguenay STS
+- 🛑 Locomotion 🚲 ...
+  - 🛑 Montreal [GBFS](https://locomotion.app/api/gbfs/3.0/montreal/gbfs)
+  - 🛑 Sherbrooke [GBFS](https://locomotion.app/api/gbfs/3.0/sherbrooke/gbfs)
+
 
 <!--
 #### Saskatchewan 🏴󠁣󠁡󠁳󠁫󠁿
