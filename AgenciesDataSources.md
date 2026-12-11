@@ -66,6 +66,7 @@
 - 🟠 🌞 [Navettes fluviales ARTM](https://www.artm.quebec/navettes-fluviales/) (summer only) [GTFS](https://exo.quebec/uploads/ressources-telechargeables/a-propos/donnees-ouvertes/artm/google_transit.zip) [fares](https://www.artm.quebec/navettes-fluviales/#titres-tarifs)
 - 🛑 [MRC de Joliette](https://github.com/mtransitapps/mtransit-for-android/issues/247) [SOURCE](https://mrcjoliette.qc.ca/transport-mrc-joliette/gtfs/) [GTFS](https://mrcjoliette-my.sharepoint.com/:u:/r/personal/direction_mrcjoliette_qc_ca/Documents/TERMINUS%20CIRCUIT%20SITE%20WEB/gtfs_MRCJoliette.zip?csf=1&web=1&e=YWuITp) 🔐
 - 🛑 Saguenay STS
+- 🔸 PBSC HQ 🏢 🚲 [GBFS](https://pbsn.publicbikesystem.net/customer/gbfs/v3.0/gbfs.json)
 - 🛑 Locomotion 🚲 ...
   - 🛑 Montreal [GBFS](https://locomotion.app/api/gbfs/3.0/montreal/gbfs)
   - 🛑 Sherbrooke [GBFS](https://locomotion.app/api/gbfs/3.0/sherbrooke/gbfs)
