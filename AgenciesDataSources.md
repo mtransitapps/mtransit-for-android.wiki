@@ -26,7 +26,8 @@
 ### Canada 🇨🇦
 - Maritime Bus [back](https://github.com/mtransitapps/ca-maritime-bus-android) [GTFS](https://data.trilliumtransit.com/gtfs/maritimebus-ca/maritimebus-ca.zip)
 - Rider Express bus [GTFS](https://riderexpress.ticpoi.com/public/routes/gtfs) [contact](https://riderexpress.ca/contact-us/) [RSS](view-source:https://riderexpress.ca/feed/)
-
+- Bird dock-less (free-floating)
+  - [Calgary](https://mds.bird.co/gbfs/v2/public/calgary/gbfs.json), [Edmonton](https://mds.bird.co/gbfs/v2/public/edmonton/gbfs.json), [Halifax](https://mds.bird.co/gbfs/v2/public/halifax/gbfs.json), [Hamilton](https://mds.bird.co/gbfs/v2/public/hamilton/gbfs.json), [Leduc](https://mds.bird.co/gbfs/v2/public/leduc/gbfs.json), [Ottawa](https://mds.bird.co/gbfs/v2/public/ottawa/gbfs.json), [Saskatoon](https://mds.bird.co/gbfs/v2/public/saskatoon/gbfs.json), [Vaughan](https://mds.bird.co/gbfs/v2/public/vaughan/gbfs.json)
 
 #### Alberta 🏴󠁣󠁡󠁡󠁢󠁿
 - 🔴 Calgary Lime 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/calgary/gbfs.json) (no docks 🚫🅿️)
@@ -35,7 +36,7 @@
 #### British Columbia 🏴󠁣󠁡󠁢󠁣󠁿
 - 🔴 Kelowna Lime 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/kelowna/gbfs.json) (no docks 🚫🅿️)
 - 🔴 Vancouver Lime 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/vancouver_bc/gbfs.json) (no docks 🚫🅿️)
-- 🔴 Victoria Lime 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/victoria/gbfs.json) (no docks 🚫🅿️)
+- 🔴 [Victoria Lime](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/25) 🚲 [GBFS](https://data.lime.bike/api/partners/v2/gbfs/victoria/gbfs.json) (no docks 🚫🅿️)
 
 #### New Brunswick 🏴󠁣󠁡󠁮󠁢󠁿
 - 🔴 Miramichi Transit [GTFS](https://miramichitransit.ca/GTFS/MT_GTFS_2019.01.29.b.zip)🕸️ [fares](https://www.miramichitransit.ca/fares) [contact](https://www.miramichitransit.ca/contact) [IG](https://www.instagram.com/miramichitransit/)
