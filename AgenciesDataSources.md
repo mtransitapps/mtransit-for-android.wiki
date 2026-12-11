@@ -52,6 +52,7 @@
 
 #### Ontario 🏴󠁣󠁡󠁯󠁮󠁿
 - 🔴 Perth County - PC Connect Transit System [GTFS](https://www.perthcounty.ca/en/living-here/resources/files/Transportation/PCConnect_GTFS.zip)🕸️
+- [Hamilton Bike Share](https://github.com/mtransitapps/mtransit-for-android-gradle/issues/24) 🚲 [GBFS](https://hamilton.socialbicycles.com/opendata/gbfs.json)
 
 <!--
 #### Prince Edward Island 🏴󠁣󠁡󠁰󠁥󠁿
