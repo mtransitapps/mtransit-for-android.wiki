@@ -96,7 +96,7 @@
   - Sète — Sète Agglopôle Mobilité
   - Agde — Cap'Bus
   - Littoral héraultais — TOTOOM
-  - Montpellier — Vélomagg 🚲 
+  - 🔴 Montpellier — Vélomagg 🚲 [`vehicle_types.json` needed]
 <!-- ###### Lot (46) -->
 <!-- ###### Lozère (48) -->
 ###### Hautes-Pyrénées (65)
