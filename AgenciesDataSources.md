@@ -83,22 +83,29 @@
 #### Occitanie
   <!-- - Réseau interurbain liO Occitanie 🇫🇷 [GTFS](https://app.mecatran.com/utw/ws/gtfsfeed/static/lio?apiKey=2b160d626f783808095373766f18714901325e45&type=gtfs_lio) [source](https://transport.data.gouv.fr/datasets/reseau-lio-occitanie) -->
   - TER Occitanie (liO trains) (from SNCF France GTFS)
+
 <!-- ###### Ariège (09) -->
+
 ###### Aude (11)
   - Narbonne Citibus
   - Carcassonne RTCA
   - Carcassonne — CYCLOlibre 🚲 
+
 ###### Aveyron (12)
   - Rodez — Agglobus
+
 ###### Gard (30)
   - Tango! Nîmes
   - Nîmes — NemoVélo 🚲 
   - Alès — Ales'y
   - Bagnols-sur-Cèze — UGGO
+
 <!-- ###### Haute-Garonne (31) -->
   <!-- - Tisséo Toulouse [source](https://data.toulouse-metropole.fr/explore/dataset/tisseo-gtfs/information/) [GTFS](https://www.data.gouv.fr/api/1/datasets/r/64318177-f5b5-4144-a6be-2d0f22d26c77) [RT](https://api.tisseo.fr/opendata/gtfsrt/GtfsRt.pb) -->
   <!-- - VélÔToulouse 🚲 [GBFS](https://api.cyclocity.fr/contracts/toulouse/gbfs/v3/gbfs.json) -->
+
 <!-- ###### Gers (32) -->
+
 ###### Hérault (34)
   <!-- - TaM Montpellier -->
   - Béziers beeMob
@@ -107,14 +114,19 @@
   - Littoral héraultais — TOTOOM
   - 🔴 Montpellier — Vélomagg 🚲 [`vehicle_types.json` needed]
 <!-- ###### Lot (46) -->
+
 <!-- ###### Lozère (48) -->
-###### Hautes-Pyrénées (65)
+
+<!-- ###### Hautes-Pyrénées (65) -->
   <!-- - Tarbes TLP Mobilités -->
   <!-- - Tarbes — VLS TLP 🚲 -->
+
 ###### Pyrénées-Orientales (66)
   - 🔴 Pony Perpignan 🚲 [GBFS](https://proxy.transport.data.gouv.fr/resource/pony-perpignan-gbfs/gbfs.json) (no docks 🚫🅿️) 
+
 ###### Tarn (81)
   - LibéA Albi
+
 <!-- ###### Tarn-et-Garonne (82) -->
   <!-- - Montauban TM [source](https://transport.data.gouv.fr/datasets/gtfs-de-la-societe-de-transport-urbain-du-grand-montauban-semtm) -->
 
