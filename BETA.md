@@ -66,6 +66,7 @@ _all available publicly_
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-hautes-pyrenees-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Hautes-Pyrénées liO 65 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_hautes_pyrenees_lio_bus)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-tarbes-lourdes-tlp-mobilites-bike-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> TLP Mobilités bikes 🚲 (Tarbes-Lourdes-Pyrénées Mobilités) [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.org.mtransit.android.fr_tarbes_lourdes_tlp_mobilites_bike)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-tarbes-lourdes-tlp-mobilites-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> TLP Mobilités buses 🚌 (Tarbes-Lourdes-Pyrénées Mobilités) [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.org.mtransit.android.fr_tarbes_lourdes_tlp_mobilites_bus)
 
 ### Pyrénées-Orientales (66)
 
