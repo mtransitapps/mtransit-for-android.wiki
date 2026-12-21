@@ -28,6 +28,7 @@ _all available publicly_
 ### Aude (11)
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-aude-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Aude liO 11 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_aude_lio_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-narbonne-citibus-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Grand Narbonne Citibus buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_narbonne_citibus_bus)
 
 ### Aveyron (12)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-aveyron-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Aveyron liO 12 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_aveyron_lio_bus)
