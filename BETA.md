@@ -31,6 +31,7 @@ _all available publicly_
 
 ### Aveyron (12)
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-aveyron-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Aveyron liO 12 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_aveyron_lio_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-rodez-agglobus-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Rodez Agglobus buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_rodez_agglobus_bus)
 
 ### Gard (30)
 
