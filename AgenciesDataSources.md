@@ -87,12 +87,12 @@
 <!-- ###### Ariège (09) -->
 
 ###### Aude (11)
-  - Narbonne Citibus
+  <!--- Narbonne Citibus -->
   - Carcassonne RTCA
   - Carcassonne — CYCLOlibre 🚲 
 
-###### Aveyron (12)
-  - Rodez — Agglobus
+<!-- ###### Aveyron (12) -->
+  <!-- - Rodez — Agglobus -->
 
 ###### Gard (30)
   - Tango! Nîmes
