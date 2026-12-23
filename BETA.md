@@ -37,6 +37,7 @@ _all available publicly_
 ### Gard (30)
 
  * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-gard-lio-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Gard liO 30 buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_gard_lio_bus)
+ * <img width="2%" height="2%" src="https://raw.githubusercontent.com/mtransitapps/fr-nimes-tango-bus-android/master/app-android/src/main/play/listings/en-US/graphics/icon/1.png"/> Nîmes Tango buses 🚌 [Join the Play Store test](https://play.google.com/apps/testing/org.mtransit.android.fr_nimes_tango_bus)
 
 ### Haute-Garonne (31)
 
