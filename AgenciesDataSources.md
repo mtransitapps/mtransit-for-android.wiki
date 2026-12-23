@@ -89,7 +89,7 @@
 ###### Aude (11)
   <!--- Narbonne Citibus -->
   - Carcassonne RTCA
-  - Carcassonne — CYCLOlibre 🚲 
+  <!-- - Carcassonne — CYCLOlibre 🚲 End of Life Dec 31, 2026 -->
 
 <!-- ###### Aveyron (12) -->
   <!-- - Rodez — Agglobus -->
