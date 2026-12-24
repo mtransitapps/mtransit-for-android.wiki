@@ -95,7 +95,7 @@
   <!-- - Rodez — Agglobus -->
 
 ###### Gard (30)
-  - Tango! Nîmes
+  <!-- - Tango! Nîmes -->
   - Nîmes — NemoVélo 🚲 
   - Alès — Ales'y
   - Bagnols-sur-Cèze — UGGO
